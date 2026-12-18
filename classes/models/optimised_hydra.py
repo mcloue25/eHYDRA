@@ -16,13 +16,28 @@ class UpdatedHydra(Hydra):
         # 1. Run the parent initialization (this sets up self.W automatically!)
         super().__init__(input_length=input_length, k=k, g=g, seed=seed)
 
-    def batch(self, X, batch_size: int| None = None, target_elements=3_600):
-        if batch_size is None:
-            # Our custom Apple Silicon SLC-aware batching
-            seq_length = X.shape[-1]
+    def batch(self, X, batch_size: int | None = None, target_elements=3_600, max_conv_elements=40_000_000):
+        """
+        Transform X in chunks.
 
-            # We learned that batch sizes that are too big cause cache spilling on MPS
-            batch_size = max(1, min(256, target_elements // seq_length))
+        batch_size=None picks a device-dependent default:
+          * CUDA : memory-based. One convolution output is (batch, h*k, length) floats, so the batch is the largest size (<= 256) for which
+                   that stays under `max_conv_elements` (4e7 floats = 160 MB). The original Apple-silicon rule below gives a batch of 2 for
+                   a 1460-point series, which on CUDA is about 3x slower than any fixed batch >= 64 (measured on ACSF1, RTX 3070).
+          * other: the original Apple-silicon SLC-aware rule, unchanged (min(256, target_elements // length)).
+
+        NOTE: under TF32 (PyTorch's default for cuDNN convolutions on Ampere GPUs) the output depends on the batch size, because cuDNN picks
+        different algorithms for different shapes and HYDRA's argmax/argmin counting amplifies the ~1e-3 relative differences. Run with
+        torch.backends.cudnn.allow_tf32 = False (and torch.backends.cuda.matmul.allow_tf32 = False) for batch-size-independent results.
+        """
+        if batch_size is None:
+            seq_length = X.shape[-1]
+            if X.device.type == "cuda":
+                batch_size = max(1, min(256, int(max_conv_elements // (self.h * self.k * seq_length))))
+            else:
+                # Our custom Apple Silicon SLC-aware batching
+                # We learned that batch sizes that are too big cause cache spilling on MPS
+                batch_size = max(1, min(256, target_elements // seq_length))
         num_examples = X.shape[0]
         if num_examples <= batch_size:
             return self(X)
@@ -68,7 +83,58 @@ class UpdatedHydra(Hydra):
     
 
 
-    def get_saliency_map(
+    # ------------------------------------------------------------------------------------------------------------------
+    # Saliency projection (fast, batched). Same arithmetic as get_saliency_map_reference() below, run on the device for a whole
+    # batch: no GPU->CPU copies per dilation/branch and no np.add.at. Verified equal to the reference to float32 round-off
+    # (scripts/review_response/00_selftest.py); about 9x faster on CPU and 9-50x on an RTX 3070 for a single series, ~1000x per
+    # series when many series are explained together.
+    # ------------------------------------------------------------------------------------------------------------------
+    @torch.no_grad()
+    def get_saliency_map_batch(self, X, w_adjusted, saliency_variant="combined", gross=False, max_conv_elements=200_000_000):
+        """
+        X          : (B, 1, L) tensor on the model's device
+        w_adjusted : (M,) or (B, M) tensor = ridge weights divided by the scaler's sigma (per class / per sample)
+        returns    : (B, L) float32 tensor on the same device.  gross=True sums |contribution| (no sign cancellation).
+        """
+        from classes.fast_projection import project_batch   # local import: keeps this module importable on its own
+
+        self.eval()
+        B, _, L = X.shape
+        w = w_adjusted if w_adjusted.ndim == 2 else w_adjusted.unsqueeze(0).expand(B, -1)
+        step = max(1, int(max_conv_elements // (self.h * self.k * L)))
+        outs = [project_batch(self, X[s:s + step], w[s:s + step], variant=saliency_variant, gross=gross) for s in range(0, B, step)]
+        return torch.cat(outs, 0)
+
+    def get_saliency_map(self, X_single, ridge_classifier, scaler, class_index=0, saliency_variant="combined"):
+        """
+        Saliency map for ONE series (same signature and output as before): (L,) float32 numpy array.
+        Variants: "combined" (proposed max + min rule), "max_only", "min_only", "min_activation_scaled".
+        """
+        coef = ridge_classifier.coef_
+        # coef_ is 1D (n_features,) for binary RidgeClassifierCV and must be used as-is; (1, n_features) for some configurations.
+        w_ridge = coef if coef.ndim == 1 else (coef[0] if coef.shape[0] == 1 else coef[class_index])
+        device = X_single.device
+        w = torch.as_tensor(np.asarray(w_ridge), dtype=torch.float32, device=device) / scaler.sigma.to(device)
+        X = X_single.reshape(1, 1, -1)
+        return self.get_saliency_map_batch(X, w, saliency_variant)[0].detach().cpu().numpy().astype(np.float32)
+
+    def get_saliency_maps(self, X, ridge_classifier, scaler, class_indices=None, saliency_variant="combined"):
+        """
+        Saliency maps for many series at once. X: (B, 1, L) tensor; class_indices: (B,) ints (ignored for binary classifiers).
+        returns (B, L) float32 numpy array.
+        """
+        coef = np.asarray(ridge_classifier.coef_)
+        device = X.device
+        sigma = scaler.sigma.to(device)
+        if coef.ndim == 1 or coef.shape[0] == 1:
+            w = torch.as_tensor(coef.reshape(-1), dtype=torch.float32, device=device) / sigma
+        else:
+            if class_indices is None:
+                raise ValueError("class_indices is required for multiclass classifiers")
+            w = torch.as_tensor(coef[np.asarray(class_indices)], dtype=torch.float32, device=device) / sigma
+        return self.get_saliency_map_batch(X, w, saliency_variant).detach().cpu().numpy().astype(np.float32)
+
+    def get_saliency_map_reference(
         self,
         X_single,
         ridge_classifier,
@@ -77,6 +143,9 @@ class UpdatedHydra(Hydra):
         saliency_variant="combined",
     ):
         """
+        REFERENCE implementation (the original per-series numpy version; slow: GPU->CPU copies and np.add.at per dilation/branch).
+        Kept so that tests and speed benchmarks have an independent baseline for get_saliency_map().
+
         Vectorised saliency projection.
 
         Variants:
@@ -222,112 +291,5 @@ class UpdatedHydra(Hydra):
                     )
 
         return saliency_map.astype(np.float32)
-    
 
-    
-
-    # def get_saliency_map(self, X_single, ridge_classifier, scaler, class_index=0):
-    #     """
-    #     Generates a saliency map for a single time series.
-    #     X_single: Tensor of shape (1, 1, sequence_length)
-    #     ridge_classifier: Trained sklearn RidgeClassifierCV
-    #     scaler: Fitted SparseScaler
-    #     class_index: Which class's weights to use for the explanation.
-    #     """
-    #     self.eval()
-
-    #     # 1. Get the Ridge weights for the target class
-    #     #
-    #     # IMPORTANT: scikit-learn's RidgeClassifierCV returns coef_ with shape
-    #     # (n_features,) -- a 1D array -- for binary classification, and shape
-    #     # (n_classes, n_features) for multiclass. A 1D array indexed with [0]
-    #     # (i.e. coef_[0]) returns a single SCALAR (the weight of feature 0),
-    #     # not the weight vector, which silently collapses the saliency
-    #     # projection to (scalar / sigma) for every feature -- still runs
-    #     # without error, but the resulting "saliency" no longer reflects the
-    #     # classifier's actual learned per-feature weights. This previously
-    #     # mis-handled the binary case; some sklearn versions/configurations
-    #     # may still return a (1, n_features) shape for binary, which is
-    #     # handled separately below.
-    #     if ridge_classifier.coef_.ndim == 1:
-    #         w_ridge = ridge_classifier.coef_
-    #     elif ridge_classifier.coef_.shape[0] == 1:
-    #         w_ridge = ridge_classifier.coef_[0]
-    #     else:
-    #         w_ridge = ridge_classifier.coef_[class_index]
-
-    #     # 2. Adjust weights by the scaler's standard deviation
-    #     # (Avoid division by zero using the scaler's epsilon)
-    #     sigma = scaler.sigma.cpu().numpy()
-    #     w_adjusted = w_ridge / sigma
-
-    #     # 3. Initialize the Saliency Map
-    #     seq_length = X_single.shape[-1]
-    #     saliency_map = np.zeros(seq_length, dtype=np.float32)
-
-    #     if self.divisor > 1:
-    #         diff_X = torch.diff(X_single)
-
-    #     feature_offset = 0  # Keeps track of which feature column we are looking at
-
-
-    #     for dilation_index in range(self.num_dilations):
-    #         d = self.dilations[dilation_index].item()
-    #         p = self.paddings[dilation_index].item()
-
-    #         for diff_index in range(self.divisor):
-    #             _Z = F.conv1d(X_single if diff_index == 0 else diff_X,
-    #                           self.W[dilation_index, diff_index],
-    #                           dilation=d, padding=p).view(1, self.h, self.k, -1)
-
-    #             # Get where the kernels activated
-    #             max_values, max_indices = _Z.max(2)
-    #             min_values, min_indices = _Z.min(2)
-
-    #             # Both are shape: (1, h, seq_len)
-    #             max_vals_np = max_values.squeeze(0).cpu().numpy()
-    #             max_idx_np = max_indices.squeeze(0).cpu().numpy()
-
-    #             min_vals_np = min_values.squeeze(0).cpu().numpy()
-    #             min_idx_np = min_indices.squeeze(0).cpu().numpy()
-
-    #             # Number of features per block (max or min)
-    #             block_size = self.h * self.k
-
-    #             # --- PROCESS MAX COUNTS ---
-    #             # weights_max shape: (h, k)
-    #             weights_max = w_adjusted[feature_offset: feature_offset + block_size].reshape(self.h, self.k)
-    #             feature_offset += block_size
-
-    #             # --- PROCESS MIN COUNTS ---
-    #             weights_min = w_adjusted[feature_offset: feature_offset + block_size].reshape(self.h, self.k)
-    #             feature_offset += block_size
-
-    #             # Smear the weights back onto the original time series
-    #             # For each group 'g_idx' and each timestep 't'
-    #             for g_idx in range(self.h):
-    #                 for t in range(_Z.shape[-1]):
-    #                     # Which kernel won max?
-    #                     k_max = max_idx_np[g_idx, t]
-    #                     val_max = max_vals_np[g_idx, t]
-
-    #                     k_min = min_idx_np[g_idx, t]
-    #                     val_min = min_vals_np[g_idx, t]
-    #                     if val_max > 0:  # clamp(0) logic from scaler
-    #                         weight_m = weights_max[g_idx, k_max]
-    #                         # Smear across the 9 points of the receptive field
-    #                         for kernel_step in range(9):
-    #                             orig_t = t - p + (kernel_step * d)
-    #                             if 0 <= orig_t < seq_length:
-    #                                 saliency_map[orig_t] += val_max * weight_m
-
-    #                     # Which kernel won min?
-    #                     k_min = min_idx_np[g_idx, t]
-    #                     # min is just counted (value = 1), not summed!
-    #                     weight_min = weights_min[g_idx, k_min]
-    #                     for kernel_step in range(9):
-    #                         orig_t = t - p + (kernel_step * d)
-    #                         if 0 <= orig_t < seq_length:
-    #                             saliency_map[orig_t] += 1.0 * weight_min
-
-    #     return saliency_map
+    # The earlier, fully commented-out per-timestep loop implementation was removed here; it is in the git history.

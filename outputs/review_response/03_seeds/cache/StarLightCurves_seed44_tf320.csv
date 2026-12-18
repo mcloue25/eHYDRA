@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+StarLightCurves,44,False,0.05,bottom,0.8,0.5719962272746185,20
+StarLightCurves,44,False,0.05,random,0.8400000000000001,0.5686005557907978,20
+StarLightCurves,44,False,0.05,top,0.85,0.5745955847362493,20
+StarLightCurves,44,False,0.1,bottom,0.85,0.5686533334891724,20
+StarLightCurves,44,False,0.1,random,0.8,0.5619646432900052,20
+StarLightCurves,44,False,0.1,top,0.75,0.5789543335858367,20
+StarLightCurves,44,False,0.2,bottom,0.8,0.556932328717402,20
+StarLightCurves,44,False,0.2,random,0.8400000000000001,0.596876923280106,20
+StarLightCurves,44,False,0.2,top,0.85,0.5938522902813695,20

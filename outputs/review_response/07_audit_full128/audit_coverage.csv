@@ -1,0 +1,7 @@
+method_name,n_datasets,n_samples,min_samples_per_dataset,median_samples_per_dataset,max_samples_per_dataset
+Feature Ablation,128,2556,18,20.0,20
+MrSQM,128,2556,18,20.0,20
+Shapley,128,2556,18,20.0,20
+TSHAP (centroid),128,2556,18,20.0,20
+TSHAP (zero),128,2556,18,20.0,20
+eHYDRA,128,2556,18,20.0,20

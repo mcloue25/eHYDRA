@@ -1,0 +1,18 @@
+\begin{table}[t]
+    \centering
+    \small
+    \caption{eHYDRA-exact versus the linear projection on the archive (paired over datasets).}
+    \label{tab:exact_vs_lin}
+    \begin{tabular}{lcccccc}
+        \toprule
+        metric & lin\_mean & variant\_mean & diff & ci\_lo & ci\_hi & p\_holm \\
+        \midrule
+        gap\_flip & 0.087 & 0.084 & -0.003 & -0.033 & 0.026 & 1.000 \\
+        gap\_drop & 0.114 & 0.091 & -0.023 & -0.062 & 0.014 & 1.000 \\
+        aucs\_top & 0.342 & 0.340 & -0.002 & -0.029 & 0.025 & 0.790 \\
+        aucs\_bottom & 0.251 & 0.263 & 0.012 & -0.009 & 0.033 & 1.000 \\
+        f1s & -0.255 & -0.205 & 0.050 & -0.060 & 0.182 & 1.000 \\
+        complete\_corr & 0.514 & 1.000 & 0.486 & 0.406 & 0.570 & -- \\
+        \bottomrule
+    \end{tabular}
+\end{table}

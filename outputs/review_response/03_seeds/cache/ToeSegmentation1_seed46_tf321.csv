@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+ToeSegmentation1,46,True,0.05,bottom,0.05,0.25859270348953073,20
+ToeSegmentation1,46,True,0.05,random,0.04,0.23949024253611584,20
+ToeSegmentation1,46,True,0.05,top,0.0,0.2913351317313303,20
+ToeSegmentation1,46,True,0.1,bottom,0.1,0.36940690800365655,20
+ToeSegmentation1,46,True,0.1,random,0.1,0.33726663928102446,20
+ToeSegmentation1,46,True,0.1,top,0.0,0.23928316815799638,20
+ToeSegmentation1,46,True,0.2,bottom,0.05,0.3035484437899959,20
+ToeSegmentation1,46,True,0.2,random,0.1,0.4772031040715624,20
+ToeSegmentation1,46,True,0.2,top,0.05,0.5171295060947609,20

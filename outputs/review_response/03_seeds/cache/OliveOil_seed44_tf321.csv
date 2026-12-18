@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+OliveOil,44,True,0.05,bottom,0.7,0.5292081832871097,20
+OliveOil,44,True,0.05,random,0.65,0.2163970228353156,20
+OliveOil,44,True,0.05,top,0.45,-0.6,20
+OliveOil,44,True,0.1,bottom,0.85,0.5162094634335442,20
+OliveOil,44,True,0.1,random,0.63,0.0310788290571139,20
+OliveOil,44,True,0.1,top,0.45,-0.592682007100919,20
+OliveOil,44,True,0.2,bottom,0.9,0.7809010578673714,20
+OliveOil,44,True,0.2,random,0.63,-0.21544943512074802,20
+OliveOil,44,True,0.2,top,0.45,-0.35203590573225396,20

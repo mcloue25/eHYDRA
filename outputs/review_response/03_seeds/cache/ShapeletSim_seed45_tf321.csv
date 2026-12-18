@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+ShapeletSim,45,True,0.05,bottom,0.05,0.44821783586431074,20
+ShapeletSim,45,True,0.05,random,0.13,0.5554414946444991,20
+ShapeletSim,45,True,0.05,top,0.3,0.7224943291877636,20
+ShapeletSim,45,True,0.1,bottom,0.5,0.8852038119105462,20
+ShapeletSim,45,True,0.1,random,0.62,0.9072151154243026,20
+ShapeletSim,45,True,0.1,top,0.9,0.9809145268644972,20
+ShapeletSim,45,True,0.2,bottom,1.0,1.0,20
+ShapeletSim,45,True,0.2,random,1.0,1.0,20
+ShapeletSim,45,True,0.2,top,1.0,1.0,20

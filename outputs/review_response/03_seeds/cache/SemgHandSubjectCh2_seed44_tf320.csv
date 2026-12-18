@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+SemgHandSubjectCh2,44,False,0.05,bottom,0.45,0.8002189097092449,20
+SemgHandSubjectCh2,44,False,0.05,random,0.52,0.891575665828779,20
+SemgHandSubjectCh2,44,False,0.05,top,0.55,0.889107265483004,20
+SemgHandSubjectCh2,44,False,0.1,bottom,0.95,0.9587108154168928,20
+SemgHandSubjectCh2,44,False,0.1,random,0.93,0.9932225606660907,20
+SemgHandSubjectCh2,44,False,0.1,top,0.95,0.9984066261114644,20
+SemgHandSubjectCh2,44,False,0.2,bottom,1.0,1.0,20
+SemgHandSubjectCh2,44,False,0.2,random,1.0,1.0,20
+SemgHandSubjectCh2,44,False,0.2,top,1.0,1.0,20

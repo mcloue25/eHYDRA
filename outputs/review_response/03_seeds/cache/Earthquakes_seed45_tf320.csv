@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+Earthquakes,45,False,0.05,bottom,0.0,0.0321745859754859,20
+Earthquakes,45,False,0.05,random,0.02,0.21260998335981066,20
+Earthquakes,45,False,0.05,top,0.05,0.38220845527257585,20
+Earthquakes,45,False,0.1,bottom,0.0,0.18939912420814184,20
+Earthquakes,45,False,0.1,random,0.0,0.29824049984695505,20
+Earthquakes,45,False,0.1,top,0.05,0.4949483360830797,20
+Earthquakes,45,False,0.2,bottom,0.05,0.4208112179390738,20
+Earthquakes,45,False,0.2,random,0.15,0.6279689121481542,20
+Earthquakes,45,False,0.2,top,0.3,0.7851184908698515,20

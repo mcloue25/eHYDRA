@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+SwedishLeaf,42,False,0.05,bottom,0.05,0.36121978384296155,20
+SwedishLeaf,42,False,0.05,random,0.039999999999999994,0.41182967344655613,20
+SwedishLeaf,42,False,0.05,top,0.1,0.49198074062515174,20
+SwedishLeaf,42,False,0.1,bottom,0.05,0.41117141061976803,20
+SwedishLeaf,42,False,0.1,random,0.11000000000000001,0.5396576448177782,20
+SwedishLeaf,42,False,0.1,top,0.1,0.634306535253777,20
+SwedishLeaf,42,False,0.2,bottom,0.2,0.5775820775633107,20
+SwedishLeaf,42,False,0.2,random,0.21000000000000002,0.6782011454164115,20
+SwedishLeaf,42,False,0.2,top,0.25,0.6546149682017874,20

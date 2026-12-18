@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+EthanolLevel,44,True,0.05,bottom,0.4,0.1545273713491794,20
+EthanolLevel,44,True,0.05,random,0.67,0.345210488843316,20
+EthanolLevel,44,True,0.05,top,0.4,-0.7541112068935656,20
+EthanolLevel,44,True,0.1,bottom,0.7,0.4125002236432339,20
+EthanolLevel,44,True,0.1,random,0.8300000000000001,0.5452451076292187,20
+EthanolLevel,44,True,0.1,top,0.45,-0.6063691261106108,20
+EthanolLevel,44,True,0.2,bottom,0.95,0.7848370473398812,20
+EthanolLevel,44,True,0.2,random,0.9099999999999999,0.6306804468088404,20
+EthanolLevel,44,True,0.2,top,0.45,-0.5130003790775167,20

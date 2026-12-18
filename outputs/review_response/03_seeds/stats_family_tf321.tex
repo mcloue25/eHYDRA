@@ -1,0 +1,24 @@
+\begin{table}[t]
+    \centering
+    \small
+    \caption{Paired tests across datasets (TF32 on); Holm-adjusted p-values over the 12-test family; d$_z$ is Cohen's paired effect size and P(sup) the share of datasets with a positive gap.}
+    \label{tab:stats_family_tf321}
+    \begin{tabular}{llcccc}
+        \toprule
+        Setting & Test & Gap [95% CI] & p (Holm) & d\_z & P(sup) \\
+        \midrule
+        5\%, flip & top > random & 0.060 [0.034, 0.089] & <1e-4 & 0.38 & 0.66 \\
+        5\%, flip & top > bottom & 0.079 [0.049, 0.113] & <1e-4 & 0.43 & 0.74 \\
+        5\%, drop & top > random & 0.114 [0.062, 0.170] & <1e-4 & 0.37 & 0.68 \\
+        5\%, drop & top > bottom & 0.184 [0.115, 0.255] & <1e-4 & 0.45 & 0.75 \\
+        10\%, flip & top > random & 0.082 [0.053, 0.114] & <1e-4 & 0.47 & 0.70 \\
+        10\%, flip & top > bottom & 0.123 [0.085, 0.164] & <1e-4 & 0.54 & 0.76 \\
+        10\%, drop & top > random & 0.118 [0.069, 0.169] & <1e-4 & 0.40 & 0.72 \\
+        10\%, drop & top > bottom & 0.215 [0.143, 0.289] & <1e-4 & 0.51 & 0.75 \\
+        20\%, flip & top > random & 0.099 [0.070, 0.131] & <1e-4 & 0.57 & 0.70 \\
+        20\%, flip & top > bottom & 0.173 [0.125, 0.220] & <1e-4 & 0.63 & 0.76 \\
+        20\%, drop & top > random & 0.099 [0.056, 0.143] & <1e-4 & 0.39 & 0.69 \\
+        20\%, drop & top > bottom & 0.213 [0.136, 0.289] & <1e-4 & 0.48 & 0.77 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

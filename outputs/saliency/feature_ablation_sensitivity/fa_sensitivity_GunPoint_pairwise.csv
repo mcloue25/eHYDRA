@@ -1,0 +1,11 @@
+dataset,sample_idx,sweep,config_a,config_b,pearson,spearman,top_window_iou
+GunPoint,113,segment_count,n=5,n=20,-0.25333916464077794,-0.35524524362156495,0.0
+GunPoint,113,background,fa_zero,fa_local_mean,0.9999642136328777,0.9981749320500825,1.0
+GunPoint,65,segment_count,n=5,n=20,-0.32457346374113705,-0.034663389834813645,0.0
+GunPoint,65,background,fa_zero,fa_local_mean,0.9999286368435241,1.0,1.0
+GunPoint,96,segment_count,n=5,n=20,0.29937535506747265,0.15849235477930512,0.0
+GunPoint,96,background,fa_zero,fa_local_mean,0.9999615996503756,1.0,1.0
+GunPoint,13,segment_count,n=5,n=20,0.04703975966271434,-0.077066089978658,0.0
+GunPoint,13,background,fa_zero,fa_local_mean,0.9999562810533411,0.9969522791070712,1.0
+GunPoint,64,segment_count,n=5,n=20,0.22672239940560884,0.3203638450456519,0.5
+GunPoint,64,background,fa_zero,fa_local_mean,0.9999591534828287,1.0,1.0

@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+ChlorineConcentration,46,False,0.05,bottom,0.2,0.08395285938040166,20
+ChlorineConcentration,46,False,0.05,random,0.29,0.1812407107339241,20
+ChlorineConcentration,46,False,0.05,top,0.35,0.06995679872517581,20
+ChlorineConcentration,46,False,0.1,bottom,0.35,0.23926393724687772,20
+ChlorineConcentration,46,False,0.1,random,0.33999999999999997,0.21821155885372648,20
+ChlorineConcentration,46,False,0.1,top,0.55,0.1615952839031835,20
+ChlorineConcentration,46,False,0.2,bottom,0.3,0.008392710423836968,20
+ChlorineConcentration,46,False,0.2,random,0.51,0.21576199993887063,20
+ChlorineConcentration,46,False,0.2,top,0.65,0.29184387136419326,20

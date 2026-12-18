@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+UWaveGestureLibraryY,42,True,0.05,bottom,0.15,0.04032982294280284,20
+UWaveGestureLibraryY,42,True,0.05,random,0.11000000000000001,0.13291102012568398,20
+UWaveGestureLibraryY,42,True,0.05,top,0.1,0.21243250153968973,20
+UWaveGestureLibraryY,42,True,0.1,bottom,0.15,0.16521944713090786,20
+UWaveGestureLibraryY,42,True,0.1,random,0.13,0.1162746905531827,20
+UWaveGestureLibraryY,42,True,0.1,top,0.25,0.41460743920611065,20
+UWaveGestureLibraryY,42,True,0.2,bottom,0.2,0.2397238827643453,20
+UWaveGestureLibraryY,42,True,0.2,random,0.15,0.3834048006214285,20
+UWaveGestureLibraryY,42,True,0.2,top,0.2,0.497050128948678,20

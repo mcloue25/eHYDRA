@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+Lightning7,45,True,0.05,bottom,0.05,0.08517768854703978,20
+Lightning7,45,True,0.05,random,0.1,0.3848913779997082,20
+Lightning7,45,True,0.05,top,0.2,0.4773213606154109,20
+Lightning7,45,True,0.1,bottom,0.15,0.2218435334325221,20
+Lightning7,45,True,0.1,random,0.24,0.3889135726248949,20
+Lightning7,45,True,0.1,top,0.25,0.5833097096351412,20
+Lightning7,45,True,0.2,bottom,0.15,0.24676803580591006,20
+Lightning7,45,True,0.2,random,0.4,0.4623268521423908,20
+Lightning7,45,True,0.2,top,0.55,0.829146832160433,20

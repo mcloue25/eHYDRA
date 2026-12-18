@@ -1,0 +1,11 @@
+dataset,sample_idx,sweep,config_a,config_b,pearson,spearman,top_window_iou
+Chinatown,261,segment_count,n=5,n=20,0.873472514310167,0.6064131643647187,1.0
+Chinatown,261,background,fa_zero,fa_local_mean,-0.039194451989158455,0.08275261324041813,0.0
+Chinatown,148,segment_count,n=5,n=20,0.9007466843896957,0.37246020856661716,1.0
+Chinatown,148,background,fa_zero,fa_local_mean,-0.10581801222016732,0.24390243902439027,0.0
+Chinatown,222,segment_count,n=5,n=20,0.9043547454793383,0.6481429135962586,1.0
+Chinatown,222,background,fa_zero,fa_local_mean,0.19029410883694436,0.3074912891986063,0.0
+Chinatown,29,segment_count,n=5,n=20,0.5428853307628836,0.3826706791232705,0.3333333333333333
+Chinatown,29,background,fa_zero,fa_local_mean,0.19583915881022987,0.12195121951219513,0.0
+Chinatown,146,segment_count,n=5,n=20,0.8844676155374802,0.6303855734977309,1.0
+Chinatown,146,background,fa_zero,fa_local_mean,-0.196831825323042,0.047038327526132406,0.0

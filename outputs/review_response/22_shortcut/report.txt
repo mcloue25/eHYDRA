@@ -1,0 +1,20 @@
+units kept (reliance(A) >= 0.1, reliance(B) <= 0.05): {'level': 48, 'spike': 76} of {'level': 84, 'spike': 84}
+artefact          explainer  mass_A  mass_B  delta_mass  ci_lo  ci_hi  rprec_A  rprec_B  delta_rprec  n_units
+   level Amplitude |x-mean|   1.120   1.120       0.000  0.000  0.000    0.163    0.163        0.000       48
+   level       eHYDRA-exact   2.425   1.301       1.124  0.698  1.618    0.296    0.148        0.147       48
+   level    eHYDRA (linear)   1.571   0.978       0.594  0.379  0.824    0.248    0.056        0.191       48
+   level     Local variance   2.026   2.026       0.000  0.000  0.000    0.179    0.179        0.000       48
+   level   Permuted weights   1.115   1.187      -0.071 -0.176  0.026    0.102    0.090        0.011       48
+   level    Random saliency   0.997   0.997       0.000  0.000  0.000    0.050    0.050        0.000       48
+   level     Random weights   1.185   1.185       0.000 -0.000  0.000    0.097    0.097        0.000       48
+   level     Roughness |dx|   1.580   1.580       0.000  0.000  0.000    0.179    0.179        0.000       48
+   level       Unit weights   1.198   1.198       0.000  0.000  0.000    0.200    0.200        0.000       48
+   spike Amplitude |x-mean|   3.130   3.130       0.000  0.000  0.000    0.693    0.693        0.000       76
+   spike       eHYDRA-exact   3.056   1.492       1.564  1.237  1.918    0.466    0.219        0.247       76
+   spike    eHYDRA (linear)   2.569   1.122       1.447  1.269  1.632    0.582    0.100        0.482       76
+   spike     Local variance   5.156   5.156       0.000  0.000  0.000    0.393    0.393        0.000       76
+   spike   Permuted weights   1.377   1.330       0.047 -0.064  0.152    0.321    0.168        0.153       76
+   spike    Random saliency   0.997   0.997       0.000  0.000  0.000    0.050    0.050        0.000       76
+   spike     Random weights   1.390   1.390       0.000 -0.000  0.000    0.159    0.159        0.000       76
+   spike     Roughness |dx|   2.731   2.731       0.000  0.000  0.000    0.290    0.290        0.000       76
+   spike       Unit weights   1.394   1.394       0.000  0.000  0.000    0.497    0.497        0.000       76

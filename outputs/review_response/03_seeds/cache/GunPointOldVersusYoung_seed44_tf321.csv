@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+GunPointOldVersusYoung,44,True,0.05,bottom,0.0,0.12859488345345174,20
+GunPointOldVersusYoung,44,True,0.05,random,0.0,0.06661598055467831,20
+GunPointOldVersusYoung,44,True,0.05,top,0.0,-0.09927832166964798,20
+GunPointOldVersusYoung,44,True,0.1,bottom,0.0,0.1776639584806106,20
+GunPointOldVersusYoung,44,True,0.1,random,0.0,0.048464927541520694,20
+GunPointOldVersusYoung,44,True,0.1,top,0.0,-0.11341721228562873,20
+GunPointOldVersusYoung,44,True,0.2,bottom,0.0,0.15508807954777615,20
+GunPointOldVersusYoung,44,True,0.2,random,0.0,-0.0020363806803634908,20
+GunPointOldVersusYoung,44,True,0.2,top,0.0,-0.28240078612715863,20

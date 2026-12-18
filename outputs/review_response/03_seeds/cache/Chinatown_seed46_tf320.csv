@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+Chinatown,46,False,0.05,bottom,0.0,-0.10091133282860895,20
+Chinatown,46,False,0.05,random,0.01,0.13735856038145763,20
+Chinatown,46,False,0.05,top,0.0,0.5703667484343382,20
+Chinatown,46,False,0.1,bottom,0.05,-0.16446281806036617,20
+Chinatown,46,False,0.1,random,0.09,0.30746115304584587,20
+Chinatown,46,False,0.1,top,0.4,0.7234284388980838,20
+Chinatown,46,False,0.2,bottom,0.0,-0.25719642651310803,20
+Chinatown,46,False,0.2,random,0.17,0.3141063995096111,20
+Chinatown,46,False,0.2,top,0.8,0.8638589229769534,20

@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+WordSynonyms,44,False,0.05,bottom,0.2,0.3307612818141313,20
+WordSynonyms,44,False,0.05,random,0.19,0.3159883490845061,20
+WordSynonyms,44,False,0.05,top,0.2,0.4694045217476107,20
+WordSynonyms,44,False,0.1,bottom,0.1,0.3224899088284196,20
+WordSynonyms,44,False,0.1,random,0.23000000000000004,0.4488478846844144,20
+WordSynonyms,44,False,0.1,top,0.2,0.49065794137956836,20
+WordSynonyms,44,False,0.2,bottom,0.3,0.5010786031755725,20
+WordSynonyms,44,False,0.2,random,0.31,0.567087064397963,20
+WordSynonyms,44,False,0.2,top,0.25,0.7547083740138167,20

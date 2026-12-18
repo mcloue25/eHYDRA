@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+ElectricDevices,43,True,0.05,bottom,0.15,0.6273678214294713,20
+ElectricDevices,43,True,0.05,random,0.15,0.5821906751397427,20
+ElectricDevices,43,True,0.05,top,0.3,0.6993121314487741,20
+ElectricDevices,43,True,0.1,bottom,0.1,0.6847383853856626,20
+ElectricDevices,43,True,0.1,random,0.3,0.7723710254805789,20
+ElectricDevices,43,True,0.1,top,0.5,0.8155682910960149,20
+ElectricDevices,43,True,0.2,bottom,0.1,0.5442811795097138,20
+ElectricDevices,43,True,0.2,random,0.25,0.6848407141645624,20
+ElectricDevices,43,True,0.2,top,0.8,0.9452468388580574,20

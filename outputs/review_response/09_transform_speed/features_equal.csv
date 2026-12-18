@@ -1,0 +1,4 @@
+dataset,length,n_features,max_abs_diff_aaltd_vs_sqrt_updated
+GunPoint,150,5120,1.9073486328125e-06
+ItalyPowerDemand,24,2048,2.384185791015625e-07
+ACSF1,1460,8192,3.814697265625e-05

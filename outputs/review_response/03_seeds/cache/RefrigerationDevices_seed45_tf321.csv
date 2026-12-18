@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+RefrigerationDevices,45,True,0.05,bottom,0.0,0.07278576729307787,20
+RefrigerationDevices,45,True,0.05,random,0.01,0.031463744327046225,20
+RefrigerationDevices,45,True,0.05,top,0.0,0.12557971221904082,20
+RefrigerationDevices,45,True,0.1,bottom,0.0,0.35745227892588965,20
+RefrigerationDevices,45,True,0.1,random,0.02,0.15014207162058987,20
+RefrigerationDevices,45,True,0.1,top,0.0,0.25183949347248336,20
+RefrigerationDevices,45,True,0.2,bottom,0.1,0.5663822353965583,20
+RefrigerationDevices,45,True,0.2,random,0.11000000000000001,0.5822718109037435,20
+RefrigerationDevices,45,True,0.2,top,0.2,0.6843051980182112,20

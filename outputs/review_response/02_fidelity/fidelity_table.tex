@@ -1,0 +1,18 @@
+\begin{table}[t]
+    \centering
+    \small
+    \caption{How closely eHYDRA's linearised projection tracks the real classifier and the square-root-aware projections (mean over datasets).}
+    \label{tab:projection_fidelity}
+    \begin{tabular}{lcc}
+        \toprule
+        Quantity & Mean [95% CI] & Datasets \\
+        \midrule
+        corr(linearised score, real score) & 0.736 [0.465, 0.990] & 4 \\
+        corr(sum of saliency, real score) & 0.744 [0.478, 0.987] & 4 \\
+        Spearman of maps: eHYDRA vs exact-contribution & 0.141 [0.039, 0.305] & 4 \\
+        Spearman of maps: eHYDRA vs gradient & 0.784 [0.698, 0.874] & 4 \\
+        Top-10\% window IoU: eHYDRA vs exact-contribution & 0.149 [0.024, 0.274] & 4 \\
+        Top-10\% window IoU: eHYDRA vs gradient & 0.640 [0.456, 0.800] & 4 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+LargeKitchenAppliances,43,True,0.05,bottom,0.1,0.34148332538095755,20
+LargeKitchenAppliances,43,True,0.05,random,0.06,0.25633725762244,20
+LargeKitchenAppliances,43,True,0.05,top,0.1,0.35268016407813835,20
+LargeKitchenAppliances,43,True,0.1,bottom,0.1,0.4255013748019107,20
+LargeKitchenAppliances,43,True,0.1,random,0.11000000000000001,0.2939610759894181,20
+LargeKitchenAppliances,43,True,0.1,top,0.1,0.3723506024881562,20
+LargeKitchenAppliances,43,True,0.2,bottom,0.05,0.2975215323720125,20
+LargeKitchenAppliances,43,True,0.2,random,0.06000000000000001,0.024180354487412202,20
+LargeKitchenAppliances,43,True,0.2,top,0.1,-0.09505512733782764,20

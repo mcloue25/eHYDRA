@@ -1,0 +1,4 @@
+1. Features: AALTD24's HydraGPU equals sqrt(clamp(UpdatedHydra)) to within float error on every dataset tried.
+2. The recommended combination (P2) gives accuracy 94.60% vs 94.60% for your current pipeline (P1), with identical predictions on 100.0% of test series on average.
+3. So 'AALTD24 transform + SparseScaler + RidgeCV' is, numerically, the pipeline eHYDRA already uses. It can only change SPEED, through batching: compare the 'default policy' row against the fixed-batch rows above on your GPU.
+4. The explanation step (np.add.at loop) is separate from the transform; see 10_explain_speed.py for that.

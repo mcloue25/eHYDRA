@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+NonInvasiveFetalECGThorax1,44,False,0.05,bottom,0.1,0.10562713977407387,20
+NonInvasiveFetalECGThorax1,44,False,0.05,random,0.08,0.3136728893328681,20
+NonInvasiveFetalECGThorax1,44,False,0.05,top,0.45,0.5058152531241829,20
+NonInvasiveFetalECGThorax1,44,False,0.1,bottom,0.2,0.2575887368508778,20
+NonInvasiveFetalECGThorax1,44,False,0.1,random,0.2,0.40410258742943467,20
+NonInvasiveFetalECGThorax1,44,False,0.1,top,0.5,0.5055213064659155,20
+NonInvasiveFetalECGThorax1,44,False,0.2,bottom,0.5,0.43361165535635504,20
+NonInvasiveFetalECGThorax1,44,False,0.2,random,0.49000000000000005,0.46706394310743454,20
+NonInvasiveFetalECGThorax1,44,False,0.2,top,0.6,0.5725438631580595,20

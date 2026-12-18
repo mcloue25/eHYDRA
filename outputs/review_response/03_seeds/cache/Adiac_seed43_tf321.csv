@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+Adiac,43,True,0.05,bottom,0.2,0.5215177445606863,20
+Adiac,43,True,0.05,random,0.41,0.6949924663239173,20
+Adiac,43,True,0.05,top,0.3,0.7434370946073697,20
+Adiac,43,True,0.1,bottom,0.35,0.565517650587841,20
+Adiac,43,True,0.1,random,0.55,0.7365255753964342,20
+Adiac,43,True,0.1,top,0.55,0.5794548693087317,20
+Adiac,43,True,0.2,bottom,0.55,0.6570264316560166,20
+Adiac,43,True,0.2,random,0.86,0.8584570432371044,20
+Adiac,43,True,0.2,top,0.75,0.8577740609818821,20

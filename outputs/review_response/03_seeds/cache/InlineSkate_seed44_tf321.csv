@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+InlineSkate,44,True,0.05,bottom,0.35,0.3865766414547108,20
+InlineSkate,44,True,0.05,random,0.35,0.28408287681282784,20
+InlineSkate,44,True,0.05,top,0.65,0.441373025928382,20
+InlineSkate,44,True,0.1,bottom,0.55,0.43526901579968397,20
+InlineSkate,44,True,0.1,random,0.5599999999999999,0.41128652662347065,20
+InlineSkate,44,True,0.1,top,0.75,0.2999266611907524,20
+InlineSkate,44,True,0.2,bottom,0.65,0.23040850944262833,20
+InlineSkate,44,True,0.2,random,0.76,0.4194304257598248,20
+InlineSkate,44,True,0.2,top,0.8,0.2466959011549911,20

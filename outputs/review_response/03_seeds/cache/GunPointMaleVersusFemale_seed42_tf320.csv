@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+GunPointMaleVersusFemale,42,False,0.05,bottom,0.0,0.10221858989280763,20
+GunPointMaleVersusFemale,42,False,0.05,random,0.0,0.02926115431429968,20
+GunPointMaleVersusFemale,42,False,0.05,top,0.0,-0.11559298431318979,20
+GunPointMaleVersusFemale,42,False,0.1,bottom,0.0,0.11509603897459457,20
+GunPointMaleVersusFemale,42,False,0.1,random,0.0,0.061514215611023416,20
+GunPointMaleVersusFemale,42,False,0.1,top,0.0,-0.12236579433402736,20
+GunPointMaleVersusFemale,42,False,0.2,bottom,0.0,0.31910628762464216,20
+GunPointMaleVersusFemale,42,False,0.2,random,0.0,0.19514101691298957,20
+GunPointMaleVersusFemale,42,False,0.2,top,0.0,-0.12435752053473628,20

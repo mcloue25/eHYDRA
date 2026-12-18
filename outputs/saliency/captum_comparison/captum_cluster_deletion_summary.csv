@@ -1,7 +1,19 @@
 cluster,cluster_name,method,mean_aucs_top,mean_f1s,n_datasets
-1,Smooth / low-complexity,shapley_sampling,0.38510715022693043,0.3776294603766205,1
-1,Smooth / low-complexity,hydra,0.36519126170489763,0.3357727286089958,1
-1,Smooth / low-complexity,feature_ablation,0.29560721291100955,0.3056785242966743,1
+0,High-frequency / high-curvature,hydra,0.2466169015334473,-0.20267407024953213,8
+0,High-frequency / high-curvature,shapley_sampling,0.13394461824411596,-1.7384739950663959,8
+0,High-frequency / high-curvature,feature_ablation,0.12159427487541638,-0.45011105813594365,8
+0,High-frequency / high-curvature,mrsqm,0.1008789194569926,-0.6358611222014122,8
+1,Smooth / low-complexity,shapley_sampling,0.36382591931628666,-0.0921523612877429,37
+1,Smooth / low-complexity,mrsqm,0.35569437431157597,0.04346666778107842,11
+1,Smooth / low-complexity,feature_ablation,0.34725382565538326,-0.4469342924852338,37
+1,Smooth / low-complexity,hydra,0.2824864372923255,-0.525502183032777,37
 1,Smooth / low-complexity,tshap_centroid,0.26445167816640647,0.2753629230386867,1
 1,Smooth / low-complexity,tshap_zero,0.24926795672420193,0.2779957096451967,1
-1,Smooth / low-complexity,mrsqm,0.04275675919834956,-0.37273608957603277,1
+2,Short / moderately rough,shapley_sampling,0.44221058125806023,0.03391800318143309,40
+2,Short / moderately rough,feature_ablation,0.4411056660247572,0.09364832609484469,40
+2,Short / moderately rough,hydra,0.4127396887351169,-0.1667683085465036,40
+2,Short / moderately rough,mrsqm,0.18085799064079652,-0.3688921361825267,9
+3,Spiky / multi-class,hydra,0.4521761249179044,-0.025475714778625577,41
+3,Spiky / multi-class,feature_ablation,0.4101551132913291,0.01048930633999814,41
+3,Spiky / multi-class,shapley_sampling,0.40308776993654033,0.004909492071112867,41
+3,Spiky / multi-class,mrsqm,0.3037838270271076,-0.35445681746484253,10

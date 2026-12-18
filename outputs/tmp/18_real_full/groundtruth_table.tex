@@ -1,0 +1,27 @@
+\begin{table}[t]
+    \centering
+    \small
+    \caption{Agreement with ground truth (real), mean over units.}
+    \label{tab:gt_real}
+    \begin{tabular}{lcccccc}
+        \toprule
+        explainer & cosine\_similarity & confmat\_f1 & topk10\_iou & topk10\_precision & mag\_cos & composite \\
+        \midrule
+        eHYDRA (linear) & 0.591 & 0.357 & 0.364 & 0.765 & 0.673 & 0.438 \\
+        eHYDRA-exact & 0.641 & 0.363 & 0.330 & 0.697 & 0.647 & 0.445 \\
+        Unit weights & 0.025 & 0.170 & 0.316 & 0.668 & 0.515 & 0.170 \\
+        Sign-free weights & 0.033 & 0.171 & 0.354 & 0.746 & 0.544 & 0.186 \\
+        Random weights & 0.017 & 0.177 & 0.103 & 0.262 & 0.403 & 0.099 \\
+        Permuted weights & 0.019 & 0.176 & 0.160 & 0.383 & 0.454 & 0.118 \\
+        eMiniRocket (second model) & 0.165 & 0.208 & 0.116 & 0.263 & 0.391 & 0.163 \\
+        Amplitude |x-mean| & 0.010 & 0.178 & 0.173 & 0.422 & 0.427 & 0.120 \\
+        Signed deviation x-mean & -0.003 & 0.189 & 0.173 & 0.422 & 0.427 & 0.120 \\
+        Roughness |dx| & 0.070 & 0.246 & 0.319 & 0.670 & 0.624 & 0.211 \\
+        Local variance & 0.062 & 0.297 & 0.337 & 0.722 & 0.576 & 0.232 \\
+        Random saliency & 0.001 & 0.180 & 0.072 & 0.200 & 0.387 & 0.084 \\
+        Hybrid: exact x unit & 0.661 & 0.387 & 0.343 & 0.722 & 0.667 & 0.464 \\
+        Hybrid: sign(exact) x unit & 0.505 & 0.331 & 0.316 & 0.668 & 0.515 & 0.384 \\
+        eMiniRocket (centred) & 0.603 & 0.378 & 0.369 & 0.778 & 0.679 & 0.450 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

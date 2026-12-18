@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+EOGHorizontalSignal,44,False,0.05,bottom,0.05,0.2511184740938986,20
+EOGHorizontalSignal,44,False,0.05,random,0.18,0.3749712728561772,20
+EOGHorizontalSignal,44,False,0.05,top,0.2,0.3744568252001168,20
+EOGHorizontalSignal,44,False,0.1,bottom,0.3,0.2655991195016827,20
+EOGHorizontalSignal,44,False,0.1,random,0.3,0.537640051967147,20
+EOGHorizontalSignal,44,False,0.1,top,0.35,0.28263473218327234,20
+EOGHorizontalSignal,44,False,0.2,bottom,0.5,0.2947380437927324,20
+EOGHorizontalSignal,44,False,0.2,random,0.6,0.3969875604190416,20
+EOGHorizontalSignal,44,False,0.2,top,0.55,0.3207177039169137,20

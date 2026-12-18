@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+SonyAIBORobotSurface2,45,True,0.05,bottom,0.05,0.00988196235359928,20
+SonyAIBORobotSurface2,45,True,0.05,random,0.06,0.10906457014840294,20
+SonyAIBORobotSurface2,45,True,0.05,top,0.0,0.0065601596503111525,20
+SonyAIBORobotSurface2,45,True,0.1,bottom,0.05,0.019323903215590986,20
+SonyAIBORobotSurface2,45,True,0.1,random,0.039999999999999994,0.12440552638936471,20
+SonyAIBORobotSurface2,45,True,0.1,top,0.05,0.12855123082052639,20
+SonyAIBORobotSurface2,45,True,0.2,bottom,0.1,0.2100128162324749,20
+SonyAIBORobotSurface2,45,True,0.2,random,0.05,0.14456866112472838,20
+SonyAIBORobotSurface2,45,True,0.2,top,0.05,0.18890697428458728,20

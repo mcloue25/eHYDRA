@@ -1,0 +1,16 @@
+\begin{table}[t]
+    \centering
+    \small
+    \caption{eHYDRA deletion-curve scores under different importance rankings (mean over datasets).}
+    \label{tab:f1s_rankings}
+    \begin{tabular}{lcccc}
+        \toprule
+        Ranking rule & AUCS~top & AUCS~bottom & F1S~ & Datasets with AUCS~top<0 \\
+        \midrule
+        |S| (paper) & 0.342 & 0.251 & -0.255 & 22 \\
+        Signed evidence for predicted class & 0.435 & 0.151 & 0.053 & 14 \\
+        Positive part of signed evidence & 0.397 & 0.171 & -0.020 & 18 \\
+        Gross |contribution| & 0.334 & 0.250 & -0.232 & 25 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

@@ -1,0 +1,3 @@
+On NVIDIA GeForce RTX 3070 (TF32 off), the median eHYDRA explanation takes 191 ms with the per-series reference implementation, 21.3 ms with the batched implementation on a single series, and 0.20 ms per series when 256 series are explained together.
+
+Caveat to state with these numbers: competitors are timed as released, one series at a time, on the machine used for the paper; eHYDRA's projection is batched on the GPU. Report the number of model evaluations per explanation (O(1) for eHYDRA) alongside wall-clock time.

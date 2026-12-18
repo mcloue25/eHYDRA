@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+PigArtPressure,43,False,0.05,bottom,0.0,0.15129699667381669,20
+PigArtPressure,43,False,0.05,random,0.0,0.21263141270594574,20
+PigArtPressure,43,False,0.05,top,0.0,0.2148281131033165,20
+PigArtPressure,43,False,0.1,bottom,0.0,0.2464135625378804,20
+PigArtPressure,43,False,0.1,random,0.0,0.30886586007980965,20
+PigArtPressure,43,False,0.1,top,0.0,0.34966902753701107,20
+PigArtPressure,43,False,0.2,bottom,0.0,0.3702386631343606,20
+PigArtPressure,43,False,0.2,random,0.0,0.44580823872830055,20
+PigArtPressure,43,False,0.2,top,0.0,0.45447133759354125,20

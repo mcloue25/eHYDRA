@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+InsectWingbeatSound,42,False,0.05,bottom,0.1,0.2311731980171638,20
+InsectWingbeatSound,42,False,0.05,random,0.05,0.3158273353121401,20
+InsectWingbeatSound,42,False,0.05,top,0.1,0.47667025563372933,20
+InsectWingbeatSound,42,False,0.1,bottom,0.15,0.35177584995997,20
+InsectWingbeatSound,42,False,0.1,random,0.05,0.432434152662029,20
+InsectWingbeatSound,42,False,0.1,top,0.1,0.5476478560426743,20
+InsectWingbeatSound,42,False,0.2,bottom,0.1,0.5075326478596572,20
+InsectWingbeatSound,42,False,0.2,random,0.18,0.63291933016335,20
+InsectWingbeatSound,42,False,0.2,top,0.25,0.7028426004764243,20

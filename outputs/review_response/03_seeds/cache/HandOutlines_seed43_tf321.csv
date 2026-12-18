@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+HandOutlines,43,True,0.05,bottom,0.3,0.543138169206532,20
+HandOutlines,43,True,0.05,random,0.18,-0.0992417233698746,20
+HandOutlines,43,True,0.05,top,0.25,-0.5,20
+HandOutlines,43,True,0.1,bottom,0.35,0.6678053434941196,20
+HandOutlines,43,True,0.1,random,0.3,0.011042353411958023,20
+HandOutlines,43,True,0.1,top,0.25,-0.5,20
+HandOutlines,43,True,0.2,bottom,0.75,0.6022874464675448,20
+HandOutlines,43,True,0.2,random,0.2,-0.11082344676779114,20
+HandOutlines,43,True,0.2,top,0.25,-0.5,20

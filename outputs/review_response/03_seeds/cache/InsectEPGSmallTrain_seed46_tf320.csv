@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+InsectEPGSmallTrain,46,False,0.05,bottom,0.0,-0.015319544523763936,20
+InsectEPGSmallTrain,46,False,0.05,random,0.0,-0.00037474733047070943,20
+InsectEPGSmallTrain,46,False,0.05,top,0.0,0.04388571585134579,20
+InsectEPGSmallTrain,46,False,0.1,bottom,0.0,-0.022838711245559966,20
+InsectEPGSmallTrain,46,False,0.1,random,0.0,0.023559651639528834,20
+InsectEPGSmallTrain,46,False,0.1,top,0.0,0.07750472318205452,20
+InsectEPGSmallTrain,46,False,0.2,bottom,0.0,-0.03953377926956912,20
+InsectEPGSmallTrain,46,False,0.2,random,0.0,0.039242992032641075,20
+InsectEPGSmallTrain,46,False,0.2,top,0.0,0.12760778947226653,20

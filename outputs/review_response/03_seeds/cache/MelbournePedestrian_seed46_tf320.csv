@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+MelbournePedestrian,46,False,0.05,bottom,0.0,0.7343834406009571,20
+MelbournePedestrian,46,False,0.05,random,0.27,0.6382113956745609,20
+MelbournePedestrian,46,False,0.05,top,0.1,0.5211983427216607,20
+MelbournePedestrian,46,False,0.1,bottom,0.15,0.9394825106280388,20
+MelbournePedestrian,46,False,0.1,random,0.16,0.79890432535618,20
+MelbournePedestrian,46,False,0.1,top,0.0,0.701484403362611,20
+MelbournePedestrian,46,False,0.2,bottom,0.4,0.9709798322336869,20
+MelbournePedestrian,46,False,0.2,random,0.6,0.9623965358578461,20
+MelbournePedestrian,46,False,0.2,top,0.6,1.0,20

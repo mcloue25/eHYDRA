@@ -1,0 +1,16 @@
+\begin{table}[t]
+    \centering
+    \small
+    \caption{Median explanation time per series for the per-series reference implementation and the batched projection (same output).}
+    \label{tab:explain_speed}
+    \begin{tabular}{lcccccc}
+        \toprule
+        Series length & Datasets & Repo (ms) & Batched, 1 series (ms) & Batched, per series (ms) & Speed-up (1) & Speed-up (batched) \\
+        \midrule
+        701-1500 & 12 & 812.84 & 27.90 & 0.62 & 28.61 & 1303.86 \\
+        201-700 & 16 & 187.26 & 21.30 & 0.19 & 8.69 & 975.10 \\
+        <=200 & 10 & 29.91 & 14.11 & 0.07 & 2.12 & 450.93 \\
+        all & 38 & 191.37 & 21.33 & 0.20 & 8.75 & 980.71 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

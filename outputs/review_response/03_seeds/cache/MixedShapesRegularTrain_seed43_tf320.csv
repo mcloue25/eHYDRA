@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+MixedShapesRegularTrain,43,False,0.05,bottom,0.0,-0.09006049121715862,20
+MixedShapesRegularTrain,43,False,0.05,random,0.0,-0.0011507392471343026,20
+MixedShapesRegularTrain,43,False,0.05,top,0.0,-0.007187476386040006,20
+MixedShapesRegularTrain,43,False,0.1,bottom,0.0,0.06421359574089884,20
+MixedShapesRegularTrain,43,False,0.1,random,0.0,0.15792664530434466,20
+MixedShapesRegularTrain,43,False,0.1,top,0.0,0.2645094813211185,20
+MixedShapesRegularTrain,43,False,0.2,bottom,0.0,0.2470609668443038,20
+MixedShapesRegularTrain,43,False,0.2,random,0.02,0.4701343473580818,20
+MixedShapesRegularTrain,43,False,0.2,top,0.0,0.5710977803776962,20

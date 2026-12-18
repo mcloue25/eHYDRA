@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+DodgerLoopDay,44,False,0.05,bottom,0.2,0.10466772644551081,20
+DodgerLoopDay,44,False,0.05,random,0.2,0.2561399929073427,20
+DodgerLoopDay,44,False,0.05,top,0.15,0.24329574298897336,20
+DodgerLoopDay,44,False,0.1,bottom,0.15,0.18099455803600567,20
+DodgerLoopDay,44,False,0.1,random,0.28,0.1678011049295001,20
+DodgerLoopDay,44,False,0.1,top,0.25,0.2423232027194643,20
+DodgerLoopDay,44,False,0.2,bottom,0.2,0.0006624250081647687,20
+DodgerLoopDay,44,False,0.2,random,0.37,0.10488214938548643,20
+DodgerLoopDay,44,False,0.2,top,0.4,0.022021961699837233,20

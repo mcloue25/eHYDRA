@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+Meat,44,True,0.05,bottom,0.0,-0.663088281111747,20
+Meat,44,True,0.05,random,0.06,-0.6286639474169459,20
+Meat,44,True,0.05,top,0.05,-0.9,20
+Meat,44,True,0.1,bottom,0.05,0.4973416534709755,20
+Meat,44,True,0.1,random,0.04,-0.5232983180612923,20
+Meat,44,True,0.1,top,0.05,-1.0,20
+Meat,44,True,0.2,bottom,0.45,0.7292082907039085,20
+Meat,44,True,0.2,random,0.13,-0.4754968011469491,20
+Meat,44,True,0.2,top,0.05,-1.0,20

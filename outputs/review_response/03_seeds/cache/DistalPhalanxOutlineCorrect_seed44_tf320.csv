@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+DistalPhalanxOutlineCorrect,44,False,0.05,bottom,0.0,0.16438840455701823,20
+DistalPhalanxOutlineCorrect,44,False,0.05,random,0.18,0.3278620946788494,20
+DistalPhalanxOutlineCorrect,44,False,0.05,top,0.55,0.6532517099711196,20
+DistalPhalanxOutlineCorrect,44,False,0.1,bottom,0.2,0.13927382351038467,20
+DistalPhalanxOutlineCorrect,44,False,0.1,random,0.35,0.44442266150452625,20
+DistalPhalanxOutlineCorrect,44,False,0.1,top,0.65,0.6308569566685339,20
+DistalPhalanxOutlineCorrect,44,False,0.2,bottom,0.2,0.3596305449949678,20
+DistalPhalanxOutlineCorrect,44,False,0.2,random,0.52,0.5679133629974633,20
+DistalPhalanxOutlineCorrect,44,False,0.2,top,0.7,0.7429199281779856,20

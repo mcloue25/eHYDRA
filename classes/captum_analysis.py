@@ -584,31 +584,95 @@ class CaptumComparator:
 
 
 
+    # def plot_deletion_comparison(self):
+    #     ''' Function for plotting the deletion curve results between both runs
+    #     '''
+    #     methods = ["hydra", "shapley_sampling", "feature_ablation", "mrsqm"]
+    #     da = self.run_a._data["deletion"].set_index("method")
+    #     db = self.run_b._data["deletion"].set_index("method")
+    #     vals_a = [float(da.loc[m, "mean_aucs_top"]) if m in da.index else np.nan for m in methods]
+    #     vals_b = [float(db.loc[m, "mean_aucs_top"]) if m in db.index else np.nan for m in methods]
+    #     errs_a = [float(da.loc[m, "std_aucs_top"]) if m in da.index else np.nan for m in methods]
+    #     errs_b = [float(db.loc[m, "std_aucs_top"]) if m in db.index else np.nan for m in methods]
+
+    #     x = np.arange(len(methods))
+    #     width = 0.35
+    #     fig, ax = plt.subplots(figsize=(7, 4))
+    #     ax.bar(x - width / 2, vals_a, width, yerr=errs_a, capsize=3, label=self.run_a.label, color=METHOD_COLOURS.get("ehydra", "#4C72B0"), alpha=0.8)
+    #     ax.bar(x + width / 2, vals_b, width, yerr=errs_b, capsize=3, label=self.run_b.label, color=METHOD_COLOURS.get("shapley_sampling", "#DD8452"), alpha=0.8)
+    #     ax.set_xticks(x)
+    #     ax.set_xticklabels([METHOD_LABELS.get(m, m) for m in methods], rotation=12, ha="right")
+    #     ax.set_ylabel("Mean AUCS\u0303$_{top}$")
+    #     ax.set_title(f"Deletion curve: {self.run_a.label} vs {self.run_b.label}")
+    #     ax.legend(fontsize=8)
+    #     fig.tight_layout()
+    #     path = self.plot_dir / "comparison_deletion.png"
+    #     fig.savefig(path); plt.close(fig); print(f"  Saved: {path.name}")
+    #     return path
+
+
     def plot_deletion_comparison(self):
-        ''' Function for plotting the deletion curve results between both runs
+        ''' Two-panel comparison of both runs: mean AUCS~top (left) and mean score drop at
+            10% masking (right). Colour encodes the method, shade encodes the run
+            (run_a darker, run_b lighter), so the legend only needs to explain the shading.
         '''
         methods = ["hydra", "shapley_sampling", "feature_ablation", "mrsqm"]
+        # NOTE - result CSVs key eHYDRA as "hydra" but plot_config keys it as "ehydra"
+        to_cfg = {"hydra": "ehydra"}
+        cfg = lambda m: to_cfg.get(m, m)
+        labels = [METHOD_LABELS.get(cfg(m), cfg(m)).replace(" ", "\n") for m in methods]
+        colours = [METHOD_COLOURS.get(cfg(m), "#AAAAAA") for m in methods]
+ 
         da = self.run_a._data["deletion"].set_index("method")
         db = self.run_b._data["deletion"].set_index("method")
-        vals_a = [float(da.loc[m, "mean_aucs_top"]) if m in da.index else np.nan for m in methods]
-        vals_b = [float(db.loc[m, "mean_aucs_top"]) if m in db.index else np.nan for m in methods]
-        errs_a = [float(da.loc[m, "std_aucs_top"]) if m in da.index else np.nan for m in methods]
-        errs_b = [float(db.loc[m, "std_aucs_top"]) if m in db.index else np.nan for m in methods]
-
+        aucs_a = [float(da.loc[m, "mean_aucs_top"]) if m in da.index else np.nan for m in methods]
+        aucs_b = [float(db.loc[m, "mean_aucs_top"]) if m in db.index else np.nan for m in methods]
+ 
+        frac = min(FRACTIONS, key=lambda f: abs(f - 0.10))
+        def drops(run):
+            d = run._method_drops
+            d = d[np.isclose(d.fraction, frac)].set_index("method")
+            return [float(d.loc[m, "score_drop"]) if m in d.index else np.nan for m in methods]
+        drop_a, drop_b = drops(self.run_a), drops(self.run_b)
+ 
+        panels = [
+            (aucs_a, aucs_b, r"Deletion curve: mean $\widetilde{\mathrm{AUCS}}_{\mathrm{top}}$"),
+            (drop_a, drop_b, f"Score drop at {int(round(frac * 100))}% masking"),
+        ]
         x = np.arange(len(methods))
-        width = 0.35
-        fig, ax = plt.subplots(figsize=(7, 4))
-        ax.bar(x - width / 2, vals_a, width, yerr=errs_a, capsize=3, label=self.run_a.label, color=METHOD_COLOURS.get("ehydra", "#4C72B0"), alpha=0.8)
-        ax.bar(x + width / 2, vals_b, width, yerr=errs_b, capsize=3, label=self.run_b.label, color=METHOD_COLOURS.get("shapley_sampling", "#DD8452"), alpha=0.8)
-        ax.set_xticks(x)
-        ax.set_xticklabels([METHOD_LABELS.get(m, m) for m in methods], rotation=12, ha="right")
-        ax.set_ylabel("Mean AUCS\u0303$_{top}$")
-        ax.set_title(f"Deletion curve: {self.run_a.label} vs {self.run_b.label}")
-        ax.legend(fontsize=8)
-        fig.tight_layout()
+        width = 0.38
+        alpha_a, alpha_b = 0.95, 0.45
+ 
+        fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.3))
+        for ax, (vals_a, vals_b, title) in zip(axes, panels):
+            for offset, vals, alpha in ((-width / 2, vals_a, alpha_a), (width / 2, vals_b, alpha_b)):
+                bars = ax.bar(x + offset, vals, width, color=colours, alpha=alpha, edgecolor="none")
+                for bar, v in zip(bars, vals):
+                    if np.isnan(v):
+                        continue
+                    pad = 0.012 * (1 if v >= 0 else -1)
+                    ax.text(bar.get_x() + bar.get_width() / 2, v + pad, f"{v:.3f}", ha="center",
+                            va="bottom" if v >= 0 else "top", fontsize=7, color="#333333")
+            finite = [v for v in vals_a + vals_b if not np.isnan(v)]
+            ax.set_ylim(min(0, min(finite) * 1.3), max(finite) * 1.2)
+            ax.axhline(0, color="#999999", linewidth=0.8)
+            ax.set_xticks(x)
+            ax.set_xticklabels(labels, fontsize=8.5)
+            ax.set_title(title, fontsize=10)
+            ax.grid(False)
+            ax.get_yaxis().set_visible(False)
+            for side in ("left", "top", "right"):
+                ax.spines[side].set_visible(False)
+ 
+        from matplotlib.patches import Patch
+        handles = [Patch(facecolor="#555555", alpha=alpha_a), Patch(facecolor="#555555", alpha=alpha_b)]
+        fig.legend(handles, [self.run_a.label, self.run_b.label], loc="lower center", ncol=2,
+                   frameon=False, fontsize=8.5)
+        fig.tight_layout(rect=[0, 0.08, 1, 1])
         path = self.plot_dir / "comparison_deletion.png"
-        fig.savefig(path); plt.close(fig); print(f"  Saved: {path.name}")
+        fig.savefig(path, dpi=300, bbox_inches="tight"); plt.close(fig); print(f"  Saved: {path.name}")
         return path
+
 
 
 

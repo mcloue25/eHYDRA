@@ -1,0 +1,214 @@
+length,method,series,warmup,ms
+128,tshap_centroid,0,True,17.917285000009997
+128,eHYDRA-exact (1 series),0,True,725.9697049999829
+128,tshap_zero,0,True,3.461027000014383
+128,shapley_sampling,0,True,675.7054550000134
+128,"eHYDRA-lin (batched, 1 series)",0,True,37.03024200001437
+128,feature_ablation,0,True,27.293669000016507
+128,"eHYDRA-exact (batched, per series)",0,True,5.286977687500638
+128,tshap_train,0,True,52.39376899999115
+128,shapley_sampling,1,False,625.2362079999898
+128,"eHYDRA-exact (batched, per series)",1,False,0.6612303125006491
+128,eHYDRA-exact (1 series),1,False,10.275728999999956
+128,feature_ablation,1,False,26.72379500000943
+128,tshap_train,1,False,41.506413999996994
+128,tshap_centroid,1,False,3.0315680000114753
+128,"eHYDRA-lin (batched, 1 series)",1,False,15.652072000023054
+128,tshap_zero,1,False,2.4375130000180434
+128,tshap_centroid,2,False,2.3979930000166405
+128,feature_ablation,2,False,29.70263599999612
+128,tshap_train,2,False,35.39210400001025
+128,"eHYDRA-exact (batched, per series)",2,False,0.7798139375001512
+128,eHYDRA-exact (1 series),2,False,11.583121000001029
+128,"eHYDRA-lin (batched, 1 series)",2,False,15.58781099998896
+128,tshap_zero,2,False,2.6595740000061596
+128,shapley_sampling,2,False,618.5145770000133
+128,tshap_centroid,3,False,2.255584000010913
+128,"eHYDRA-lin (batched, 1 series)",3,False,14.339510000013433
+128,shapley_sampling,3,False,609.9787269999979
+128,tshap_train,3,False,34.35953999999697
+128,feature_ablation,3,False,30.50365100000363
+128,tshap_zero,3,False,2.5279470000043602
+128,eHYDRA-exact (1 series),3,False,11.712321999993947
+128,"eHYDRA-exact (batched, per series)",3,False,0.7306160624995783
+128,"eHYDRA-lin (batched, 1 series)",4,False,15.53168699999219
+128,eHYDRA-exact (1 series),4,False,10.520135000007258
+128,tshap_zero,4,False,2.2655240000233334
+128,feature_ablation,4,False,26.855492000009917
+128,"eHYDRA-exact (batched, per series)",4,False,0.6550158124998262
+128,tshap_centroid,4,False,2.2375679999981912
+128,shapley_sampling,4,False,609.8789950000025
+128,tshap_train,4,False,34.26142099999652
+128,shapley_sampling,5,False,619.6465740000008
+128,feature_ablation,5,False,26.274774999990314
+128,eHYDRA-exact (1 series),5,False,10.354137999996738
+128,"eHYDRA-lin (batched, 1 series)",5,False,14.100356000000147
+128,tshap_train,5,False,34.09047499999929
+128,tshap_zero,5,False,3.037019000004193
+128,tshap_centroid,5,False,2.3715089999996053
+128,"eHYDRA-exact (batched, per series)",5,False,0.7450001875000112
+512,tshap_centroid,0,True,22.762090000014723
+512,eHYDRA-exact (1 series),0,True,32.944901000007576
+512,tshap_zero,0,True,22.40167900001211
+512,shapley_sampling,0,True,846.4584710000054
+512,"eHYDRA-lin (batched, 1 series)",0,True,21.678121999997302
+512,feature_ablation,0,True,35.228371999977526
+512,"eHYDRA-exact (batched, per series)",0,True,1.7050283749995288
+512,tshap_train,0,True,1662.073362000001
+512,shapley_sampling,1,False,832.5051440000095
+512,"eHYDRA-exact (batched, per series)",1,False,0.962777437500506
+512,eHYDRA-exact (1 series),1,False,14.992844999994759
+512,feature_ablation,1,False,34.979076000013265
+512,tshap_train,1,False,1553.0463679999968
+512,tshap_centroid,1,False,21.81148299999336
+512,"eHYDRA-lin (batched, 1 series)",1,False,23.700113000018064
+512,tshap_zero,1,False,22.698431000009123
+512,tshap_centroid,2,False,22.413333999992346
+512,feature_ablation,2,False,40.35633200001598
+512,tshap_train,2,False,1548.50510899999
+512,"eHYDRA-exact (batched, per series)",2,False,1.1258218750000992
+512,eHYDRA-exact (1 series),2,False,17.087293000003
+512,"eHYDRA-lin (batched, 1 series)",2,False,23.233417000000145
+512,tshap_zero,2,False,21.749427000003152
+512,shapley_sampling,2,False,833.2977309999876
+512,tshap_centroid,3,False,24.72024200000078
+512,"eHYDRA-lin (batched, 1 series)",3,False,24.243825999974433
+512,shapley_sampling,3,False,844.7079710000196
+512,tshap_train,3,False,1558.6929800000178
+512,feature_ablation,3,False,40.38569100001155
+512,tshap_zero,3,False,22.63088499998389
+512,eHYDRA-exact (1 series),3,False,17.79826500001036
+512,"eHYDRA-exact (batched, per series)",3,False,1.0915912500006897
+512,"eHYDRA-lin (batched, 1 series)",4,False,23.123763999990388
+512,eHYDRA-exact (1 series),4,False,16.909752000003664
+512,tshap_zero,4,False,21.883037999998578
+512,feature_ablation,4,False,40.46752700000411
+512,"eHYDRA-exact (batched, per series)",4,False,1.105782499999819
+512,tshap_centroid,4,False,21.82454000001144
+512,shapley_sampling,4,False,847.2606679999899
+512,tshap_train,4,False,1552.9786820000027
+512,shapley_sampling,5,False,849.8021720000111
+512,feature_ablation,5,False,36.82392799998979
+512,eHYDRA-exact (1 series),5,False,16.310947999983227
+512,"eHYDRA-lin (batched, 1 series)",5,False,20.95135899998013
+512,tshap_train,5,False,1562.1916349999765
+512,tshap_zero,5,False,22.135599999955957
+512,tshap_centroid,5,False,22.51180299998623
+512,"eHYDRA-exact (batched, per series)",5,False,1.1325768124983426
+2048,tshap_centroid,0,True,545.2642279999509
+2048,eHYDRA-exact (1 series),0,True,42.61928099998613
+2048,tshap_zero,0,True,561.9150740000123
+2048,shapley_sampling,0,True,1091.104057999985
+2048,"eHYDRA-lin (batched, 1 series)",0,True,28.226026999959686
+2048,feature_ablation,0,True,44.47634399997469
+2048,"eHYDRA-exact (batched, per series)",0,True,2.411876000000035
+2048,tshap_train,0,True,127730.064954
+2048,shapley_sampling,1,False,1123.2537849999744
+2048,"eHYDRA-exact (batched, per series)",1,False,1.883766624999339
+2048,eHYDRA-exact (1 series),1,False,20.626988999993046
+2048,feature_ablation,1,False,45.85394000002907
+2048,tshap_centroid,1,False,568.4371439999722
+2048,"eHYDRA-lin (batched, 1 series)",1,False,31.738347000043632
+2048,tshap_zero,1,False,566.5210509999952
+2048,tshap_centroid,2,False,547.2824529999798
+2048,feature_ablation,2,False,53.07528599996658
+2048,"eHYDRA-exact (batched, per series)",2,False,1.8833013749990357
+2048,eHYDRA-exact (1 series),2,False,20.76467599999887
+2048,"eHYDRA-lin (batched, 1 series)",2,False,29.478745999995226
+2048,tshap_zero,2,False,567.1464539999533
+2048,shapley_sampling,2,False,1107.6757420000263
+2048,tshap_centroid,3,False,549.2534880000335
+2048,"eHYDRA-lin (batched, 1 series)",3,False,31.419554000024164
+2048,shapley_sampling,3,False,1100.566945999958
+2048,feature_ablation,3,False,45.73209400001588
+2048,tshap_zero,3,False,568.2020770000236
+2048,eHYDRA-exact (1 series),3,False,23.31587800000534
+2048,"eHYDRA-exact (batched, per series)",3,False,1.8320542499985493
+2048,"eHYDRA-lin (batched, 1 series)",4,False,29.48582900000929
+2048,eHYDRA-exact (1 series),4,False,20.661043000018253
+2048,tshap_zero,4,False,564.6893859999977
+2048,feature_ablation,4,False,50.98934800003008
+2048,"eHYDRA-exact (batched, per series)",4,False,1.884687749999614
+2048,tshap_centroid,4,False,547.0619230000011
+2048,shapley_sampling,4,False,1115.407255999969
+2048,shapley_sampling,5,False,1100.2194700000132
+2048,feature_ablation,5,False,45.341286999985186
+2048,eHYDRA-exact (1 series),5,False,20.845694999991338
+2048,"eHYDRA-lin (batched, 1 series)",5,False,28.049549000002116
+2048,tshap_zero,5,False,565.415014999985
+2048,tshap_centroid,5,False,544.1078310000194
+2048,"eHYDRA-exact (batched, per series)",5,False,1.860276687498441
+8192,tshap_centroid,0,True,26900.37346400004
+8192,shapley_sampling,0,True,2850.965761999987
+8192,eHYDRA-exact (1 series),0,True,39.57028799999307
+8192,"eHYDRA-lin (batched, 1 series)",0,True,45.881371999996645
+8192,tshap_zero,0,True,28175.83706099998
+8192,feature_ablation,0,True,101.82327699999405
+8192,"eHYDRA-exact (batched, per series)",0,True,16.425000249999044
+8192,"eHYDRA-lin (batched, 1 series)",1,False,40.013476000012815
+8192,"eHYDRA-exact (batched, per series)",1,False,9.270311562499245
+8192,feature_ablation,1,False,108.4549269999684
+8192,eHYDRA-exact (1 series),1,False,38.439512999957515
+8192,tshap_centroid,1,False,27094.747387999974
+8192,tshap_zero,1,False,28326.102453999963
+8192,shapley_sampling,1,False,2947.173576999944
+8192,feature_ablation,2,False,106.2523279999823
+8192,eHYDRA-exact (1 series),2,False,30.459959000040726
+8192,"eHYDRA-exact (batched, per series)",2,False,9.319857937498455
+8192,tshap_centroid,2,False,27015.271330000018
+8192,tshap_zero,2,False,28377.179528000055
+8192,"eHYDRA-lin (batched, 1 series)",2,False,42.240374000016345
+8192,shapley_sampling,2,False,2853.5014940000565
+8192,feature_ablation,3,False,106.80733300000611
+8192,"eHYDRA-exact (batched, per series)",3,False,9.354077937494765
+8192,tshap_centroid,3,False,27082.868888999998
+8192,shapley_sampling,3,False,2842.706184000008
+8192,"eHYDRA-lin (batched, 1 series)",3,False,53.65365600005134
+8192,tshap_zero,3,False,28474.24512400005
+8192,eHYDRA-exact (1 series),3,False,30.362943000000087
+8192,tshap_zero,4,False,28388.74638599998
+8192,"eHYDRA-lin (batched, 1 series)",4,False,42.50480999996853
+8192,eHYDRA-exact (1 series),4,False,27.56153199993605
+8192,shapley_sampling,4,False,2842.0177099999364
+8192,feature_ablation,4,False,100.50203299999794
+8192,tshap_centroid,4,False,27076.697157000013
+8192,"eHYDRA-exact (batched, per series)",4,False,8.96498937500212
+8192,"eHYDRA-exact (batched, per series)",5,False,8.937562062499183
+8192,shapley_sampling,5,False,2814.5458170000666
+8192,"eHYDRA-lin (batched, 1 series)",5,False,52.82488299997112
+8192,tshap_zero,5,False,28309.520839000015
+8192,tshap_centroid,5,False,26895.97702600008
+8192,eHYDRA-exact (1 series),5,False,30.458312999940063
+8192,feature_ablation,5,False,99.75475400005962
+32768,tshap_centroid,0,True,1432246.332369
+32768,shapley_sampling,0,True,15070.256493000215
+32768,eHYDRA-exact (1 series),0,True,465.3964079998332
+32768,"eHYDRA-lin (batched, 1 series)",0,True,72.99820199978058
+32768,tshap_zero,0,True,1444061.271087
+32768,feature_ablation,0,True,624.8690729998998
+32768,"eHYDRA-exact (batched, per series)",0,True,54.00612031249352
+32768,"eHYDRA-lin (batched, 1 series)",1,False,70.68332999961058
+32768,"eHYDRA-exact (batched, per series)",1,False,52.59052150000798
+32768,feature_ablation,1,False,670.4814170002464
+32768,eHYDRA-exact (1 series),1,False,62.180370000078256
+32768,shapley_sampling,1,False,15666.820365000149
+32768,feature_ablation,2,False,660.2198609998595
+32768,eHYDRA-exact (1 series),2,False,63.18553399978555
+32768,"eHYDRA-exact (batched, per series)",2,False,52.79718418751145
+32768,"eHYDRA-lin (batched, 1 series)",2,False,70.88481999971918
+32768,shapley_sampling,2,False,15008.658695000122
+32768,feature_ablation,3,False,646.9860710003559
+32768,"eHYDRA-exact (batched, per series)",3,False,52.86016481250044
+32768,shapley_sampling,3,False,15022.037121999801
+32768,"eHYDRA-lin (batched, 1 series)",3,False,88.27190199963297
+32768,eHYDRA-exact (1 series),3,False,64.2708670002321
+32768,"eHYDRA-lin (batched, 1 series)",4,False,74.57726699976774
+32768,eHYDRA-exact (1 series),4,False,62.03665600014574
+32768,shapley_sampling,4,False,15091.81059399998
+32768,feature_ablation,4,False,517.8745220000565
+32768,"eHYDRA-exact (batched, per series)",4,False,53.26425662499901
+32768,"eHYDRA-exact (batched, per series)",5,False,52.59397368749319
+32768,shapley_sampling,5,False,15322.804603999884
+32768,"eHYDRA-lin (batched, 1 series)",5,False,82.78089199984606
+32768,eHYDRA-exact (1 series),5,False,61.733344000003854
+32768,feature_ablation,5,False,630.4135099999257

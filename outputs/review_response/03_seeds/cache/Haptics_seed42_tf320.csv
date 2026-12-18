@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+Haptics,42,False,0.05,bottom,0.1,-0.0741888888840406,20
+Haptics,42,False,0.05,random,0.16,0.16521507829023094,20
+Haptics,42,False,0.05,top,0.3,0.19072429248438638,20
+Haptics,42,False,0.1,bottom,0.2,0.19278219793959636,20
+Haptics,42,False,0.1,random,0.22999999999999998,0.2678305327469074,20
+Haptics,42,False,0.1,top,0.35,0.30006714325940387,20
+Haptics,42,False,0.2,bottom,0.3,0.4355216235229486,20
+Haptics,42,False,0.2,random,0.29,0.40594045919055627,20
+Haptics,42,False,0.2,top,0.5,0.4078760530051018,20

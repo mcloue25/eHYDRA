@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+AllGestureWiimoteZ,42,False,0.05,bottom,0.0,-0.190863973222149,20
+AllGestureWiimoteZ,42,False,0.05,random,0.08,0.21600017355319928,20
+AllGestureWiimoteZ,42,False,0.05,top,0.45,0.7462767693067466,20
+AllGestureWiimoteZ,42,False,0.1,bottom,0.15,0.1097053662549857,20
+AllGestureWiimoteZ,42,False,0.1,random,0.25,0.6054043357608201,20
+AllGestureWiimoteZ,42,False,0.1,top,0.85,0.983034606565911,20
+AllGestureWiimoteZ,42,False,0.2,bottom,0.75,0.8588934301940603,20
+AllGestureWiimoteZ,42,False,0.2,random,0.8300000000000001,0.9315674110046178,20
+AllGestureWiimoteZ,42,False,0.2,top,1.0,1.0,20

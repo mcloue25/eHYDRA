@@ -1,0 +1,386 @@
+dataset,length,method,series,warmup,ms
+GunPoint,150,tshap_centroid,0,True,20.892599000944756
+GunPoint,150,shapley_sampling,0,True,856.8411509986618
+GunPoint,150,"eHYDRA (batched projection, 1 series)",0,True,197.66172999879927
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",0,True,70.0418999986141
+GunPoint,150,tshap_zero,0,True,6.901821998326341
+GunPoint,150,feature_ablation,0,True,33.68073100136826
+GunPoint,150,tshap_train,0,True,111.82900099811377
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",1,False,90.97705900057917
+GunPoint,150,tshap_train,1,False,97.01918200153159
+GunPoint,150,feature_ablation,1,False,36.97428500163369
+GunPoint,150,"eHYDRA (batched projection, 1 series)",1,False,20.719934000226203
+GunPoint,150,tshap_centroid,1,False,5.9989919973304495
+GunPoint,150,tshap_zero,1,False,5.837287000758806
+GunPoint,150,shapley_sampling,1,False,760.3824649995659
+GunPoint,150,feature_ablation,2,False,34.40069700081949
+GunPoint,150,"eHYDRA (batched projection, 1 series)",2,False,19.066799999563955
+GunPoint,150,tshap_train,2,False,88.23035499881371
+GunPoint,150,tshap_centroid,2,False,6.255134001548868
+GunPoint,150,tshap_zero,2,False,5.618044000584632
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",2,False,88.09062200089102
+GunPoint,150,shapley_sampling,2,False,732.4523870011035
+GunPoint,150,feature_ablation,3,False,31.342245001724223
+GunPoint,150,tshap_train,3,False,85.97993500006851
+GunPoint,150,tshap_centroid,3,False,6.242078998184297
+GunPoint,150,shapley_sampling,3,False,752.7399460013839
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",3,False,69.83572100216406
+GunPoint,150,tshap_zero,3,False,5.559534001804423
+GunPoint,150,"eHYDRA (batched projection, 1 series)",3,False,18.38557600058266
+GunPoint,150,tshap_zero,4,False,5.333077002433129
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",4,False,70.1429709988588
+GunPoint,150,"eHYDRA (batched projection, 1 series)",4,False,18.351792001340073
+GunPoint,150,shapley_sampling,4,False,737.8295680027804
+GunPoint,150,feature_ablation,4,False,31.860371000220766
+GunPoint,150,tshap_centroid,4,False,5.246183998679044
+GunPoint,150,tshap_train,4,False,87.32403800240718
+GunPoint,150,tshap_train,5,False,94.7381639998639
+GunPoint,150,shapley_sampling,5,False,758.6323180003092
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",5,False,68.96911899821134
+GunPoint,150,tshap_zero,5,False,5.44631000229856
+GunPoint,150,tshap_centroid,5,False,5.071433999546571
+GunPoint,150,"eHYDRA (batched projection, 1 series)",5,False,18.13102700180025
+GunPoint,150,feature_ablation,5,False,33.63904200159595
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",6,False,68.7456480009132
+GunPoint,150,"eHYDRA (batched projection, 1 series)",6,False,19.874752000760054
+GunPoint,150,shapley_sampling,6,False,809.1106629981368
+GunPoint,150,tshap_zero,6,False,5.736036000598688
+GunPoint,150,tshap_train,6,False,92.91225500055589
+GunPoint,150,tshap_centroid,6,False,6.471561999205733
+GunPoint,150,feature_ablation,6,False,41.601652999816
+GunPoint,150,tshap_centroid,7,False,6.225719000212848
+GunPoint,150,feature_ablation,7,False,38.93800399964675
+GunPoint,150,tshap_train,7,False,88.50938099931227
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",7,False,92.7249420019507
+GunPoint,150,tshap_zero,7,False,5.666965000273194
+GunPoint,150,"eHYDRA (batched projection, 1 series)",7,False,18.472129999281606
+GunPoint,150,shapley_sampling,7,False,771.222064999165
+GunPoint,150,tshap_zero,8,False,5.281260000629118
+GunPoint,150,"eHYDRA (batched projection, 1 series)",8,False,22.22830599930603
+GunPoint,150,tshap_centroid,8,False,5.450428001495311
+GunPoint,150,shapley_sampling,8,False,757.9974219988799
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",8,False,69.55853899853537
+GunPoint,150,tshap_train,8,False,88.51146500092
+GunPoint,150,feature_ablation,8,False,37.30225300023449
+GunPoint,150,"eHYDRA (batched projection, 1 series)",9,False,21.532725000724895
+GunPoint,150,feature_ablation,9,False,35.66794399739592
+GunPoint,150,tshap_zero,9,False,5.676002998370677
+GunPoint,150,tshap_train,9,False,90.9512310026912
+GunPoint,150,tshap_centroid,9,False,6.657572001131484
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",9,False,91.13595899907523
+GunPoint,150,shapley_sampling,9,False,761.0436999966623
+GunPoint,150,feature_ablation,10,False,31.550215997413034
+GunPoint,150,"eHYDRA (model.explain, as in the paper)",10,False,70.04045700159622
+GunPoint,150,tshap_zero,10,False,5.480503998114727
+GunPoint,150,shapley_sampling,10,False,805.1874109987693
+GunPoint,150,tshap_train,10,False,90.06865899937111
+GunPoint,150,"eHYDRA (batched projection, 1 series)",10,False,20.55628599919146
+GunPoint,150,tshap_centroid,10,False,5.947214001935208
+Coffee,286,tshap_centroid,0,True,21.666327000275487
+Coffee,286,shapley_sampling,0,True,945.7110410003224
+Coffee,286,"eHYDRA (batched projection, 1 series)",0,True,23.926204001327278
+Coffee,286,"eHYDRA (model.explain, as in the paper)",0,True,153.18631299669505
+Coffee,286,tshap_zero,0,True,19.010332998732338
+Coffee,286,feature_ablation,0,True,41.02981500182068
+Coffee,286,tshap_train,0,True,401.0953530014376
+Coffee,286,"eHYDRA (model.explain, as in the paper)",1,False,171.92747900116956
+Coffee,286,tshap_train,1,False,381.94044699775986
+Coffee,286,feature_ablation,1,False,41.06632399998489
+Coffee,286,"eHYDRA (batched projection, 1 series)",1,False,24.779291998129338
+Coffee,286,tshap_centroid,1,False,19.060657999943942
+Coffee,286,tshap_zero,1,False,17.757844001607737
+Coffee,286,shapley_sampling,1,False,833.2559789996594
+Coffee,286,feature_ablation,2,False,35.6795659972704
+Coffee,286,"eHYDRA (batched projection, 1 series)",2,False,21.53288499903283
+Coffee,286,tshap_train,2,False,382.664210999792
+Coffee,286,tshap_centroid,2,False,17.658396001934307
+Coffee,286,tshap_zero,2,False,17.515847997856326
+Coffee,286,"eHYDRA (model.explain, as in the paper)",2,False,176.1862530001963
+Coffee,286,shapley_sampling,2,False,820.9907719974581
+Coffee,286,feature_ablation,3,False,34.86731600060011
+Coffee,286,tshap_train,3,False,381.68815199969686
+Coffee,286,tshap_centroid,3,False,17.569618998095393
+Coffee,286,shapley_sampling,3,False,847.0662149993586
+Coffee,286,"eHYDRA (model.explain, as in the paper)",3,False,153.12146200085408
+Coffee,286,tshap_zero,3,False,16.203986000618897
+Coffee,286,"eHYDRA (batched projection, 1 series)",3,False,24.292775000503752
+Coffee,286,tshap_zero,4,False,17.639500001678243
+Coffee,286,"eHYDRA (model.explain, as in the paper)",4,False,176.65684899839107
+Coffee,286,"eHYDRA (batched projection, 1 series)",4,False,21.944910997262923
+Coffee,286,shapley_sampling,4,False,841.4232960021764
+Coffee,286,feature_ablation,4,False,36.29502499825321
+Coffee,286,tshap_centroid,4,False,15.384572001494234
+Coffee,286,tshap_train,4,False,396.1553759982053
+Coffee,286,tshap_train,5,False,398.0626599986863
+Coffee,286,shapley_sampling,5,False,850.5997020001814
+Coffee,286,"eHYDRA (model.explain, as in the paper)",5,False,153.84826100125792
+Coffee,286,tshap_zero,5,False,20.530137000605464
+Coffee,286,tshap_centroid,5,False,17.937912998604588
+Coffee,286,"eHYDRA (batched projection, 1 series)",5,False,24.460189997626003
+Coffee,286,feature_ablation,5,False,41.780909999943106
+Coffee,286,"eHYDRA (model.explain, as in the paper)",6,False,155.62745200077188
+Coffee,286,"eHYDRA (batched projection, 1 series)",6,False,21.963415998470737
+Coffee,286,shapley_sampling,6,False,846.3308009995671
+Coffee,286,tshap_zero,6,False,18.744922999758273
+Coffee,286,tshap_train,6,False,400.3733329991519
+Coffee,286,tshap_centroid,6,False,17.695806000119774
+Coffee,286,feature_ablation,6,False,40.67723999833106
+Coffee,286,tshap_centroid,7,False,17.734790002577938
+Coffee,286,feature_ablation,7,False,41.01603900198825
+Coffee,286,tshap_train,7,False,396.39130100113107
+Coffee,286,"eHYDRA (model.explain, as in the paper)",7,False,175.40809699858073
+Coffee,286,tshap_zero,7,False,15.442963001987664
+Coffee,286,"eHYDRA (batched projection, 1 series)",7,False,24.264270999992732
+Coffee,286,shapley_sampling,7,False,848.902605001058
+Coffee,286,tshap_zero,8,False,15.928327000438003
+Coffee,286,"eHYDRA (batched projection, 1 series)",8,False,24.332569999387488
+Coffee,286,tshap_centroid,8,False,17.095105002226774
+Coffee,286,shapley_sampling,8,False,857.317186997534
+Coffee,286,"eHYDRA (model.explain, as in the paper)",8,False,151.9681589998072
+Coffee,286,tshap_train,8,False,390.13912299924414
+Coffee,286,feature_ablation,8,False,44.117280998762
+Coffee,286,"eHYDRA (batched projection, 1 series)",9,False,36.57000300154323
+Coffee,286,feature_ablation,9,False,36.811629001022084
+Coffee,286,tshap_zero,9,False,15.501502999541117
+Coffee,286,tshap_train,9,False,392.52834400031134
+Coffee,286,tshap_centroid,9,False,17.694104000838706
+Coffee,286,"eHYDRA (model.explain, as in the paper)",9,False,177.30108199975803
+Coffee,286,shapley_sampling,9,False,838.315088996751
+Coffee,286,feature_ablation,10,False,36.00175199972
+Coffee,286,"eHYDRA (model.explain, as in the paper)",10,False,154.15545900032157
+Coffee,286,tshap_zero,10,False,18.944548999570543
+Coffee,286,shapley_sampling,10,False,845.9302749979543
+Coffee,286,tshap_train,10,False,379.6679959996254
+Coffee,286,"eHYDRA (batched projection, 1 series)",10,False,24.414433999481844
+Coffee,286,tshap_centroid,10,False,17.147865000879392
+ItalyPowerDemand,24,tshap_centroid,0,True,7.485330999770667
+ItalyPowerDemand,24,shapley_sampling,0,True,428.98450199936633
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",0,True,7.9003729988471605
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",0,True,6.5512619985383935
+ItalyPowerDemand,24,tshap_zero,0,True,1.545322000310989
+ItalyPowerDemand,24,feature_ablation,0,True,18.603307002194924
+ItalyPowerDemand,24,tshap_train,0,True,21.453465000377037
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",1,False,9.073393001017394
+ItalyPowerDemand,24,tshap_train,1,False,17.813799000578
+ItalyPowerDemand,24,feature_ablation,1,False,21.57120699848747
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",1,False,8.519570001226384
+ItalyPowerDemand,24,tshap_centroid,1,False,1.8078260000038426
+ItalyPowerDemand,24,tshap_zero,1,False,1.6473430005135015
+ItalyPowerDemand,24,shapley_sampling,1,False,428.4839399988414
+ItalyPowerDemand,24,feature_ablation,2,False,18.353114999626996
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",2,False,7.89063500269549
+ItalyPowerDemand,24,tshap_train,2,False,15.11331199799315
+ItalyPowerDemand,24,tshap_centroid,2,False,2.1487579979293514
+ItalyPowerDemand,24,tshap_zero,2,False,1.601686999492813
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",2,False,8.467571999062784
+ItalyPowerDemand,24,shapley_sampling,2,False,423.5941479964822
+ItalyPowerDemand,24,feature_ablation,3,False,18.84886900006677
+ItalyPowerDemand,24,tshap_train,3,False,15.213699996820651
+ItalyPowerDemand,24,tshap_centroid,3,False,2.1588870004052296
+ItalyPowerDemand,24,shapley_sampling,3,False,431.183084998338
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",3,False,6.572872000106145
+ItalyPowerDemand,24,tshap_zero,3,False,1.5605299995513633
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",3,False,8.063801000389503
+ItalyPowerDemand,24,tshap_zero,4,False,1.7230760022357572
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",4,False,6.577160998858744
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",4,False,8.023344998946413
+ItalyPowerDemand,24,shapley_sampling,4,False,414.8118329976569
+ItalyPowerDemand,24,feature_ablation,4,False,19.466783000098076
+ItalyPowerDemand,24,tshap_centroid,4,False,1.519091998488875
+ItalyPowerDemand,24,tshap_train,4,False,17.754517000867054
+ItalyPowerDemand,24,tshap_train,5,False,17.68421500310069
+ItalyPowerDemand,24,shapley_sampling,5,False,422.2770070009574
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",5,False,6.517408000945579
+ItalyPowerDemand,24,tshap_zero,5,False,1.5602889980073087
+ItalyPowerDemand,24,tshap_centroid,5,False,1.4701799991598818
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",5,False,7.611018998431973
+ItalyPowerDemand,24,feature_ablation,5,False,18.48541499930434
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",6,False,6.474166999396402
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",6,False,7.6649199982057326
+ItalyPowerDemand,24,shapley_sampling,6,False,410.5275920010172
+ItalyPowerDemand,24,tshap_zero,6,False,1.491600000008475
+ItalyPowerDemand,24,tshap_train,6,False,15.730303999589523
+ItalyPowerDemand,24,tshap_centroid,6,False,2.1651089991792105
+ItalyPowerDemand,24,feature_ablation,6,False,20.654110001487425
+ItalyPowerDemand,24,tshap_centroid,7,False,1.633027000934817
+ItalyPowerDemand,24,feature_ablation,7,False,19.967486001405632
+ItalyPowerDemand,24,tshap_train,7,False,16.82736099974136
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",7,False,9.220649997587316
+ItalyPowerDemand,24,tshap_zero,7,False,1.7442049975215923
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",7,False,8.57985299808206
+ItalyPowerDemand,24,shapley_sampling,7,False,421.7083660005301
+ItalyPowerDemand,24,tshap_zero,8,False,1.4980220003053546
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",8,False,7.5268900000082795
+ItalyPowerDemand,24,tshap_centroid,8,False,1.4571849969797768
+ItalyPowerDemand,24,shapley_sampling,8,False,410.4376230025082
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",8,False,6.38052000067546
+ItalyPowerDemand,24,tshap_train,8,False,18.077806998917367
+ItalyPowerDemand,24,feature_ablation,8,False,21.269589000439737
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",9,False,8.729345001484035
+ItalyPowerDemand,24,feature_ablation,9,False,20.22316799775581
+ItalyPowerDemand,24,tshap_zero,9,False,1.6970369979389943
+ItalyPowerDemand,24,tshap_train,9,False,21.68845800042618
+ItalyPowerDemand,24,tshap_centroid,9,False,2.2576939991267864
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",9,False,8.869168999808608
+ItalyPowerDemand,24,shapley_sampling,9,False,419.8191670002416
+ItalyPowerDemand,24,feature_ablation,10,False,18.36712099975557
+ItalyPowerDemand,24,"eHYDRA (model.explain, as in the paper)",10,False,6.683891999273328
+ItalyPowerDemand,24,tshap_zero,10,False,1.568965999467764
+ItalyPowerDemand,24,shapley_sampling,10,False,411.35438899800647
+ItalyPowerDemand,24,tshap_train,10,False,17.547247000038624
+ItalyPowerDemand,24,"eHYDRA (batched projection, 1 series)",10,False,9.0229579982406
+ItalyPowerDemand,24,tshap_centroid,10,False,1.773039999534376
+Beef,470,tshap_centroid,0,True,51.62239000128466
+Beef,470,shapley_sampling,0,True,870.5682910003816
+Beef,470,"eHYDRA (batched projection, 1 series)",0,True,26.37969599891221
+Beef,470,"eHYDRA (model.explain, as in the paper)",0,True,254.75014699986787
+Beef,470,tshap_zero,0,True,40.045150999503676
+Beef,470,feature_ablation,0,True,40.67915400082711
+Beef,470,tshap_train,0,True,2007.985940999788
+Beef,470,"eHYDRA (model.explain, as in the paper)",1,False,275.1862559998699
+Beef,470,tshap_train,1,False,1859.131848999823
+Beef,470,feature_ablation,1,False,43.349734998628264
+Beef,470,"eHYDRA (batched projection, 1 series)",1,False,26.02006799861556
+Beef,470,tshap_centroid,1,False,39.76717699697474
+Beef,470,tshap_zero,1,False,44.6774859992729
+Beef,470,shapley_sampling,1,False,878.2859899984032
+Beef,470,feature_ablation,2,False,36.06083399790805
+Beef,470,"eHYDRA (batched projection, 1 series)",2,False,21.812412000144832
+Beef,470,tshap_train,2,False,1821.8139769996924
+Beef,470,tshap_centroid,2,False,44.02486700200825
+Beef,470,tshap_zero,2,False,44.37132999737514
+Beef,470,"eHYDRA (model.explain, as in the paper)",2,False,275.3091980011959
+Beef,470,shapley_sampling,2,False,869.0415239980211
+Beef,470,feature_ablation,3,False,36.62219200123218
+Beef,470,tshap_train,3,False,1865.797616999771
+Beef,470,tshap_centroid,3,False,44.04632699879585
+Beef,470,shapley_sampling,3,False,876.2200379969727
+Beef,470,"eHYDRA (model.explain, as in the paper)",3,False,257.1672909980407
+Beef,470,tshap_zero,3,False,43.48536099860212
+Beef,470,"eHYDRA (batched projection, 1 series)",3,False,24.641471001814352
+Beef,470,tshap_zero,4,False,44.6857019996969
+Beef,470,"eHYDRA (model.explain, as in the paper)",4,False,282.3704300026293
+Beef,470,"eHYDRA (batched projection, 1 series)",4,False,22.887658000399824
+Beef,470,shapley_sampling,4,False,859.0130219999992
+Beef,470,feature_ablation,4,False,37.7590730022348
+Beef,470,tshap_centroid,4,False,39.89186100079678
+Beef,470,tshap_train,4,False,1843.7482489971444
+Beef,470,tshap_train,5,False,1885.3966990027402
+Beef,470,shapley_sampling,5,False,864.222256001085
+Beef,470,"eHYDRA (model.explain, as in the paper)",5,False,258.3473029990273
+Beef,470,tshap_zero,5,False,40.082619998429436
+Beef,470,tshap_centroid,5,False,44.49936099990737
+Beef,470,"eHYDRA (batched projection, 1 series)",5,False,24.999295001180144
+Beef,470,feature_ablation,5,False,41.659851998701924
+Beef,470,"eHYDRA (model.explain, as in the paper)",6,False,258.4589239995694
+Beef,470,"eHYDRA (batched projection, 1 series)",6,False,23.065311997925164
+Beef,470,shapley_sampling,6,False,858.7432330023148
+Beef,470,tshap_zero,6,False,39.520251000794815
+Beef,470,tshap_train,6,False,1873.6032920023717
+Beef,470,tshap_centroid,6,False,44.50290800014045
+Beef,470,feature_ablation,6,False,43.39401900142548
+Beef,470,tshap_centroid,7,False,44.00368799906573
+Beef,470,feature_ablation,7,False,42.428590000781696
+Beef,470,tshap_train,7,False,1827.6838550009415
+Beef,470,"eHYDRA (model.explain, as in the paper)",7,False,274.97451700037345
+Beef,470,tshap_zero,7,False,39.99520599973039
+Beef,470,"eHYDRA (batched projection, 1 series)",7,False,24.187717001041165
+Beef,470,shapley_sampling,7,False,874.9586009980703
+Beef,470,tshap_zero,8,False,39.865803002612665
+Beef,470,"eHYDRA (batched projection, 1 series)",8,False,24.513371001376072
+Beef,470,tshap_centroid,8,False,44.53189199921326
+Beef,470,shapley_sampling,8,False,870.1067210022302
+Beef,470,"eHYDRA (model.explain, as in the paper)",8,False,250.72310000177822
+Beef,470,tshap_train,8,False,1823.3749979990534
+Beef,470,feature_ablation,8,False,41.730515000381274
+Beef,470,"eHYDRA (batched projection, 1 series)",9,False,24.33170800213702
+Beef,470,feature_ablation,9,False,37.852931000088574
+Beef,470,tshap_zero,9,False,40.084403997752815
+Beef,470,tshap_train,9,False,1813.5167360014748
+Beef,470,tshap_centroid,9,False,44.067167000321206
+Beef,470,"eHYDRA (model.explain, as in the paper)",9,False,279.6921850022045
+Beef,470,shapley_sampling,9,False,868.2903089975298
+Beef,470,feature_ablation,10,False,38.205143999221036
+Beef,470,"eHYDRA (model.explain, as in the paper)",10,False,255.8135500003118
+Beef,470,tshap_zero,10,False,40.383207000559196
+Beef,470,shapley_sampling,10,False,877.5543410010869
+Beef,470,tshap_train,10,False,1836.7093580018263
+Beef,470,"eHYDRA (batched projection, 1 series)",10,False,24.863178998202784
+Beef,470,tshap_centroid,10,False,43.58401699937531
+ACSF1,1460,tshap_centroid,0,True,511.10159100062447
+ACSF1,1460,shapley_sampling,0,True,1123.6013130001083
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",0,True,29.91359299994656
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",0,True,1037.0665320006083
+ACSF1,1460,tshap_zero,0,True,513.427371999569
+ACSF1,1460,feature_ablation,0,True,51.96314199929475
+ACSF1,1460,tshap_train,0,True,55254.401117999805
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",1,False,1040.2853860032337
+ACSF1,1460,tshap_train,1,False,54734.632629999396
+ACSF1,1460,feature_ablation,1,False,46.70367400103714
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",1,False,29.061608998745214
+ACSF1,1460,tshap_centroid,1,False,505.7721910015971
+ACSF1,1460,tshap_zero,1,False,507.4859890009975
+ACSF1,1460,shapley_sampling,1,False,1124.9326309989556
+ACSF1,1460,feature_ablation,2,False,46.37188899869216
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",2,False,32.09844899902237
+ACSF1,1460,tshap_train,2,False,54458.31584500047
+ACSF1,1460,tshap_centroid,2,False,515.0063870023587
+ACSF1,1460,tshap_zero,2,False,512.7627500005474
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",2,False,1041.4099340014218
+ACSF1,1460,shapley_sampling,2,False,1098.9394729986088
+ACSF1,1460,feature_ablation,3,False,46.781891000136966
+ACSF1,1460,tshap_train,3,False,54106.617599001765
+ACSF1,1460,tshap_centroid,3,False,513.9467000008153
+ACSF1,1460,shapley_sampling,3,False,1133.1717319990275
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",3,False,1037.454533001437
+ACSF1,1460,tshap_zero,3,False,505.905222002184
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",3,False,44.14272900248761
+ACSF1,1460,tshap_zero,4,False,505.27901200257475
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",4,False,1059.1896200021438
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",4,False,29.250214000057895
+ACSF1,1460,shapley_sampling,4,False,1109.465592999186
+ACSF1,1460,feature_ablation,4,False,46.87777200160781
+ACSF1,1460,tshap_centroid,4,False,509.2345929988369
+ACSF1,1460,tshap_train,4,False,53757.56846100194
+ACSF1,1460,tshap_train,5,False,53680.5127660009
+ACSF1,1460,shapley_sampling,5,False,1084.1554529979476
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",5,False,1015.936089999741
+ACSF1,1460,tshap_zero,5,False,521.3054100022418
+ACSF1,1460,tshap_centroid,5,False,517.3475349984074
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",5,False,32.965470003546216
+ACSF1,1460,feature_ablation,5,False,50.31763900115038
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",6,False,1035.3128730021126
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",6,False,29.6916430015699
+ACSF1,1460,shapley_sampling,6,False,1105.946342999232
+ACSF1,1460,tshap_zero,6,False,506.47932100036996
+ACSF1,1460,tshap_train,6,False,53525.62926599785
+ACSF1,1460,tshap_centroid,6,False,502.49546600025496
+ACSF1,1460,feature_ablation,6,False,53.16149600184872
+ACSF1,1460,tshap_centroid,7,False,507.8142560014385
+ACSF1,1460,feature_ablation,7,False,52.48289800147177
+ACSF1,1460,tshap_train,7,False,53746.11211299998
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",7,False,1027.6193199970294
+ACSF1,1460,tshap_zero,7,False,499.86431999786873
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",7,False,54.07606900189421
+ACSF1,1460,shapley_sampling,7,False,1099.6240640015458
+ACSF1,1460,tshap_zero,8,False,509.24984000084805
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",8,False,50.03578800096875
+ACSF1,1460,tshap_centroid,8,False,508.47567199889454
+ACSF1,1460,shapley_sampling,8,False,1117.8672399983043
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",8,False,1043.1248890017741
+ACSF1,1460,tshap_train,8,False,53749.5580040013
+ACSF1,1460,feature_ablation,8,False,47.32361899732496
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",9,False,29.66382099839393
+ACSF1,1460,feature_ablation,9,False,45.843700998375425
+ACSF1,1460,tshap_zero,9,False,506.55808900046395
+ACSF1,1460,tshap_train,9,False,53604.74341100053
+ACSF1,1460,tshap_centroid,9,False,505.03212500188965
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",9,False,1055.2435989993683
+ACSF1,1460,shapley_sampling,9,False,1105.738100999588
+ACSF1,1460,feature_ablation,10,False,46.7758769991633
+ACSF1,1460,"eHYDRA (model.explain, as in the paper)",10,False,1044.4256490009138
+ACSF1,1460,tshap_zero,10,False,506.00066900005913
+ACSF1,1460,shapley_sampling,10,False,1119.991219999065
+ACSF1,1460,tshap_train,10,False,53520.26542100066
+ACSF1,1460,"eHYDRA (batched projection, 1 series)",10,False,30.109461000392912
+ACSF1,1460,tshap_centroid,10,False,503.5202559993195

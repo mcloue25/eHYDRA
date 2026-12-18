@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+CinCECGTorso,42,False,0.05,bottom,0.0,0.12760917729250906,20
+CinCECGTorso,42,False,0.05,random,0.0,0.15099782222168753,20
+CinCECGTorso,42,False,0.05,top,0.05,0.2586482601171204,20
+CinCECGTorso,42,False,0.1,bottom,0.0,0.15540139747048004,20
+CinCECGTorso,42,False,0.1,random,0.01,0.2150248120957558,20
+CinCECGTorso,42,False,0.1,top,0.05,0.32867201095450793,20
+CinCECGTorso,42,False,0.2,bottom,0.0,0.33210534057838287,20
+CinCECGTorso,42,False,0.2,random,0.04,0.34375945765066823,20
+CinCECGTorso,42,False,0.2,top,0.2,0.4595013863687555,20

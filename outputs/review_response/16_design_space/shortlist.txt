@@ -1,0 +1,12 @@
+paper
+min_mode=abs_act+branch=diff+post=box5
+weight=contrib_nomu+min_mode=abs_act+branch=diff+post=box5
+min_mode=abs_act+branch=diff+dil=inv_sqrt_d+post=box5
+weight=contrib_nomu+branch=diff+post=box5
+min_mode=abs_act+branch=diff
+feats=max_only+branch=diff+post=box5
+weight=contrib+spread=tapprod
+weight=contrib+edge=renorm
+weight=permuted
+weight=random
+weight=unit

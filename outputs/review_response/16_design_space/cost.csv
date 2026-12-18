@@ -1,0 +1,13 @@
+spec,dataset,ms_per_series
+paper,SemgHandSubjectCh2,0.9338886874274976
+min_mode=abs_act+branch=diff+post=box5,SemgHandSubjectCh2,0.7574954687470381
+weight=contrib_nomu+min_mode=abs_act+branch=diff+post=box5,SemgHandSubjectCh2,0.9408402187318643
+min_mode=abs_act+branch=diff+dil=inv_sqrt_d+post=box5,SemgHandSubjectCh2,0.7446900938248291
+weight=contrib_nomu+branch=diff+post=box5,SemgHandSubjectCh2,0.938154531240798
+min_mode=abs_act+branch=diff,SemgHandSubjectCh2,0.7439468124630366
+feats=max_only+branch=diff+post=box5,SemgHandSubjectCh2,0.7110216562296046
+weight=contrib+spread=tapprod,SemgHandSubjectCh2,2.6648824687072192
+weight=contrib+edge=renorm,SemgHandSubjectCh2,1.2872941562136475
+weight=permuted,SemgHandSubjectCh2,0.8999616562732626
+weight=random,SemgHandSubjectCh2,0.9370743750878319
+weight=unit,SemgHandSubjectCh2,0.9314738438206405

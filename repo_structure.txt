@@ -1,0 +1,1542 @@
+eHYDRA/
+├── classes/
+│   ├── models/
+│   │   ├── hydra_original/
+│   │   │   ├── __init__.py
+│   │   │   ├── hydra.py
+│   │   │   ├── hydra_multivariate.py
+│   │   │   └── softmax.py
+│   │   ├── hydra_explainable.py
+│   │   ├── hydra_margin_explainable.py
+│   │   ├── lr_explainable.py
+│   │   ├── mrsqm_explainable.py
+│   │   └── optimised_hydra.py
+│   ├── __init__.py
+│   ├── captum_analysis.py
+│   ├── captum_comparison.py
+│   ├── cluster_analysis.py
+│   ├── clustering.py
+│   ├── confidence_stratification.py
+│   ├── design_space.py
+│   ├── dtw_1nn.py
+│   ├── fast_eval.py
+│   ├── fast_projection.py
+│   ├── feature_ablation_sensitivity.py
+│   ├── margin_saliency_evaluation.py
+│   ├── minirocket_lite.py
+│   ├── morphology_disagreement.py
+│   ├── multirocket_lite.py
+│   ├── perturbation_analysis.py
+│   ├── perturbation_robustness.py
+│   ├── qualitative_plots.py
+│   ├── rocket_lite.py
+│   ├── saliency_ablation.py
+│   ├── saliency_analysis.py
+│   ├── saliency_evaluator.py
+│   ├── sanity_checks.py
+│   ├── stats_utils.py
+│   └── windowshap.py
+├── data/
+│   ├── synthetic_dataset/
+│   │   ├── ground_truth_evaluation/
+│   │   │   ├── feature_ablation/
+│   │   │   │   ├── all_clusters_fa_grid_summary.json
+│   │   │   │   ├── high_frequency_fa_grid_summary.csv
+│   │   │   │   ├── high_frequency_fa_per_sample.csv
+│   │   │   │   ├── short_rough_fa_grid_summary.csv
+│   │   │   │   ├── short_rough_fa_per_sample.csv
+│   │   │   │   ├── smooth_fa_grid_summary.csv
+│   │   │   │   ├── smooth_fa_per_sample.csv
+│   │   │   │   ├── spiky_fa_grid_summary.csv
+│   │   │   │   └── spiky_fa_per_sample.csv
+│   │   │   ├── all_clusters_summary.json
+│   │   │   ├── cross_cluster_comparison.csv
+│   │   │   ├── fa_vs_hydra_ground_truth.csv
+│   │   │   ├── high_frequency_arrays.npz
+│   │   │   ├── high_frequency_per_sample.csv
+│   │   │   ├── high_frequency_random_baseline.csv
+│   │   │   ├── high_frequency_summary.csv
+│   │   │   ├── high_frequency_tshap_arrays.npz
+│   │   │   ├── high_frequency_tshap_comparison.csv
+│   │   │   ├── method_significance_tests.csv
+│   │   │   ├── random_baseline_summary.json
+│   │   │   ├── short_rough_arrays.npz
+│   │   │   ├── short_rough_per_sample.csv
+│   │   │   ├── short_rough_random_baseline.csv
+│   │   │   ├── short_rough_summary.csv
+│   │   │   ├── short_rough_tshap_arrays.npz
+│   │   │   ├── short_rough_tshap_comparison.csv
+│   │   │   ├── smooth_arrays.npz
+│   │   │   ├── smooth_per_sample.csv
+│   │   │   ├── smooth_random_baseline.csv
+│   │   │   ├── smooth_summary.csv
+│   │   │   ├── smooth_tshap_arrays.npz
+│   │   │   ├── smooth_tshap_comparison.csv
+│   │   │   ├── spiky_arrays.npz
+│   │   │   ├── spiky_per_sample.csv
+│   │   │   ├── spiky_random_baseline.csv
+│   │   │   ├── spiky_summary.csv
+│   │   │   ├── spiky_tshap_arrays.npz
+│   │   │   ├── spiky_tshap_comparison.csv
+│   │   │   ├── tshap_background_reversal_diagnostic.csv
+│   │   │   └── tshap_comparison_summary.json
+│   │   ├── trained_models/
+│   │   │   ├── high_frequency_hydra_model.pkl
+│   │   │   ├── short_rough_hydra_model.pkl
+│   │   │   ├── smooth_hydra_model.pkl
+│   │   │   └── spiky_hydra_model.pkl
+│   │   ├── high_frequency_test.json
+│   │   ├── high_frequency_test.npz
+│   │   ├── high_frequency_train.json
+│   │   ├── high_frequency_train.npz
+│   │   ├── hydra_trainability_report.json
+│   │   ├── short_rough_test.json
+│   │   ├── short_rough_test.npz
+│   │   ├── short_rough_train.json
+│   │   ├── short_rough_train.npz
+│   │   ├── smooth_test.json
+│   │   ├── smooth_test.npz
+│   │   ├── smooth_train.json
+│   │   ├── smooth_train.npz
+│   │   ├── spiky_test.json
+│   │   ├── spiky_test.npz
+│   │   ├── spiky_train.json
+│   │   └── spiky_train.npz
+│   ├── predictionflip_rate_bounded_score_drop.png
+│   ├── summary.csv
+│   └── ucr_dataset_types.csv
+├── outputs/
+│   ├── clustering/
+│   │   ├── csv/
+│   │   │   ├── closest_20_datasets_per_cluster.csv
+│   │   │   ├── cluster_count_sensitivity_k3_to_k19.csv
+│   │   │   ├── cluster_feature_profiles_k4.csv
+│   │   │   ├── cluster_feature_tests.csv
+│   │   │   ├── cluster_type_contingency.csv
+│   │   │   ├── cluster_type_contingency_normalised.csv
+│   │   │   ├── cluster_type_summary.csv
+│   │   │   ├── external_ucr_type_metrics.csv
+│   │   │   ├── report_feature_profile_k4.csv
+│   │   │   ├── ucr_dataset_clusters_final.csv
+│   │   │   ├── ucr_dataset_clusters_k4.csv
+│   │   │   ├── ucr_dataset_clusters_k4_with_types.csv
+│   │   │   └── ucr_dataset_feature_table.csv
+│   │   └── imgs/
+│   │       ├── cluster_count_sensitivity.png
+│   │       ├── cluster_feature_profiles_k4.png
+│   │       └── signal_morphology_clusters_k4.png
+│   ├── clustering_reference/
+│   │   └── ucr_dataset_clusters_k4.csv
+│   ├── figures/
+│   │   ├── tshap_analysis/
+│   │   │   ├── scaling_check.png
+│   │   │   └── smooth_cluster_composition.png
+│   │   ├── tshap_comparison/
+│   │   │   ├── background_significance.png
+│   │   │   ├── cluster_aucs_top.png
+│   │   │   ├── method_iou_heatmap.png
+│   │   │   └── overall_aucs_top.png
+│   │   ├── tshap_full128/
+│   │   │   ├── background_significance.png
+│   │   │   ├── cluster_aucs_top.png
+│   │   │   ├── method_iou_heatmap.png
+│   │   │   ├── overall_aucs_top.png
+│   │   │   └── subset_vs_full_comparison.png
+│   │   ├── tshap_qualitative/
+│   │   │   └── GunPoint_0.png
+│   │   ├── fig_completeness.csv
+│   │   ├── fig_completeness.pdf
+│   │   ├── fig_completeness.png
+│   │   ├── fig_exact_vs_lin.pdf
+│   │   └── fig_exact_vs_lin.png
+│   ├── plots/
+│   │   ├── captum_comparison_full128/
+│   │   │   ├── aucs_gap_vs_score_drop_gap_datasets.png
+│   │   │   ├── aucs_top_by_cluster.png
+│   │   │   └── morphology_vs_iou.png
+│   │   ├── complexity/
+│   │   │   └── cost_vs_fidelity.png
+│   │   ├── core_faithfulness/
+│   │   │   └── mean_score_drop_by_cluster.png
+│   │   ├── feature_ablation/
+│   │   │   ├── feature_ablation_ground_truth_winrate.png
+│   │   │   ├── feature_ablation_hindsight.png
+│   │   │   ├── feature_ablation_instability.png
+│   │   │   ├── receptive_field_contribution.png
+│   │   │   └── saliency_map_assembly.png
+│   │   ├── ground_truth_comparison/
+│   │   │   ├── high_frequency_ground_truth_comparison.png
+│   │   │   ├── short_rough_ground_truth_comparison.png
+│   │   │   ├── smooth_ground_truth_comparison.png
+│   │   │   └── spiky_ground_truth_comparison.png
+│   │   ├── methodology/
+│   │   │   ├── absolute_importance.png
+│   │   │   ├── ehydra_exact_step_1_winners.pdf
+│   │   │   ├── ehydra_exact_step_1_winners.png
+│   │   │   ├── ehydra_exact_step_2_spread.pdf
+│   │   │   ├── ehydra_exact_step_2_spread.png
+│   │   │   ├── ehydra_exact_step_3_accumulate.pdf
+│   │   │   ├── ehydra_exact_step_3_accumulate.png
+│   │   │   ├── ehydra_exact_step_4_window.pdf
+│   │   │   ├── ehydra_exact_step_4_window.png
+│   │   │   ├── ehydra_exact_step_by_step.pdf
+│   │   │   ├── ehydra_exact_step_by_step.png
+│   │   │   ├── ehydra_step_1_winners.pdf
+│   │   │   ├── ehydra_step_1_winners.png
+│   │   │   ├── ehydra_step_2_receptive_field.pdf
+│   │   │   ├── ehydra_step_2_receptive_field.png
+│   │   │   ├── ehydra_step_3_accumulate.pdf
+│   │   │   ├── ehydra_step_3_accumulate.png
+│   │   │   ├── ehydra_step_4_window.pdf
+│   │   │   ├── ehydra_step_4_window.png
+│   │   │   ├── group_kernel_structure.pdf
+│   │   │   ├── group_kernel_structure.png
+│   │   │   ├── kernel_competition_mechanism.pdf
+│   │   │   ├── kernel_competition_mechanism.png
+│   │   │   ├── receptive_field_contribution.png
+│   │   │   ├── saliency_map_assembly.png
+│   │   │   ├── saliency_worked_example.png
+│   │   │   ├── signed_saliency.png
+│   │   │   ├── signed_vs_absolute_saliency.png
+│   │   │   ├── window_selection_mechanism.pdf
+│   │   │   └── window_selection_mechanism.png
+│   │   ├── perturbation_operators/
+│   │   │   ├── operator_dataset_consistency_bar.png
+│   │   │   ├── operator_dataset_consistency_line.png
+│   │   │   ├── operator_gap_stability_bar.png
+│   │   │   └── operator_gap_stability_line.png
+│   │   ├── real_data_example/
+│   │   │   ├── high_frequency.png
+│   │   │   ├── short_rough.png
+│   │   │   ├── smooth.png
+│   │   │   └── spiky.png
+│   │   ├── saliency_comparison/
+│   │   │   └── GunPoint_ehydra_lr_mrsqm_0.png
+│   │   ├── saliency_robustness/
+│   │   │   ├── confidence_stratified_flip_rate.png
+│   │   │   ├── operator_flip_vs_fraction.png
+│   │   │   ├── permutation_checks_gap.png
+│   │   │   └── seed_stability_pearson_vs_iou.png
+│   │   ├── tscaptum/
+│   │   │   ├── comparison/
+│   │   │   │   ├── comparison_cluster_deletion.png
+│   │   │   │   ├── comparison_deletion.png
+│   │   │   │   ├── comparison_iou.png
+│   │   │   │   └── comparison_score_drops.png
+│   │   │   ├── aucs_gap_vs_score_drop_gap_datasets.png
+│   │   │   ├── aucs_top_by_cluster.png
+│   │   │   ├── centroid_distance_38-dataset_subset.png
+│   │   │   ├── centroid_distance_Full_128_datasets.png
+│   │   │   ├── centroid_distance_gap.png
+│   │   │   ├── centroid_distance_gap_results.csv
+│   │   │   ├── cluster_deletion_38-dataset_subset.png
+│   │   │   ├── cluster_deletion_Full_128_datasets.png
+│   │   │   ├── cluster_score_drops_38-dataset_subset.png
+│   │   │   ├── cluster_score_drops_Full_128_datasets.png
+│   │   │   ├── deletion_aucs_top_38-dataset_subset.png
+│   │   │   ├── deletion_aucs_top_Full_128_datasets.png
+│   │   │   ├── iou_heatmap_38-dataset_subset.png
+│   │   │   ├── iou_heatmap_Full_128_datasets.png
+│   │   │   ├── morphology_vs_iou.png
+│   │   │   ├── score_drops_38-dataset_subset.png
+│   │   │   ├── score_drops_Full_128_datasets.png
+│   │   │   ├── timing_38-dataset_subset.png
+│   │   │   └── timing_Full_128_datasets.png
+│   │   ├── tshap/
+│   │   │   ├── background_significance.png
+│   │   │   ├── cluster_aucs_top.png
+│   │   │   ├── method_iou_heatmap.png
+│   │   │   └── overall_aucs_top.png
+│   │   ├── tshap_analysis/
+│   │   │   └── smooth_cluster_composition.png
+│   │   ├── tshap_full128/
+│   │   │   ├── background_significance.png
+│   │   │   ├── cluster_aucs_top.png
+│   │   │   ├── method_iou_heatmap.png
+│   │   │   ├── overall_aucs_top.png
+│   │   │   └── subset_vs_full_comparison.png
+│   │   ├── viva_slides/
+│   │   │   ├── alternative_methods_comparison.png
+│   │   │   ├── cluster_size_disparity.png
+│   │   │   ├── ehydra_vs_random_chance.png
+│   │   │   ├── masking_strategy_illustration.png
+│   │   │   └── synthetic_ground_truth_comparison.png
+│   │   ├── windowshap/
+│   │   │   ├── windowshap_advantage_gap.png
+│   │   │   ├── windowshap_per_dataset_scatter.png
+│   │   │   └── windowshap_vs_ehydra_summary.png
+│   │   ├── feature_ablation_ground_truth_winrate.png
+│   │   ├── feature_ablation_hindsight.png
+│   │   ├── feature_ablation_instability.png
+│   │   └── tscaptum.zip
+│   ├── review_response/
+│   │   ├── 01_baselines/
+│   │   │   ├── baselines_gap.pdf
+│   │   │   ├── baselines_gap.png
+│   │   │   ├── baselines_per_dataset_wide.csv
+│   │   │   ├── baselines_summary.csv
+│   │   │   ├── baselines_table.tex
+│   │   │   ├── per_dataset_ACSF1_deletion.csv
+│   │   │   ├── per_dataset_ACSF1_masking.csv
+│   │   │   ├── per_dataset_GunPoint_deletion.csv
+│   │   │   ├── per_dataset_GunPoint_masking.csv
+│   │   │   ├── per_dataset_ItalyPowerDemand_deletion.csv
+│   │   │   ├── per_dataset_ItalyPowerDemand_masking.csv
+│   │   │   ├── per_dataset_PickupGestureWiimoteZ_deletion.csv
+│   │   │   └── per_dataset_PickupGestureWiimoteZ_masking.csv
+│   │   ├── 01_naive_baseline/
+│   │   │   ├── baselines_gap.pdf
+│   │   │   ├── baselines_gap.png
+│   │   │   ├── baselines_per_dataset_wide.csv
+│   │   │   ├── baselines_summary.csv
+│   │   │   ├── baselines_table.tex
+│   │   │   ├── per_dataset_ACSF1_deletion.csv
+│   │   │   ├── per_dataset_ACSF1_masking.csv
+│   │   │   ├── per_dataset_ArrowHead_deletion.csv
+│   │   │   ├── per_dataset_ArrowHead_masking.csv
+│   │   │   ├── per_dataset_Computers_deletion.csv
+│   │   │   ├── per_dataset_Computers_masking.csv
+│   │   │   ├── per_dataset_CricketX_deletion.csv
+│   │   │   ├── per_dataset_CricketX_masking.csv
+│   │   │   ├── per_dataset_CricketZ_deletion.csv
+│   │   │   ├── per_dataset_CricketZ_masking.csv
+│   │   │   ├── per_dataset_DiatomSizeReduction_deletion.csv
+│   │   │   ├── per_dataset_DiatomSizeReduction_masking.csv
+│   │   │   ├── per_dataset_DistalPhalanxOutlineAgeGroup_deletion.csv
+│   │   │   ├── per_dataset_DistalPhalanxOutlineAgeGroup_masking.csv
+│   │   │   ├── per_dataset_DistalPhalanxOutlineCorrect_deletion.csv
+│   │   │   ├── per_dataset_DistalPhalanxOutlineCorrect_masking.csv
+│   │   │   ├── per_dataset_DistalPhalanxTW_deletion.csv
+│   │   │   ├── per_dataset_DistalPhalanxTW_masking.csv
+│   │   │   ├── per_dataset_ECG200_deletion.csv
+│   │   │   ├── per_dataset_ECG200_masking.csv
+│   │   │   ├── per_dataset_EOGHorizontalSignal_deletion.csv
+│   │   │   ├── per_dataset_EOGHorizontalSignal_masking.csv
+│   │   │   ├── per_dataset_EOGVerticalSignal_deletion.csv
+│   │   │   ├── per_dataset_EOGVerticalSignal_masking.csv
+│   │   │   ├── per_dataset_Earthquakes_deletion.csv
+│   │   │   ├── per_dataset_Earthquakes_masking.csv
+│   │   │   ├── per_dataset_Fish_deletion.csv
+│   │   │   ├── per_dataset_Fish_masking.csv
+│   │   │   ├── per_dataset_GestureMidAirD2_deletion.csv
+│   │   │   ├── per_dataset_GestureMidAirD2_masking.csv
+│   │   │   ├── per_dataset_GestureMidAirD3_deletion.csv
+│   │   │   ├── per_dataset_GestureMidAirD3_masking.csv
+│   │   │   ├── per_dataset_GunPointOldVersusYoung_deletion.csv
+│   │   │   ├── per_dataset_GunPointOldVersusYoung_masking.csv
+│   │   │   ├── per_dataset_Ham_deletion.csv
+│   │   │   └── ... (+41 more files)
+│   │   ├── 01_naive_baselines_128/
+│   │   │   ├── baselines_gap.pdf
+│   │   │   ├── baselines_gap.png
+│   │   │   ├── baselines_per_dataset_wide.csv
+│   │   │   ├── baselines_summary.csv
+│   │   │   ├── baselines_table.tex
+│   │   │   ├── per_dataset_ACSF1_deletion.csv
+│   │   │   ├── per_dataset_ACSF1_masking.csv
+│   │   │   ├── per_dataset_Adiac_deletion.csv
+│   │   │   ├── per_dataset_Adiac_masking.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteX_deletion.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteX_masking.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteY_deletion.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteY_masking.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteZ_deletion.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteZ_masking.csv
+│   │   │   ├── per_dataset_ArrowHead_deletion.csv
+│   │   │   ├── per_dataset_ArrowHead_masking.csv
+│   │   │   ├── per_dataset_BME_deletion.csv
+│   │   │   ├── per_dataset_BME_masking.csv
+│   │   │   ├── per_dataset_Beef_deletion.csv
+│   │   │   ├── per_dataset_Beef_masking.csv
+│   │   │   ├── per_dataset_BeetleFly_deletion.csv
+│   │   │   ├── per_dataset_BeetleFly_masking.csv
+│   │   │   ├── per_dataset_BirdChicken_deletion.csv
+│   │   │   ├── per_dataset_BirdChicken_masking.csv
+│   │   │   ├── per_dataset_CBF_deletion.csv
+│   │   │   ├── per_dataset_CBF_masking.csv
+│   │   │   ├── per_dataset_Car_deletion.csv
+│   │   │   ├── per_dataset_Car_masking.csv
+│   │   │   ├── per_dataset_Chinatown_deletion.csv
+│   │   │   ├── per_dataset_Chinatown_masking.csv
+│   │   │   ├── per_dataset_ChlorineConcentration_deletion.csv
+│   │   │   ├── per_dataset_ChlorineConcentration_masking.csv
+│   │   │   ├── per_dataset_CinCECGTorso_deletion.csv
+│   │   │   ├── per_dataset_CinCECGTorso_masking.csv
+│   │   │   ├── per_dataset_Coffee_deletion.csv
+│   │   │   ├── per_dataset_Coffee_masking.csv
+│   │   │   ├── per_dataset_Computers_deletion.csv
+│   │   │   ├── per_dataset_Computers_masking.csv
+│   │   │   ├── per_dataset_CricketX_deletion.csv
+│   │   │   └── ... (+221 more files)
+│   │   ├── 02_fidelity/
+│   │   │   ├── fidelity_table.tex
+│   │   │   ├── per_dataset.csv
+│   │   │   ├── report.md
+│   │   │   └── summary.csv
+│   │   ├── 02_fidelity_128/
+│   │   │   ├── fidelity_table.tex
+│   │   │   ├── per_dataset.csv
+│   │   │   ├── report.md
+│   │   │   └── summary.csv
+│   │   ├── 03_seeds/
+│   │   │   ├── cache/
+│   │   │   │   ├── ACSF1_seed42_tf320.csv
+│   │   │   │   ├── ACSF1_seed42_tf321.csv
+│   │   │   │   ├── ACSF1_seed43_tf320.csv
+│   │   │   │   ├── ACSF1_seed43_tf321.csv
+│   │   │   │   ├── ACSF1_seed44_tf320.csv
+│   │   │   │   ├── ACSF1_seed44_tf321.csv
+│   │   │   │   ├── ACSF1_seed45_tf320.csv
+│   │   │   │   ├── ACSF1_seed45_tf321.csv
+│   │   │   │   ├── ACSF1_seed46_tf320.csv
+│   │   │   │   ├── ACSF1_seed46_tf321.csv
+│   │   │   │   ├── Adiac_seed42_tf320.csv
+│   │   │   │   ├── Adiac_seed42_tf321.csv
+│   │   │   │   ├── Adiac_seed43_tf320.csv
+│   │   │   │   ├── Adiac_seed43_tf321.csv
+│   │   │   │   ├── Adiac_seed44_tf320.csv
+│   │   │   │   ├── Adiac_seed44_tf321.csv
+│   │   │   │   ├── Adiac_seed45_tf320.csv
+│   │   │   │   ├── Adiac_seed45_tf321.csv
+│   │   │   │   ├── Adiac_seed46_tf320.csv
+│   │   │   │   ├── Adiac_seed46_tf321.csv
+│   │   │   │   ├── AllGestureWiimoteX_seed42_tf320.csv
+│   │   │   │   ├── AllGestureWiimoteX_seed42_tf321.csv
+│   │   │   │   ├── AllGestureWiimoteX_seed43_tf320.csv
+│   │   │   │   ├── AllGestureWiimoteX_seed43_tf321.csv
+│   │   │   │   ├── AllGestureWiimoteX_seed44_tf320.csv
+│   │   │   │   ├── AllGestureWiimoteX_seed44_tf321.csv
+│   │   │   │   ├── AllGestureWiimoteX_seed45_tf320.csv
+│   │   │   │   ├── AllGestureWiimoteX_seed45_tf321.csv
+│   │   │   │   ├── AllGestureWiimoteX_seed46_tf320.csv
+│   │   │   │   ├── AllGestureWiimoteX_seed46_tf321.csv
+│   │   │   │   ├── AllGestureWiimoteY_seed42_tf320.csv
+│   │   │   │   ├── AllGestureWiimoteY_seed42_tf321.csv
+│   │   │   │   ├── AllGestureWiimoteY_seed43_tf320.csv
+│   │   │   │   ├── AllGestureWiimoteY_seed43_tf321.csv
+│   │   │   │   ├── AllGestureWiimoteY_seed44_tf320.csv
+│   │   │   │   ├── AllGestureWiimoteY_seed44_tf321.csv
+│   │   │   │   ├── AllGestureWiimoteY_seed45_tf320.csv
+│   │   │   │   ├── AllGestureWiimoteY_seed45_tf321.csv
+│   │   │   │   ├── AllGestureWiimoteY_seed46_tf320.csv
+│   │   │   │   ├── AllGestureWiimoteY_seed46_tf321.csv
+│   │   │   │   └── ... (+1240 more files)
+│   │   │   ├── per_seed_dataset.csv
+│   │   │   ├── report.md
+│   │   │   ├── stats_family_tf320.csv
+│   │   │   ├── stats_family_tf320.tex
+│   │   │   ├── stats_family_tf321.csv
+│   │   │   ├── stats_family_tf321.tex
+│   │   │   ├── stats_headline_tf320.csv
+│   │   │   ├── stats_headline_tf321.csv
+│   │   │   └── tf32_effect.csv
+│   │   ├── 03_stats/
+│   │   │   ├── cache/
+│   │   │   │   ├── ACSF1_seed42_tf320.csv
+│   │   │   │   ├── ACSF1_seed43_tf320.csv
+│   │   │   │   ├── ACSF1_seed44_tf320.csv
+│   │   │   │   ├── ACSF1_seed45_tf320.csv
+│   │   │   │   ├── ACSF1_seed46_tf320.csv
+│   │   │   │   ├── GunPoint_seed42_tf320.csv
+│   │   │   │   ├── GunPoint_seed43_tf320.csv
+│   │   │   │   ├── GunPoint_seed44_tf320.csv
+│   │   │   │   ├── GunPoint_seed45_tf320.csv
+│   │   │   │   ├── GunPoint_seed46_tf320.csv
+│   │   │   │   ├── ItalyPowerDemand_seed42_tf320.csv
+│   │   │   │   ├── ItalyPowerDemand_seed43_tf320.csv
+│   │   │   │   ├── ItalyPowerDemand_seed44_tf320.csv
+│   │   │   │   ├── ItalyPowerDemand_seed45_tf320.csv
+│   │   │   │   ├── ItalyPowerDemand_seed46_tf320.csv
+│   │   │   │   ├── PickupGestureWiimoteZ_seed42_tf320.csv
+│   │   │   │   ├── PickupGestureWiimoteZ_seed43_tf320.csv
+│   │   │   │   ├── PickupGestureWiimoteZ_seed44_tf320.csv
+│   │   │   │   ├── PickupGestureWiimoteZ_seed45_tf320.csv
+│   │   │   │   └── PickupGestureWiimoteZ_seed46_tf320.csv
+│   │   │   ├── per_seed_dataset.csv
+│   │   │   ├── report.md
+│   │   │   ├── stats_family.csv
+│   │   │   ├── stats_family.tex
+│   │   │   └── stats_headline.csv
+│   │   ├── 05_minirocket/
+│   │   │   ├── minirocket_table.tex
+│   │   │   ├── per_dataset.csv
+│   │   │   ├── report.md
+│   │   │   └── summary.csv
+│   │   ├── 05_minirocket_v2/
+│   │   │   ├── minirocket_table.tex
+│   │   │   ├── paired_masking.csv
+│   │   │   ├── per_dataset.csv
+│   │   │   ├── report.md
+│   │   │   └── summary.csv
+│   │   ├── 07_audit_full128/
+│   │   │   ├── audit_cluster.csv
+│   │   │   ├── audit_coverage.csv
+│   │   │   ├── audit_per_method.csv
+│   │   │   └── audit_report.md
+│   │   ├── 07_audit_tshap_full128/
+│   │   │   ├── audit_cluster.csv
+│   │   │   ├── audit_coverage.csv
+│   │   │   ├── audit_per_method.csv
+│   │   │   └── audit_report.md
+│   │   ├── 08_f1s/
+│   │   │   ├── diagnostics.csv
+│   │   │   ├── f1s_variants_table.tex
+│   │   │   ├── negative_datasets.csv
+│   │   │   ├── per_dataset.csv
+│   │   │   ├── report.md
+│   │   │   └── summary.csv
+│   │   ├── 09_transform_speed/
+│   │   │   ├── features_equal.csv
+│   │   │   ├── pipelines.csv
+│   │   │   ├── pipelines_summary.csv
+│   │   │   ├── transform_speed.csv
+│   │   │   └── verdict.txt
+│   │   ├── 10_explain_speed/
+│   │   │   ├── speed_explain_per_dataset.csv
+│   │   │   ├── speed_explain_sentences.txt
+│   │   │   ├── speed_explain_summary.csv
+│   │   │   └── speed_explain_table.tex
+│   │   ├── 11_mrsqm_test/
+│   │   │   ├── mrsqm_paired_tests.csv
+│   │   │   ├── mrsqm_per_cluster.csv
+│   │   │   └── mrsqm_report.md
+│   │   ├── 12_timing/
+│   │   │   ├── timing_by_method.csv
+│   │   │   └── timing_report.md
+│   │   ├── 13_verify/
+│   │   │   ├── distortion_ratio.csv
+│   │   │   ├── perturbation_operator_gaps.csv
+│   │   │   └── verification_report.md
+│   │   ├── 14_retime/
+│   │   │   ├── retime_raw.csv
+│   │   │   └── retime_report.md
+│   │   ├── 14_retime_ladder/
+│   │   │   ├── retime_raw.csv
+│   │   │   └── retime_report.md
+│   │   ├── 14_retime_ladder_updated/
+│   │   │   ├── retime_raw.csv
+│   │   │   └── retime_report.md
+│   │   ├── 15_operator_tests/
+│   │   │   ├── operator_tests.csv
+│   │   │   └── operator_tests.md
+│   │   ├── 16_design_space/
+│   │   │   ├── cost.csv
+│   │   │   ├── design_space_report.md
+│   │   │   ├── dev_summary_all.csv
+│   │   │   ├── gt_factorial_dev.csv
+│   │   │   ├── gt_factorial_dev_summary.csv
+│   │   │   ├── gt_heldout.csv
+│   │   │   ├── gt_heldout_summary.csv
+│   │   │   ├── gt_oat_dev.csv
+│   │   │   ├── gt_oat_dev_summary.csv
+│   │   │   ├── real_data.csv
+│   │   │   ├── run_log.txt
+│   │   │   └── shortlist.txt
+│   │   ├── 17_exact_128/
+│   │   │   ├── all.csv
+│   │   │   ├── exact_vs_lin.csv
+│   │   │   ├── exact_vs_lin_table.tex
+│   │   │   ├── per_dataset_ACSF1.csv
+│   │   │   ├── per_dataset_Adiac.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteX.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteY.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteZ.csv
+│   │   │   ├── per_dataset_ArrowHead.csv
+│   │   │   ├── per_dataset_BME.csv
+│   │   │   ├── per_dataset_Beef.csv
+│   │   │   ├── per_dataset_BeetleFly.csv
+│   │   │   ├── per_dataset_BirdChicken.csv
+│   │   │   ├── per_dataset_CBF.csv
+│   │   │   ├── per_dataset_Car.csv
+│   │   │   ├── per_dataset_Chinatown.csv
+│   │   │   ├── per_dataset_ChlorineConcentration.csv
+│   │   │   ├── per_dataset_CinCECGTorso.csv
+│   │   │   ├── per_dataset_Coffee.csv
+│   │   │   ├── per_dataset_Computers.csv
+│   │   │   ├── per_dataset_CricketX.csv
+│   │   │   ├── per_dataset_CricketY.csv
+│   │   │   ├── per_dataset_CricketZ.csv
+│   │   │   ├── per_dataset_Crop.csv
+│   │   │   ├── per_dataset_DiatomSizeReduction.csv
+│   │   │   ├── per_dataset_DistalPhalanxOutlineAgeGroup.csv
+│   │   │   ├── per_dataset_DistalPhalanxOutlineCorrect.csv
+│   │   │   ├── per_dataset_DistalPhalanxTW.csv
+│   │   │   ├── per_dataset_DodgerLoopDay.csv
+│   │   │   ├── per_dataset_DodgerLoopGame.csv
+│   │   │   ├── per_dataset_DodgerLoopWeekend.csv
+│   │   │   ├── per_dataset_ECG200.csv
+│   │   │   ├── per_dataset_ECG5000.csv
+│   │   │   ├── per_dataset_ECGFiveDays.csv
+│   │   │   ├── per_dataset_EOGHorizontalSignal.csv
+│   │   │   ├── per_dataset_EOGVerticalSignal.csv
+│   │   │   ├── per_dataset_Earthquakes.csv
+│   │   │   ├── per_dataset_ElectricDevices.csv
+│   │   │   ├── per_dataset_EthanolLevel.csv
+│   │   │   ├── per_dataset_FaceAll.csv
+│   │   │   └── ... (+92 more files)
+│   │   ├── 18_gen_full/
+│   │   │   ├── groundtruth_table.tex
+│   │   │   ├── paired_vs_ehydra.csv
+│   │   │   ├── paired_vs_exact.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 18_gen_full_v2/
+│   │   │   ├── groundtruth_table.tex
+│   │   │   ├── paired_vs_ehydra.csv
+│   │   │   ├── paired_vs_exact.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 18_gen_s800/
+│   │   │   ├── centring_diagnostic.csv
+│   │   │   ├── groundtruth_table.tex
+│   │   │   ├── paired_vs_ehydra.csv
+│   │   │   ├── paired_vs_exact.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 18_real_full/
+│   │   │   ├── groundtruth_table.tex
+│   │   │   ├── paired_vs_ehydra.csv
+│   │   │   ├── paired_vs_exact.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 18_real_full_v2/
+│   │   │   ├── groundtruth_table.tex
+│   │   │   ├── paired_vs_ehydra.csv
+│   │   │   ├── paired_vs_exact.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 18_real_s800/
+│   │   │   ├── centring_diagnostic.csv
+│   │   │   ├── groundtruth_table.tex
+│   │   │   ├── paired_vs_ehydra.csv
+│   │   │   ├── paired_vs_exact.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 19_cbf/
+│   │   │   ├── paired.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 20_cost_length/
+│   │   │   ├── cost_vs_length.csv
+│   │   │   ├── cost_vs_length.png
+│   │   │   └── cost_vs_length_raw.csv
+│   │   ├── 21_gunpoint/
+│   │   │   ├── gunpoint_check.csv
+│   │   │   └── gunpoint_check.png
+│   │   ├── 22_shortcut/
+│   │   │   ├── report.txt
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 23_oracle/
+│   │   │   ├── report.txt
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 25_dose/
+│   │   │   ├── report.txt
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 26_multirocket_gen/
+│   │   │   ├── centring_diagnostic.csv
+│   │   │   ├── groundtruth_table.tex
+│   │   │   ├── paired_vs_ehydra.csv
+│   │   │   ├── paired_vs_exact.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 26_multirocket_real/
+│   │   │   ├── centring_diagnostic.csv
+│   │   │   ├── groundtruth_table.tex
+│   │   │   ├── paired_vs_ehydra.csv
+│   │   │   ├── paired_vs_exact.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 26_multirocket_smoke/
+│   │   │   ├── centring_diagnostic.csv
+│   │   │   ├── groundtruth_table.tex
+│   │   │   ├── paired_vs_ehydra.csv
+│   │   │   ├── paired_vs_exact.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   ├── 16_design_space.zip
+│   │   └── 16_design_space_full.log
+│   ├── robustness/
+│   │   ├── hydra_vs_aeon/
+│   │   │   ├── hydra_vs_aeon.png
+│   │   │   ├── parity_by_dataset.csv
+│   │   │   ├── results.csv
+│   │   │   ├── run_info.json
+│   │   │   └── timing_by_length.csv
+│   │   ├── hydra_vs_aeon_speed/
+│   │   │   ├── hydra_vs_aeon.png
+│   │   │   ├── parity_by_dataset.csv
+│   │   │   ├── results.csv
+│   │   │   ├── run_info.json
+│   │   │   └── timing_by_length.csv
+│   │   └── hydra_vs_aeon_tf32off/
+│   │       ├── hydra_vs_aeon.png
+│   │       ├── results.csv
+│   │       ├── run_info.json
+│   │       └── timing_by_length.csv
+│   ├── saliency/
+│   │   ├── ablation_full128/
+│   │   │   ├── hydra_saliency_ablation_ACSF1.csv
+│   │   │   ├── hydra_saliency_ablation_Adiac.csv
+│   │   │   ├── hydra_saliency_ablation_AllGestureWiimoteX.csv
+│   │   │   ├── hydra_saliency_ablation_AllGestureWiimoteY.csv
+│   │   │   ├── hydra_saliency_ablation_AllGestureWiimoteZ.csv
+│   │   │   ├── hydra_saliency_ablation_ArrowHead.csv
+│   │   │   ├── hydra_saliency_ablation_BME.csv
+│   │   │   ├── hydra_saliency_ablation_Beef.csv
+│   │   │   ├── hydra_saliency_ablation_BeetleFly.csv
+│   │   │   ├── hydra_saliency_ablation_BirdChicken.csv
+│   │   │   ├── hydra_saliency_ablation_CBF.csv
+│   │   │   ├── hydra_saliency_ablation_Car.csv
+│   │   │   ├── hydra_saliency_ablation_Chinatown.csv
+│   │   │   ├── hydra_saliency_ablation_ChlorineConcentration.csv
+│   │   │   ├── hydra_saliency_ablation_CinCECGTorso.csv
+│   │   │   ├── hydra_saliency_ablation_Coffee.csv
+│   │   │   ├── hydra_saliency_ablation_Computers.csv
+│   │   │   ├── hydra_saliency_ablation_CricketX.csv
+│   │   │   ├── hydra_saliency_ablation_CricketY.csv
+│   │   │   ├── hydra_saliency_ablation_CricketZ.csv
+│   │   │   ├── hydra_saliency_ablation_Crop.csv
+│   │   │   ├── hydra_saliency_ablation_DiatomSizeReduction.csv
+│   │   │   ├── hydra_saliency_ablation_DistalPhalanxOutlineAgeGroup.csv
+│   │   │   ├── hydra_saliency_ablation_DistalPhalanxOutlineCorrect.csv
+│   │   │   ├── hydra_saliency_ablation_DistalPhalanxTW.csv
+│   │   │   ├── hydra_saliency_ablation_DodgerLoopDay.csv
+│   │   │   ├── hydra_saliency_ablation_DodgerLoopGame.csv
+│   │   │   ├── hydra_saliency_ablation_DodgerLoopWeekend.csv
+│   │   │   ├── hydra_saliency_ablation_ECG200.csv
+│   │   │   ├── hydra_saliency_ablation_ECG5000.csv
+│   │   │   ├── hydra_saliency_ablation_ECGFiveDays.csv
+│   │   │   ├── hydra_saliency_ablation_EOGHorizontalSignal.csv
+│   │   │   ├── hydra_saliency_ablation_EOGVerticalSignal.csv
+│   │   │   ├── hydra_saliency_ablation_Earthquakes.csv
+│   │   │   ├── hydra_saliency_ablation_ElectricDevices.csv
+│   │   │   ├── hydra_saliency_ablation_EthanolLevel.csv
+│   │   │   ├── hydra_saliency_ablation_FaceAll.csv
+│   │   │   ├── hydra_saliency_ablation_FaceFour.csv
+│   │   │   ├── hydra_saliency_ablation_FacesUCR.csv
+│   │   │   ├── hydra_saliency_ablation_FiftyWords.csv
+│   │   │   └── ... (+90 more files)
+│   │   ├── captum_comparison/
+│   │   │   ├── plots/
+│   │   │   │   ├── cluster_deletion.png
+│   │   │   │   ├── cluster_score_drops.png
+│   │   │   │   ├── deletion_aucs_top.png
+│   │   │   │   ├── iou_heatmap.png
+│   │   │   │   ├── score_drops.png
+│   │   │   │   └── timing.png
+│   │   │   ├── captum_ACSF1_deletion.csv
+│   │   │   ├── captum_ACSF1_pairwise.csv
+│   │   │   ├── captum_ACSF1_timing.csv
+│   │   │   ├── captum_Adiac_deletion.csv
+│   │   │   ├── captum_Adiac_pairwise.csv
+│   │   │   ├── captum_Adiac_timing.csv
+│   │   │   ├── captum_AllGestureWiimoteX_deletion.csv
+│   │   │   ├── captum_AllGestureWiimoteX_pairwise.csv
+│   │   │   ├── captum_AllGestureWiimoteX_timing.csv
+│   │   │   ├── captum_AllGestureWiimoteY_deletion.csv
+│   │   │   ├── captum_AllGestureWiimoteY_pairwise.csv
+│   │   │   ├── captum_AllGestureWiimoteY_timing.csv
+│   │   │   ├── captum_AllGestureWiimoteZ_deletion.csv
+│   │   │   ├── captum_AllGestureWiimoteZ_pairwise.csv
+│   │   │   ├── captum_AllGestureWiimoteZ_timing.csv
+│   │   │   ├── captum_ArrowHead_deletion.csv
+│   │   │   ├── captum_ArrowHead_pairwise.csv
+│   │   │   ├── captum_ArrowHead_timing.csv
+│   │   │   ├── captum_BME_deletion.csv
+│   │   │   ├── captum_BME_pairwise.csv
+│   │   │   ├── captum_BME_timing.csv
+│   │   │   ├── captum_Beef_deletion.csv
+│   │   │   ├── captum_Beef_pairwise.csv
+│   │   │   ├── captum_Beef_timing.csv
+│   │   │   ├── captum_BeetleFly_deletion.csv
+│   │   │   ├── captum_BeetleFly_pairwise.csv
+│   │   │   ├── captum_BeetleFly_timing.csv
+│   │   │   ├── captum_BirdChicken_deletion.csv
+│   │   │   ├── captum_BirdChicken_pairwise.csv
+│   │   │   ├── captum_BirdChicken_timing.csv
+│   │   │   ├── captum_CBF_deletion.csv
+│   │   │   ├── captum_CBF_pairwise.csv
+│   │   │   ├── captum_CBF_timing.csv
+│   │   │   ├── captum_Car_deletion.csv
+│   │   │   ├── captum_Car_pairwise.csv
+│   │   │   ├── captum_Car_timing.csv
+│   │   │   ├── captum_Chinatown_deletion.csv
+│   │   │   ├── captum_Chinatown_pairwise.csv
+│   │   │   ├── captum_Chinatown_timing.csv
+│   │   │   ├── captum_ChlorineConcentration_deletion.csv
+│   │   │   └── ... (+353 more files)
+│   │   ├── captum_comparison_full128/
+│   │   │   ├── plots/
+│   │   │   │   ├── aucs_gap_vs_score_drop_gap_datasets.csv
+│   │   │   │   ├── aucs_gap_vs_score_drop_gap_datasets.png
+│   │   │   │   ├── aucs_top_by_cluster.png
+│   │   │   │   ├── centroid_distance_gap.png
+│   │   │   │   ├── morphology_vs_iou.csv
+│   │   │   │   └── morphology_vs_iou.png
+│   │   │   ├── aucs_gap_vs_score_drop_gap_datasets.csv
+│   │   │   ├── captum_ACSF1_deletion.csv
+│   │   │   ├── captum_ACSF1_pairwise.csv
+│   │   │   ├── captum_ACSF1_timing.csv
+│   │   │   ├── captum_Adiac_deletion.csv
+│   │   │   ├── captum_Adiac_pairwise.csv
+│   │   │   ├── captum_Adiac_timing.csv
+│   │   │   ├── captum_AllGestureWiimoteX_deletion.csv
+│   │   │   ├── captum_AllGestureWiimoteX_pairwise.csv
+│   │   │   ├── captum_AllGestureWiimoteX_timing.csv
+│   │   │   ├── captum_AllGestureWiimoteY_deletion.csv
+│   │   │   ├── captum_AllGestureWiimoteY_pairwise.csv
+│   │   │   ├── captum_AllGestureWiimoteY_timing.csv
+│   │   │   ├── captum_AllGestureWiimoteZ_deletion.csv
+│   │   │   ├── captum_AllGestureWiimoteZ_pairwise.csv
+│   │   │   ├── captum_AllGestureWiimoteZ_timing.csv
+│   │   │   ├── captum_ArrowHead_deletion.csv
+│   │   │   ├── captum_ArrowHead_pairwise.csv
+│   │   │   ├── captum_ArrowHead_timing.csv
+│   │   │   ├── captum_BME_deletion.csv
+│   │   │   ├── captum_BME_pairwise.csv
+│   │   │   ├── captum_BME_timing.csv
+│   │   │   ├── captum_Beef_deletion.csv
+│   │   │   ├── captum_Beef_pairwise.csv
+│   │   │   ├── captum_Beef_timing.csv
+│   │   │   ├── captum_BeetleFly_deletion.csv
+│   │   │   ├── captum_BeetleFly_pairwise.csv
+│   │   │   ├── captum_BeetleFly_timing.csv
+│   │   │   ├── captum_BirdChicken_deletion.csv
+│   │   │   ├── captum_BirdChicken_pairwise.csv
+│   │   │   ├── captum_BirdChicken_timing.csv
+│   │   │   ├── captum_CBF_deletion.csv
+│   │   │   ├── captum_CBF_pairwise.csv
+│   │   │   ├── captum_CBF_timing.csv
+│   │   │   ├── captum_Car_deletion.csv
+│   │   │   ├── captum_Car_pairwise.csv
+│   │   │   ├── captum_Car_timing.csv
+│   │   │   ├── captum_Chinatown_deletion.csv
+│   │   │   ├── captum_Chinatown_pairwise.csv
+│   │   │   ├── captum_Chinatown_timing.csv
+│   │   │   └── ... (+355 more files)
+│   │   ├── captum_comparison_tshap/
+│   │   │   ├── captum_ACSF1_deletion.csv
+│   │   │   ├── captum_ACSF1_pairwise.csv
+│   │   │   ├── captum_ACSF1_timing.csv
+│   │   │   ├── captum_ArrowHead_deletion.csv
+│   │   │   ├── captum_ArrowHead_pairwise.csv
+│   │   │   ├── captum_ArrowHead_timing.csv
+│   │   │   ├── captum_Computers_deletion.csv
+│   │   │   ├── captum_Computers_pairwise.csv
+│   │   │   ├── captum_Computers_timing.csv
+│   │   │   ├── captum_CricketX_deletion.csv
+│   │   │   ├── captum_CricketX_pairwise.csv
+│   │   │   ├── captum_CricketX_timing.csv
+│   │   │   ├── captum_CricketZ_deletion.csv
+│   │   │   ├── captum_CricketZ_pairwise.csv
+│   │   │   ├── captum_CricketZ_timing.csv
+│   │   │   ├── captum_DiatomSizeReduction_deletion.csv
+│   │   │   ├── captum_DiatomSizeReduction_pairwise.csv
+│   │   │   ├── captum_DiatomSizeReduction_timing.csv
+│   │   │   ├── captum_DistalPhalanxOutlineAgeGroup_deletion.csv
+│   │   │   ├── captum_DistalPhalanxOutlineAgeGroup_pairwise.csv
+│   │   │   ├── captum_DistalPhalanxOutlineAgeGroup_timing.csv
+│   │   │   ├── captum_DistalPhalanxOutlineCorrect_deletion.csv
+│   │   │   ├── captum_DistalPhalanxOutlineCorrect_pairwise.csv
+│   │   │   ├── captum_DistalPhalanxOutlineCorrect_timing.csv
+│   │   │   ├── captum_DistalPhalanxTW_deletion.csv
+│   │   │   ├── captum_DistalPhalanxTW_pairwise.csv
+│   │   │   ├── captum_DistalPhalanxTW_timing.csv
+│   │   │   ├── captum_ECG200_deletion.csv
+│   │   │   ├── captum_ECG200_pairwise.csv
+│   │   │   ├── captum_ECG200_timing.csv
+│   │   │   ├── captum_EOGHorizontalSignal_deletion.csv
+│   │   │   ├── captum_EOGHorizontalSignal_pairwise.csv
+│   │   │   ├── captum_EOGHorizontalSignal_timing.csv
+│   │   │   ├── captum_EOGVerticalSignal_deletion.csv
+│   │   │   ├── captum_EOGVerticalSignal_pairwise.csv
+│   │   │   ├── captum_EOGVerticalSignal_timing.csv
+│   │   │   ├── captum_Earthquakes_deletion.csv
+│   │   │   ├── captum_Earthquakes_pairwise.csv
+│   │   │   ├── captum_Earthquakes_timing.csv
+│   │   │   ├── captum_Fish_deletion.csv
+│   │   │   └── ... (+83 more files)
+│   │   ├── captum_comparison_tshap_full128/
+│   │   │   ├── captum_ACSF1_deletion.csv
+│   │   │   ├── captum_ACSF1_pairwise.csv
+│   │   │   ├── captum_ACSF1_timing.csv
+│   │   │   ├── captum_Adiac_deletion.csv
+│   │   │   ├── captum_Adiac_pairwise.csv
+│   │   │   ├── captum_Adiac_timing.csv
+│   │   │   ├── captum_AllGestureWiimoteX_deletion.csv
+│   │   │   ├── captum_AllGestureWiimoteX_pairwise.csv
+│   │   │   ├── captum_AllGestureWiimoteX_timing.csv
+│   │   │   ├── captum_AllGestureWiimoteY_deletion.csv
+│   │   │   ├── captum_AllGestureWiimoteY_pairwise.csv
+│   │   │   ├── captum_AllGestureWiimoteY_timing.csv
+│   │   │   ├── captum_AllGestureWiimoteZ_deletion.csv
+│   │   │   ├── captum_AllGestureWiimoteZ_pairwise.csv
+│   │   │   ├── captum_AllGestureWiimoteZ_timing.csv
+│   │   │   ├── captum_ArrowHead_deletion.csv
+│   │   │   ├── captum_ArrowHead_pairwise.csv
+│   │   │   ├── captum_ArrowHead_timing.csv
+│   │   │   ├── captum_BME_deletion.csv
+│   │   │   ├── captum_BME_pairwise.csv
+│   │   │   ├── captum_BME_timing.csv
+│   │   │   ├── captum_Beef_deletion.csv
+│   │   │   ├── captum_Beef_pairwise.csv
+│   │   │   ├── captum_Beef_timing.csv
+│   │   │   ├── captum_BeetleFly_deletion.csv
+│   │   │   ├── captum_BeetleFly_pairwise.csv
+│   │   │   ├── captum_BeetleFly_timing.csv
+│   │   │   ├── captum_BirdChicken_deletion.csv
+│   │   │   ├── captum_BirdChicken_pairwise.csv
+│   │   │   ├── captum_BirdChicken_timing.csv
+│   │   │   ├── captum_CBF_deletion.csv
+│   │   │   ├── captum_CBF_pairwise.csv
+│   │   │   ├── captum_CBF_timing.csv
+│   │   │   ├── captum_Car_deletion.csv
+│   │   │   ├── captum_Car_pairwise.csv
+│   │   │   ├── captum_Car_timing.csv
+│   │   │   ├── captum_Chinatown_deletion.csv
+│   │   │   ├── captum_Chinatown_pairwise.csv
+│   │   │   ├── captum_Chinatown_timing.csv
+│   │   │   ├── captum_ChlorineConcentration_deletion.csv
+│   │   │   └── ... (+353 more files)
+│   │   ├── confidence_stratification/
+│   │   │   ├── hydra_bounded_relative_score_drop_10_by_confidence.csv
+│   │   │   ├── hydra_flipped_10_by_confidence.csv
+│   │   │   └── hydra_paired_tests_by_confidence_10.csv
+│   │   ├── correctness_supplement/
+│   │   │   ├── hydra_samples.csv
+│   │   │   └── hydra_summary.csv
+│   │   ├── feature_ablation_sensitivity/
+│   │   │   ├── fa_sensitivity_ACSF1_deletion.csv
+│   │   │   ├── fa_sensitivity_ACSF1_pairwise.csv
+│   │   │   ├── fa_sensitivity_ArrowHead_deletion.csv
+│   │   │   ├── fa_sensitivity_ArrowHead_pairwise.csv
+│   │   │   ├── fa_sensitivity_Chinatown_deletion.csv
+│   │   │   ├── fa_sensitivity_Chinatown_pairwise.csv
+│   │   │   ├── fa_sensitivity_Computers_deletion.csv
+│   │   │   ├── fa_sensitivity_Computers_pairwise.csv
+│   │   │   ├── fa_sensitivity_CricketX_deletion.csv
+│   │   │   ├── fa_sensitivity_CricketX_pairwise.csv
+│   │   │   ├── fa_sensitivity_CricketZ_deletion.csv
+│   │   │   ├── fa_sensitivity_CricketZ_pairwise.csv
+│   │   │   ├── fa_sensitivity_DiatomSizeReduction_deletion.csv
+│   │   │   ├── fa_sensitivity_DiatomSizeReduction_pairwise.csv
+│   │   │   ├── fa_sensitivity_DistalPhalanxOutlineAgeGroup_deletion.csv
+│   │   │   ├── fa_sensitivity_DistalPhalanxOutlineAgeGroup_pairwise.csv
+│   │   │   ├── fa_sensitivity_DistalPhalanxOutlineCorrect_deletion.csv
+│   │   │   ├── fa_sensitivity_DistalPhalanxOutlineCorrect_pairwise.csv
+│   │   │   ├── fa_sensitivity_DistalPhalanxTW_deletion.csv
+│   │   │   ├── fa_sensitivity_DistalPhalanxTW_pairwise.csv
+│   │   │   ├── fa_sensitivity_ECG200_deletion.csv
+│   │   │   ├── fa_sensitivity_ECG200_pairwise.csv
+│   │   │   ├── fa_sensitivity_EOGHorizontalSignal_deletion.csv
+│   │   │   ├── fa_sensitivity_EOGHorizontalSignal_pairwise.csv
+│   │   │   ├── fa_sensitivity_EOGVerticalSignal_deletion.csv
+│   │   │   ├── fa_sensitivity_EOGVerticalSignal_pairwise.csv
+│   │   │   ├── fa_sensitivity_Earthquakes_deletion.csv
+│   │   │   ├── fa_sensitivity_Earthquakes_pairwise.csv
+│   │   │   ├── fa_sensitivity_Fish_deletion.csv
+│   │   │   ├── fa_sensitivity_Fish_pairwise.csv
+│   │   │   ├── fa_sensitivity_GestureMidAirD2_deletion.csv
+│   │   │   ├── fa_sensitivity_GestureMidAirD2_pairwise.csv
+│   │   │   ├── fa_sensitivity_GestureMidAirD3_deletion.csv
+│   │   │   ├── fa_sensitivity_GestureMidAirD3_pairwise.csv
+│   │   │   ├── fa_sensitivity_GunPointOldVersusYoung_deletion.csv
+│   │   │   ├── fa_sensitivity_GunPointOldVersusYoung_pairwise.csv
+│   │   │   ├── fa_sensitivity_GunPoint_deletion.csv
+│   │   │   ├── fa_sensitivity_GunPoint_pairwise.csv
+│   │   │   ├── fa_sensitivity_Ham_deletion.csv
+│   │   │   ├── fa_sensitivity_Ham_pairwise.csv
+│   │   │   └── ... (+44 more files)
+│   │   ├── feature_ablation_sensitivity_full128/
+│   │   │   ├── fa_hindsight_selection.csv
+│   │   │   ├── fa_hindsight_selection_fixed_configs.csv
+│   │   │   ├── fa_sensitivity_ACSF1_deletion.csv
+│   │   │   ├── fa_sensitivity_ACSF1_pairwise.csv
+│   │   │   ├── fa_sensitivity_Adiac_deletion.csv
+│   │   │   ├── fa_sensitivity_Adiac_pairwise.csv
+│   │   │   ├── fa_sensitivity_AllGestureWiimoteX_deletion.csv
+│   │   │   ├── fa_sensitivity_AllGestureWiimoteX_pairwise.csv
+│   │   │   ├── fa_sensitivity_AllGestureWiimoteY_deletion.csv
+│   │   │   ├── fa_sensitivity_AllGestureWiimoteY_pairwise.csv
+│   │   │   ├── fa_sensitivity_AllGestureWiimoteZ_deletion.csv
+│   │   │   ├── fa_sensitivity_AllGestureWiimoteZ_pairwise.csv
+│   │   │   ├── fa_sensitivity_ArrowHead_deletion.csv
+│   │   │   ├── fa_sensitivity_ArrowHead_pairwise.csv
+│   │   │   ├── fa_sensitivity_BME_deletion.csv
+│   │   │   ├── fa_sensitivity_BME_pairwise.csv
+│   │   │   ├── fa_sensitivity_Beef_deletion.csv
+│   │   │   ├── fa_sensitivity_Beef_pairwise.csv
+│   │   │   ├── fa_sensitivity_BeetleFly_deletion.csv
+│   │   │   ├── fa_sensitivity_BeetleFly_pairwise.csv
+│   │   │   ├── fa_sensitivity_BirdChicken_deletion.csv
+│   │   │   ├── fa_sensitivity_BirdChicken_pairwise.csv
+│   │   │   ├── fa_sensitivity_CBF_deletion.csv
+│   │   │   ├── fa_sensitivity_CBF_pairwise.csv
+│   │   │   ├── fa_sensitivity_Car_deletion.csv
+│   │   │   ├── fa_sensitivity_Car_pairwise.csv
+│   │   │   ├── fa_sensitivity_Chinatown_deletion.csv
+│   │   │   ├── fa_sensitivity_Chinatown_pairwise.csv
+│   │   │   ├── fa_sensitivity_ChlorineConcentration_deletion.csv
+│   │   │   ├── fa_sensitivity_ChlorineConcentration_pairwise.csv
+│   │   │   ├── fa_sensitivity_CinCECGTorso_deletion.csv
+│   │   │   ├── fa_sensitivity_CinCECGTorso_pairwise.csv
+│   │   │   ├── fa_sensitivity_Coffee_deletion.csv
+│   │   │   ├── fa_sensitivity_Coffee_pairwise.csv
+│   │   │   ├── fa_sensitivity_Computers_deletion.csv
+│   │   │   ├── fa_sensitivity_Computers_pairwise.csv
+│   │   │   ├── fa_sensitivity_CricketX_deletion.csv
+│   │   │   ├── fa_sensitivity_CricketX_pairwise.csv
+│   │   │   ├── fa_sensitivity_CricketY_deletion.csv
+│   │   │   ├── fa_sensitivity_CricketY_pairwise.csv
+│   │   │   └── ... (+223 more files)
+│   │   ├── full_rerun_20260619_1518/
+│   │   │   └── per_dataset/
+│   │   │       ├── logs/
+│   │   │       │   ├── failed_runs.txt
+│   │   │       │   ├── hydra_ACSF1.log
+│   │   │       │   ├── hydra_Adiac.log
+│   │   │       │   ├── hydra_AllGestureWiimoteX.log
+│   │   │       │   ├── hydra_AllGestureWiimoteY.log
+│   │   │       │   ├── hydra_AllGestureWiimoteZ.log
+│   │   │       │   ├── hydra_ArrowHead.log
+│   │   │       │   ├── hydra_BME.log
+│   │   │       │   ├── hydra_Beef.log
+│   │   │       │   ├── hydra_BeetleFly.log
+│   │   │       │   ├── hydra_BirdChicken.log
+│   │   │       │   ├── hydra_CBF.log
+│   │   │       │   ├── hydra_Car.log
+│   │   │       │   ├── hydra_Chinatown.log
+│   │   │       │   ├── hydra_ChlorineConcentration.log
+│   │   │       │   ├── hydra_CinCECGTorso.log
+│   │   │       │   ├── hydra_Coffee.log
+│   │   │       │   ├── hydra_Computers.log
+│   │   │       │   ├── hydra_CricketX.log
+│   │   │       │   ├── hydra_CricketY.log
+│   │   │       │   ├── hydra_CricketZ.log
+│   │   │       │   ├── hydra_Crop.log
+│   │   │       │   ├── hydra_DiatomSizeReduction.log
+│   │   │       │   ├── hydra_DistalPhalanxOutlineAgeGroup.log
+│   │   │       │   ├── hydra_DistalPhalanxOutlineCorrect.log
+│   │   │       │   ├── hydra_DistalPhalanxTW.log
+│   │   │       │   ├── hydra_DodgerLoopDay.log
+│   │   │       │   ├── hydra_DodgerLoopGame.log
+│   │   │       │   ├── hydra_DodgerLoopWeekend.log
+│   │   │       │   ├── hydra_ECG200.log
+│   │   │       │   ├── hydra_ECG5000.log
+│   │   │       │   ├── hydra_ECGFiveDays.log
+│   │   │       │   ├── hydra_EOGHorizontalSignal.log
+│   │   │       │   ├── hydra_EOGVerticalSignal.log
+│   │   │       │   ├── hydra_Earthquakes.log
+│   │   │       │   ├── hydra_ElectricDevices.log
+│   │   │       │   ├── hydra_EthanolLevel.log
+│   │   │       │   ├── hydra_FaceAll.log
+│   │   │       │   ├── hydra_FaceFour.log
+│   │   │       │   ├── hydra_FacesUCR.log
+│   │   │       │   └── ... (+217 more files)
+│   │   │       ├── hydra_samples_ACSF1.csv
+│   │   │       ├── hydra_samples_Adiac.csv
+│   │   │       ├── hydra_samples_AllGestureWiimoteX.csv
+│   │   │       ├── hydra_samples_AllGestureWiimoteY.csv
+│   │   │       ├── hydra_samples_AllGestureWiimoteZ.csv
+│   │   │       ├── hydra_samples_ArrowHead.csv
+│   │   │       ├── hydra_samples_BME.csv
+│   │   │       ├── hydra_samples_Beef.csv
+│   │   │       ├── hydra_samples_BeetleFly.csv
+│   │   │       ├── hydra_samples_BirdChicken.csv
+│   │   │       ├── hydra_samples_CBF.csv
+│   │   │       ├── hydra_samples_Car.csv
+│   │   │       ├── hydra_samples_Chinatown.csv
+│   │   │       ├── hydra_samples_ChlorineConcentration.csv
+│   │   │       ├── hydra_samples_Coffee.csv
+│   │   │       ├── hydra_samples_Computers.csv
+│   │   │       ├── hydra_samples_CricketX.csv
+│   │   │       ├── hydra_samples_CricketY.csv
+│   │   │       ├── hydra_samples_CricketZ.csv
+│   │   │       ├── hydra_samples_Crop.csv
+│   │   │       ├── hydra_samples_DiatomSizeReduction.csv
+│   │   │       ├── hydra_samples_DistalPhalanxOutlineAgeGroup.csv
+│   │   │       ├── hydra_samples_DistalPhalanxOutlineCorrect.csv
+│   │   │       ├── hydra_samples_DistalPhalanxTW.csv
+│   │   │       ├── hydra_samples_DodgerLoopDay.csv
+│   │   │       ├── hydra_samples_DodgerLoopGame.csv
+│   │   │       ├── hydra_samples_DodgerLoopWeekend.csv
+│   │   │       ├── hydra_samples_ECG200.csv
+│   │   │       ├── hydra_samples_ECG5000.csv
+│   │   │       ├── hydra_samples_ECGFiveDays.csv
+│   │   │       ├── hydra_samples_EOGHorizontalSignal.csv
+│   │   │       ├── hydra_samples_EOGVerticalSignal.csv
+│   │   │       ├── hydra_samples_Earthquakes.csv
+│   │   │       ├── hydra_samples_ElectricDevices.csv
+│   │   │       ├── hydra_samples_EthanolLevel.csv
+│   │   │       ├── hydra_samples_FaceAll.csv
+│   │   │       ├── hydra_samples_FaceFour.csv
+│   │   │       ├── hydra_samples_FacesUCR.csv
+│   │   │       ├── hydra_samples_FiftyWords.csv
+│   │   │       ├── hydra_samples_Fish.csv
+│   │   │       └── ... (+468 more files)
+│   │   ├── margin_saliency/
+│   │   │   ├── margin_saliency_ACSF1_samples.csv
+│   │   │   ├── margin_saliency_ArrowHead_samples.csv
+│   │   │   ├── margin_saliency_Computers_samples.csv
+│   │   │   ├── margin_saliency_CricketX_samples.csv
+│   │   │   ├── margin_saliency_CricketZ_samples.csv
+│   │   │   ├── margin_saliency_DiatomSizeReduction_samples.csv
+│   │   │   ├── margin_saliency_DistalPhalanxOutlineAgeGroup_samples.csv
+│   │   │   ├── margin_saliency_DistalPhalanxOutlineCorrect_samples.csv
+│   │   │   ├── margin_saliency_DistalPhalanxTW_samples.csv
+│   │   │   ├── margin_saliency_ECG200_samples.csv
+│   │   │   ├── margin_saliency_EOGHorizontalSignal_samples.csv
+│   │   │   ├── margin_saliency_EOGVerticalSignal_samples.csv
+│   │   │   ├── margin_saliency_Earthquakes_samples.csv
+│   │   │   ├── margin_saliency_Fish_samples.csv
+│   │   │   ├── margin_saliency_GestureMidAirD2_samples.csv
+│   │   │   ├── margin_saliency_GestureMidAirD3_samples.csv
+│   │   │   ├── margin_saliency_GunPointOldVersusYoung_samples.csv
+│   │   │   ├── margin_saliency_Ham_samples.csv
+│   │   │   ├── margin_saliency_Haptics_samples.csv
+│   │   │   ├── margin_saliency_MoteStrain_samples.csv
+│   │   │   ├── margin_saliency_OSULeaf_samples.csv
+│   │   │   ├── margin_saliency_PowerCons_samples.csv
+│   │   │   ├── margin_saliency_ProximalPhalanxOutlineAgeGroup_samples.csv
+│   │   │   ├── margin_saliency_ProximalPhalanxTW_samples.csv
+│   │   │   ├── margin_saliency_ScreenType_samples.csv
+│   │   │   ├── margin_saliency_SemgHandGenderCh2_samples.csv
+│   │   │   ├── margin_saliency_SemgHandMovementCh2_samples.csv
+│   │   │   ├── margin_saliency_SemgHandSubjectCh2_samples.csv
+│   │   │   ├── margin_saliency_ShapeletSim_samples.csv
+│   │   │   ├── margin_saliency_SmallKitchenAppliances_samples.csv
+│   │   │   ├── margin_saliency_SmoothSubspace_samples.csv
+│   │   │   ├── margin_saliency_Symbols_samples.csv
+│   │   │   ├── margin_saliency_ToeSegmentation1_samples.csv
+│   │   │   ├── margin_saliency_ToeSegmentation2_samples.csv
+│   │   │   ├── margin_saliency_Trace_samples.csv
+│   │   │   ├── margin_saliency_WordSynonyms_samples.csv
+│   │   │   ├── margin_saliency_WormsTwoClass_samples.csv
+│   │   │   ├── margin_saliency_Worms_samples.csv
+│   │   │   ├── margin_saliency_samples.csv
+│   │   │   └── margin_saliency_summary.csv
+│   │   ├── masking_original_report/
+│   │   │   ├── MANIFEST.csv
+│   │   │   ├── hydra_samples.csv
+│   │   │   ├── hydra_summary.csv
+│   │   │   ├── lr_samples.csv
+│   │   │   ├── lr_summary.csv
+│   │   │   ├── mrsqm_samples.csv
+│   │   │   └── mrsqm_summary.csv
+│   │   ├── perturbation_operators/
+│   │   │   ├── perturbation_operator_samples.csv
+│   │   │   ├── perturbation_operator_summary.csv
+│   │   │   ├── perturbation_operators_ACSF1_samples.csv
+│   │   │   ├── perturbation_operators_ArrowHead_samples.csv
+│   │   │   ├── perturbation_operators_Computers_samples.csv
+│   │   │   ├── perturbation_operators_CricketX_samples.csv
+│   │   │   ├── perturbation_operators_CricketZ_samples.csv
+│   │   │   ├── perturbation_operators_DiatomSizeReduction_samples.csv
+│   │   │   ├── perturbation_operators_DistalPhalanxOutlineAgeGroup_samples.csv
+│   │   │   ├── perturbation_operators_DistalPhalanxOutlineCorrect_samples.csv
+│   │   │   ├── perturbation_operators_DistalPhalanxTW_samples.csv
+│   │   │   ├── perturbation_operators_ECG200_samples.csv
+│   │   │   ├── perturbation_operators_EOGHorizontalSignal_samples.csv
+│   │   │   ├── perturbation_operators_EOGVerticalSignal_samples.csv
+│   │   │   ├── perturbation_operators_Earthquakes_samples.csv
+│   │   │   ├── perturbation_operators_Fish_samples.csv
+│   │   │   ├── perturbation_operators_GestureMidAirD2_samples.csv
+│   │   │   ├── perturbation_operators_GestureMidAirD3_samples.csv
+│   │   │   ├── perturbation_operators_GunPointOldVersusYoung_samples.csv
+│   │   │   ├── perturbation_operators_Ham_samples.csv
+│   │   │   ├── perturbation_operators_Haptics_samples.csv
+│   │   │   ├── perturbation_operators_MoteStrain_samples.csv
+│   │   │   ├── perturbation_operators_OSULeaf_samples.csv
+│   │   │   ├── perturbation_operators_PowerCons_samples.csv
+│   │   │   ├── perturbation_operators_ProximalPhalanxOutlineAgeGroup_samples.csv
+│   │   │   ├── perturbation_operators_ProximalPhalanxTW_samples.csv
+│   │   │   ├── perturbation_operators_ScreenType_samples.csv
+│   │   │   ├── perturbation_operators_SemgHandGenderCh2_samples.csv
+│   │   │   ├── perturbation_operators_SemgHandMovementCh2_samples.csv
+│   │   │   ├── perturbation_operators_SemgHandSubjectCh2_samples.csv
+│   │   │   ├── perturbation_operators_ShapeletSim_samples.csv
+│   │   │   ├── perturbation_operators_SmallKitchenAppliances_samples.csv
+│   │   │   ├── perturbation_operators_SmoothSubspace_samples.csv
+│   │   │   ├── perturbation_operators_Symbols_samples.csv
+│   │   │   ├── perturbation_operators_ToeSegmentation1_samples.csv
+│   │   │   ├── perturbation_operators_ToeSegmentation2_samples.csv
+│   │   │   ├── perturbation_operators_Trace_samples.csv
+│   │   │   ├── perturbation_operators_WordSynonyms_samples.csv
+│   │   │   ├── perturbation_operators_WormsTwoClass_samples.csv
+│   │   │   └── perturbation_operators_Worms_samples.csv
+│   │   ├── perturbation_operators_full/
+│   │   │   ├── analysis_0.05/
+│   │   │   │   ├── consistency_by_operator_5.csv
+│   │   │   │   ├── flip_rate_5_by_operator.csv
+│   │   │   │   ├── mean_bounded_relative_score_drop_5_by_operator.csv
+│   │   │   │   ├── ordering_preserved_summary_5.csv
+│   │   │   │   └── paired_tests_by_operator_5.csv
+│   │   │   ├── analysis_0.10/
+│   │   │   │   ├── consistency_by_operator_10.csv
+│   │   │   │   ├── flip_rate_10_by_operator.csv
+│   │   │   │   ├── mean_bounded_relative_score_drop_10_by_operator.csv
+│   │   │   │   ├── ordering_preserved_summary_10.csv
+│   │   │   │   └── paired_tests_by_operator_10.csv
+│   │   │   ├── analysis_0.20/
+│   │   │   │   ├── consistency_by_operator_20.csv
+│   │   │   │   ├── flip_rate_20_by_operator.csv
+│   │   │   │   ├── mean_bounded_relative_score_drop_20_by_operator.csv
+│   │   │   │   ├── ordering_preserved_summary_20.csv
+│   │   │   │   └── paired_tests_by_operator_20.csv
+│   │   │   ├── perturbation_operator_samples.csv
+│   │   │   ├── perturbation_operator_summary.csv
+│   │   │   ├── perturbation_operators_ACSF1_samples.csv
+│   │   │   ├── perturbation_operators_Adiac_samples.csv
+│   │   │   ├── perturbation_operators_AllGestureWiimoteX_samples.csv
+│   │   │   ├── perturbation_operators_AllGestureWiimoteY_samples.csv
+│   │   │   ├── perturbation_operators_AllGestureWiimoteZ_samples.csv
+│   │   │   ├── perturbation_operators_ArrowHead_samples.csv
+│   │   │   ├── perturbation_operators_BME_samples.csv
+│   │   │   ├── perturbation_operators_Beef_samples.csv
+│   │   │   ├── perturbation_operators_BeetleFly_samples.csv
+│   │   │   ├── perturbation_operators_BirdChicken_samples.csv
+│   │   │   ├── perturbation_operators_CBF_samples.csv
+│   │   │   ├── perturbation_operators_Car_samples.csv
+│   │   │   ├── perturbation_operators_Chinatown_samples.csv
+│   │   │   ├── perturbation_operators_ChlorineConcentration_samples.csv
+│   │   │   ├── perturbation_operators_CinCECGTorso_samples.csv
+│   │   │   ├── perturbation_operators_Coffee_samples.csv
+│   │   │   ├── perturbation_operators_Computers_samples.csv
+│   │   │   ├── perturbation_operators_CricketX_samples.csv
+│   │   │   ├── perturbation_operators_CricketY_samples.csv
+│   │   │   ├── perturbation_operators_CricketZ_samples.csv
+│   │   │   ├── perturbation_operators_Crop_samples.csv
+│   │   │   ├── perturbation_operators_DiatomSizeReduction_samples.csv
+│   │   │   ├── perturbation_operators_DistalPhalanxOutlineAgeGroup_samples.csv
+│   │   │   ├── perturbation_operators_DistalPhalanxOutlineCorrect_samples.csv
+│   │   │   ├── perturbation_operators_DistalPhalanxTW_samples.csv
+│   │   │   ├── perturbation_operators_DodgerLoopDay_samples.csv
+│   │   │   ├── perturbation_operators_DodgerLoopGame_samples.csv
+│   │   │   ├── perturbation_operators_DodgerLoopWeekend_samples.csv
+│   │   │   ├── perturbation_operators_ECG200_samples.csv
+│   │   │   ├── perturbation_operators_ECG5000_samples.csv
+│   │   │   ├── perturbation_operators_ECGFiveDays_samples.csv
+│   │   │   ├── perturbation_operators_EOGHorizontalSignal_samples.csv
+│   │   │   ├── perturbation_operators_EOGVerticalSignal_samples.csv
+│   │   │   ├── perturbation_operators_Earthquakes_samples.csv
+│   │   │   ├── perturbation_operators_ElectricDevices_samples.csv
+│   │   │   ├── perturbation_operators_EthanolLevel_samples.csv
+│   │   │   ├── perturbation_operators_FaceAll_samples.csv
+│   │   │   ├── perturbation_operators_FaceFour_samples.csv
+│   │   │   └── ... (+90 more files)
+│   │   ├── sanity_checks/
+│   │   │   ├── permutation_checks_ACSF1.csv
+│   │   │   ├── permutation_checks_ArrowHead.csv
+│   │   │   ├── permutation_checks_Computers.csv
+│   │   │   ├── permutation_checks_CricketX.csv
+│   │   │   ├── permutation_checks_CricketZ.csv
+│   │   │   ├── permutation_checks_DiatomSizeReduction.csv
+│   │   │   ├── permutation_checks_DistalPhalanxOutlineAgeGroup.csv
+│   │   │   ├── permutation_checks_DistalPhalanxOutlineCorrect.csv
+│   │   │   ├── permutation_checks_DistalPhalanxTW.csv
+│   │   │   ├── permutation_checks_ECG200.csv
+│   │   │   ├── permutation_checks_EOGHorizontalSignal.csv
+│   │   │   ├── permutation_checks_EOGVerticalSignal.csv
+│   │   │   ├── permutation_checks_Earthquakes.csv
+│   │   │   ├── permutation_checks_Fish.csv
+│   │   │   ├── permutation_checks_GestureMidAirD2.csv
+│   │   │   ├── permutation_checks_GestureMidAirD3.csv
+│   │   │   ├── permutation_checks_GunPointOldVersusYoung.csv
+│   │   │   ├── permutation_checks_Ham.csv
+│   │   │   ├── permutation_checks_Haptics.csv
+│   │   │   ├── permutation_checks_MoteStrain.csv
+│   │   │   ├── permutation_checks_OSULeaf.csv
+│   │   │   ├── permutation_checks_PowerCons.csv
+│   │   │   ├── permutation_checks_ProximalPhalanxOutlineAgeGroup.csv
+│   │   │   ├── permutation_checks_ProximalPhalanxTW.csv
+│   │   │   ├── permutation_checks_ScreenType.csv
+│   │   │   ├── permutation_checks_SemgHandGenderCh2.csv
+│   │   │   ├── permutation_checks_SemgHandMovementCh2.csv
+│   │   │   ├── permutation_checks_SemgHandSubjectCh2.csv
+│   │   │   ├── permutation_checks_ShapeletSim.csv
+│   │   │   ├── permutation_checks_SmallKitchenAppliances.csv
+│   │   │   ├── permutation_checks_SmoothSubspace.csv
+│   │   │   ├── permutation_checks_Symbols.csv
+│   │   │   ├── permutation_checks_ToeSegmentation1.csv
+│   │   │   ├── permutation_checks_ToeSegmentation2.csv
+│   │   │   ├── permutation_checks_Trace.csv
+│   │   │   ├── permutation_checks_WordSynonyms.csv
+│   │   │   ├── permutation_checks_Worms.csv
+│   │   │   ├── permutation_checks_WormsTwoClass.csv
+│   │   │   ├── permutation_checks_samples.csv
+│   │   │   ├── permutation_checks_summary.csv
+│   │   │   └── ... (+40 more files)
+│   │   ├── windowshap/
+│   │   │   ├── hydra_windowshap_ACSF1.csv
+│   │   │   ├── hydra_windowshap_ArrowHead.csv
+│   │   │   ├── hydra_windowshap_Computers.csv
+│   │   │   ├── hydra_windowshap_CricketX.csv
+│   │   │   ├── hydra_windowshap_CricketZ.csv
+│   │   │   ├── hydra_windowshap_DiatomSizeReduction.csv
+│   │   │   ├── hydra_windowshap_DistalPhalanxOutlineAgeGroup.csv
+│   │   │   ├── hydra_windowshap_DistalPhalanxOutlineCorrect.csv
+│   │   │   ├── hydra_windowshap_DistalPhalanxTW.csv
+│   │   │   ├── hydra_windowshap_ECG200.csv
+│   │   │   ├── hydra_windowshap_EOGHorizontalSignal.csv
+│   │   │   ├── hydra_windowshap_EOGVerticalSignal.csv
+│   │   │   ├── hydra_windowshap_Earthquakes.csv
+│   │   │   ├── hydra_windowshap_Fish.csv
+│   │   │   ├── hydra_windowshap_GestureMidAirD2.csv
+│   │   │   ├── hydra_windowshap_GestureMidAirD3.csv
+│   │   │   ├── hydra_windowshap_GunPointOldVersusYoung.csv
+│   │   │   ├── hydra_windowshap_Ham.csv
+│   │   │   ├── hydra_windowshap_Haptics.csv
+│   │   │   ├── hydra_windowshap_MoteStrain.csv
+│   │   │   ├── hydra_windowshap_OSULeaf.csv
+│   │   │   ├── hydra_windowshap_PowerCons.csv
+│   │   │   ├── hydra_windowshap_ProximalPhalanxOutlineAgeGroup.csv
+│   │   │   ├── hydra_windowshap_ProximalPhalanxTW.csv
+│   │   │   ├── hydra_windowshap_ScreenType.csv
+│   │   │   ├── hydra_windowshap_SemgHandGenderCh2.csv
+│   │   │   ├── hydra_windowshap_SemgHandMovementCh2.csv
+│   │   │   ├── hydra_windowshap_SemgHandSubjectCh2.csv
+│   │   │   ├── hydra_windowshap_ShapeletSim.csv
+│   │   │   ├── hydra_windowshap_SmallKitchenAppliances.csv
+│   │   │   ├── hydra_windowshap_SmoothSubspace.csv
+│   │   │   ├── hydra_windowshap_Symbols.csv
+│   │   │   ├── hydra_windowshap_ToeSegmentation1.csv
+│   │   │   ├── hydra_windowshap_ToeSegmentation2.csv
+│   │   │   ├── hydra_windowshap_Trace.csv
+│   │   │   ├── hydra_windowshap_WordSynonyms.csv
+│   │   │   ├── hydra_windowshap_Worms.csv
+│   │   │   ├── hydra_windowshap_WormsTwoClass.csv
+│   │   │   ├── hydra_windowshap_by_dataset.csv
+│   │   │   ├── hydra_windowshap_cluster_kruskal_tests.csv
+│   │   │   └── ... (+7 more files)
+│   │   └── tshap_scaling_check_full128.csv
+│   ├── tmp/
+│   │   ├── 05_minirocket/
+│   │   │   ├── minirocket_table.tex
+│   │   │   ├── per_dataset.csv
+│   │   │   ├── report.md
+│   │   │   └── summary.csv
+│   │   ├── 17_exact_128/
+│   │   │   ├── all.csv
+│   │   │   ├── exact_vs_lin.csv
+│   │   │   ├── exact_vs_lin_table.tex
+│   │   │   ├── per_dataset_ACSF1.csv
+│   │   │   ├── per_dataset_Adiac.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteX.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteY.csv
+│   │   │   ├── per_dataset_AllGestureWiimoteZ.csv
+│   │   │   ├── per_dataset_ArrowHead.csv
+│   │   │   ├── per_dataset_BME.csv
+│   │   │   ├── per_dataset_Beef.csv
+│   │   │   ├── per_dataset_BeetleFly.csv
+│   │   │   ├── per_dataset_BirdChicken.csv
+│   │   │   ├── per_dataset_CBF.csv
+│   │   │   ├── per_dataset_Car.csv
+│   │   │   ├── per_dataset_Chinatown.csv
+│   │   │   ├── per_dataset_ChlorineConcentration.csv
+│   │   │   ├── per_dataset_CinCECGTorso.csv
+│   │   │   ├── per_dataset_Coffee.csv
+│   │   │   ├── per_dataset_Computers.csv
+│   │   │   ├── per_dataset_CricketX.csv
+│   │   │   ├── per_dataset_CricketY.csv
+│   │   │   ├── per_dataset_CricketZ.csv
+│   │   │   ├── per_dataset_Crop.csv
+│   │   │   ├── per_dataset_DiatomSizeReduction.csv
+│   │   │   ├── per_dataset_DistalPhalanxOutlineAgeGroup.csv
+│   │   │   ├── per_dataset_DistalPhalanxOutlineCorrect.csv
+│   │   │   ├── per_dataset_DistalPhalanxTW.csv
+│   │   │   ├── per_dataset_DodgerLoopDay.csv
+│   │   │   ├── per_dataset_DodgerLoopGame.csv
+│   │   │   ├── per_dataset_DodgerLoopWeekend.csv
+│   │   │   ├── per_dataset_ECG200.csv
+│   │   │   ├── per_dataset_ECG5000.csv
+│   │   │   ├── per_dataset_ECGFiveDays.csv
+│   │   │   ├── per_dataset_EOGHorizontalSignal.csv
+│   │   │   ├── per_dataset_EOGVerticalSignal.csv
+│   │   │   ├── per_dataset_Earthquakes.csv
+│   │   │   ├── per_dataset_ElectricDevices.csv
+│   │   │   ├── per_dataset_EthanolLevel.csv
+│   │   │   ├── per_dataset_FaceAll.csv
+│   │   │   └── ... (+92 more files)
+│   │   ├── 18_gen_full/
+│   │   │   ├── groundtruth_table.tex
+│   │   │   ├── paired_vs_ehydra.csv
+│   │   │   ├── paired_vs_exact.csv
+│   │   │   ├── summary.csv
+│   │   │   └── units.csv
+│   │   └── 18_real_full/
+│   │       ├── groundtruth_table.tex
+│   │       ├── paired_vs_ehydra.csv
+│   │       ├── paired_vs_exact.csv
+│   │       ├── summary.csv
+│   │       └── units.csv
+│   └── tmp.zip
+├── scripts/
+│   ├── analysis/
+│   │   ├── analyse_deletion_curves_by_cluster.py
+│   │   ├── analyse_perturbation_operators.py
+│   │   ├── check_feature_ablation_hindsight_selection.py
+│   │   ├── compare_feature_ablation_ground_truth_to_hydra.py
+│   │   ├── compare_methods_significance.py
+│   │   ├── diagnose_tshap_background_reversal.py
+│   │   ├── evaluate_feature_ablation_synthetic_ground_truth.py
+│   │   ├── evaluate_random_baseline.py
+│   │   ├── evaluate_synthetic_ground_truth.py
+│   │   ├── evaluate_tshap_comparison.py
+│   │   ├── generate_worked_example.py
+│   │   ├── run_centroid_distance_analysis.py
+│   │   ├── run_confidence_stratification.py
+│   │   ├── run_feature_ablation_sensitivity.py
+│   │   ├── run_morphology_disagreement.py
+│   │   ├── saliency_ground_truth_metrics.py
+│   │   ├── summarize_ground_truth_results.py
+│   │   ├── test_feature_ablation_significance.py
+│   │   ├── test_saliency_ground_truth_metrics.py
+│   │   └── test_smooth_cluster_composition.py
+│   ├── pipeline/
+│   │   ├── combine_saliency_outputs.py
+│   │   ├── run_saliency_all.py
+│   │   ├── run_saliency_dataset.py
+│   │   └── train_hydra_on_synthetic.py
+│   ├── plotting/
+│   │   ├── _style.py
+│   │   ├── fig_completeness.py
+│   │   ├── fig_exact_vs_lin.py
+│   │   ├── plot_alternative_methods_comparison.py
+│   │   ├── plot_cluster_score_drop_heatmap.py
+│   │   ├── plot_cluster_size_disparity.py
+│   │   ├── plot_cost_vs_fidelity.py
+│   │   ├── plot_eHYDRA_MrSQM_LR.py
+│   │   ├── plot_ehydra_exact_steps.py
+│   │   ├── plot_feature_ablation_ground_truth_winrate.py
+│   │   ├── plot_feature_ablation_hindsight.py
+│   │   ├── plot_feature_ablation_instability.py
+│   │   ├── plot_ground_truth_comparison.py
+│   │   ├── plot_masking_illustration.py
+│   │   ├── plot_perturbation_operator_sensitivity.py
+│   │   ├── plot_real_data_cluster_examples.py
+│   │   ├── plot_robustness_figures (Copy).py
+│   │   ├── plot_saliency_figures (Duplicate of plot_robustness_figures).py
+│   │   ├── plot_saliency_figures.py
+│   │   ├── plot_synthetic_ground_truth_comparison.py
+│   │   ├── plot_tshap_comparison.py
+│   │   ├── plot_tshap_qualitative.py
+│   │   ├── plot_windowshap_comparison.py
+│   │   ├── plot_worked_example_figures.py
+│   │   └── run_qualitative_plot.py
+│   ├── review_response/
+│   │   ├── 00_selftest.py
+│   │   ├── 01_naive_baselines.py
+│   │   ├── 02_projection_fidelity.py
+│   │   ├── 03_stats_and_seeds.py
+│   │   ├── 04_real_data_figure.py
+│   │   ├── 05_second_model_minirocket.py
+│   │   ├── 06_reproducibility_report.py
+│   │   ├── 07_audit_reported_numbers.py
+│   │   ├── 08_f1s_diagnosis.py
+│   │   ├── 09_transform_speed_aaltd24.py
+│   │   ├── 10_explain_speed.py
+│   │   ├── 11_mrsqm_test.py
+│   │   ├── 12_timing_report.py
+│   │   ├── 13_verify_baselines.py
+│   │   ├── 14_retime_methods.py
+│   │   ├── 15_operator_tests.py
+│   │   ├── 16_design_space.py
+│   │   ├── 17_exact_headline.py
+│   │   ├── 18_groundtruth_real_and_second_model.py
+│   │   ├── 19_cbf_ground_truth.py
+│   │   ├── 20_cost_vs_length.py
+│   │   ├── 21_gunpoint_domain_check.py
+│   │   ├── 22_shortcut_detection.py
+│   │   ├── 23_window_effect_oracle.py
+│   │   ├── 24_paired_masking_second_model.py
+│   │   ├── 25_shortcut_dose_response.py
+│   │   └── _common.py
+│   ├── robustness_testing/
+│   │   ├── check_hydra_vs_aeon.py
+│   │   ├── run_correctness_supplement.py
+│   │   ├── run_hydra_ablation.py
+│   │   ├── run_margin_saliency.py
+│   │   ├── run_perturbation_operators.py
+│   │   ├── run_sanity_checks.py
+│   │   └── run_windowshap_comparison.py
+│   ├── synthetic_dataset_generation/
+│   │   ├── calibrated_params/
+│   │   │   ├── high_frequency.json
+│   │   │   ├── short_rough.json
+│   │   │   ├── smooth.json
+│   │   │   └── spiky.json
+│   │   ├── generators/
+│   │   │   ├── __init__.py
+│   │   │   ├── base.py
+│   │   │   ├── frequency_burst.py
+│   │   │   ├── level_shift.py
+│   │   │   └── spike_multiclass.py
+│   │   ├── reference/
+│   │   │   └── original_tshap_synthetic.py
+│   │   ├── smoke_test_outputs/
+│   │   │   ├── generated_datasets/
+│   │   │   │   ├── high_frequency_test.json
+│   │   │   │   ├── high_frequency_test.npz
+│   │   │   │   ├── high_frequency_train.json
+│   │   │   │   ├── high_frequency_train.npz
+│   │   │   │   ├── short_rough_test.json
+│   │   │   │   ├── short_rough_test.npz
+│   │   │   │   ├── short_rough_train.json
+│   │   │   │   ├── short_rough_train.npz
+│   │   │   │   ├── smooth_test.json
+│   │   │   │   ├── smooth_test.npz
+│   │   │   │   ├── smooth_train.json
+│   │   │   │   ├── smooth_train.npz
+│   │   │   │   ├── spiky_test.json
+│   │   │   │   ├── spiky_test.npz
+│   │   │   │   ├── spiky_train.json
+│   │   │   │   └── spiky_train.npz
+│   │   │   ├── qualitative_all_clusters.png
+│   │   │   └── smoke_test_report.txt
+│   │   ├── tests/
+│   │   │   ├── test_calibration.py
+│   │   │   ├── test_frequency_burst.py
+│   │   │   ├── test_level_shift.py
+│   │   │   └── test_spike_multiclass.py
+│   │   ├── __init__.py
+│   │   ├── analyze_real_spiky_features.py
+│   │   ├── calibration.py
+│   │   ├── dataset_io.py
+│   │   ├── generate_datasets.py
+│   │   ├── inspect_real_spiky_examples.py
+│   │   ├── smoke_test.py
+│   │   ├── ucr_dataset_clusters_k4_with_types.csv
+│   │   └── validate_reproduction.py
+│   ├── tests/
+│   │   ├── test_captum_smoke.py
+│   │   ├── test_model_imports.py
+│   │   └── test_saliency_smoke.py
+│   └── tscaptum/
+│       ├── check_tshap_scaling.py
+│       ├── run_captum_analysis.py
+│       └── run_captum_comparison.py
+├── third_party/
+│   └── aaltd2024/
+│       └── hydra_gpu.py
+├── utils/
+│   ├── __init__.py
+│   ├── cli.py
+│   ├── cluster_feature_profiles_k4.csv
+│   ├── data_utils.py
+│   ├── explainability.py
+│   ├── globals_config.py
+│   ├── mask_utils.py
+│   ├── model_utils.py
+│   ├── perturbation.py
+│   ├── plot_config.py
+│   └── saliency_stability.py
+├── .gitignore
+├── LICENSE
+├── README.md
+├── README_design_space.md
+├── eHYDRA - An Ante-hoc Explanation Method for the Efficient HYDRA Time Series Classifier - Eoin McLoughlin.pdf
+├── main.py
+└── requirements.txt

@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+Phoneme,42,True,0.05,bottom,0.15,0.14446116328543393,20
+Phoneme,42,True,0.05,random,0.1,0.14003844234258503,20
+Phoneme,42,True,0.05,top,0.05,0.20166838253344105,20
+Phoneme,42,True,0.1,bottom,0.25,0.11584401994416191,20
+Phoneme,42,True,0.1,random,0.14,0.2122914212757709,20
+Phoneme,42,True,0.1,top,0.1,0.29319895577931,20
+Phoneme,42,True,0.2,bottom,0.3,0.3248455533877509,20
+Phoneme,42,True,0.2,random,0.31,0.3594255888264179,20
+Phoneme,42,True,0.2,top,0.45,0.4034615894431977,20

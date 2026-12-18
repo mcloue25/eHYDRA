@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+Wine,42,True,0.05,bottom,0.0,-0.6313275332204087,20
+Wine,42,True,0.05,random,0.29,-0.09509461331230973,20
+Wine,42,True,0.05,top,1.0,1.0,20
+Wine,42,True,0.1,bottom,0.0,-0.9253491819731622,20
+Wine,42,True,0.1,random,0.31,-0.0008633241166535382,20
+Wine,42,True,0.1,top,1.0,1.0,20
+Wine,42,True,0.2,bottom,0.0,-0.9136530441049787,20
+Wine,42,True,0.2,random,0.43,0.12677457752556942,20
+Wine,42,True,0.2,top,1.0,1.0,20

@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+GesturePebbleZ2,46,True,0.05,bottom,0.05,0.03748764223186936,20
+GesturePebbleZ2,46,True,0.05,random,0.06999999999999999,0.027953620016825338,20
+GesturePebbleZ2,46,True,0.05,top,0.1,0.45058708071873,20
+GesturePebbleZ2,46,True,0.1,bottom,0.05,-0.09799949050730242,20
+GesturePebbleZ2,46,True,0.1,random,0.16999999999999998,0.2517902560762145,20
+GesturePebbleZ2,46,True,0.1,top,0.35,0.6576225304309533,20
+GesturePebbleZ2,46,True,0.2,bottom,0.2,-0.09160769126667825,20
+GesturePebbleZ2,46,True,0.2,random,0.42000000000000004,0.2776564120942164,20
+GesturePebbleZ2,46,True,0.2,top,0.55,0.7748943295038135,20

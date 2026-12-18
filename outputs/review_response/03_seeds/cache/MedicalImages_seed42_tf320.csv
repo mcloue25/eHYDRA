@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+MedicalImages,42,False,0.05,bottom,0.05,0.4272013088376476,20
+MedicalImages,42,False,0.05,random,0.08,0.45358451707782715,20
+MedicalImages,42,False,0.05,top,0.2,0.24346464428060172,20
+MedicalImages,42,False,0.1,bottom,0.05,0.4038089622123838,20
+MedicalImages,42,False,0.1,random,0.13,0.410425348917383,20
+MedicalImages,42,False,0.1,top,0.15,0.1348517498347322,20
+MedicalImages,42,False,0.2,bottom,0.05,0.4147925353217243,20
+MedicalImages,42,False,0.2,random,0.19,0.4801390239161276,20
+MedicalImages,42,False,0.2,top,0.3,0.34198106155112806,20

@@ -1,0 +1,19 @@
+artefact          explainer  n_units  rho_reliance_vs_mass_within_unit  mean_within_unit_rho  share_units_s1_gt_s0  mass_s0  mass_s0.25  mass_s0.5  mass_s0.75  mass_s1
+   level Amplitude |x-mean|       56                             0.000                 0.000                 0.000    1.079       1.079      1.079       1.079    1.079
+   level       eHYDRA-exact       56                             0.544                 0.377                 0.750    1.280       1.295      1.395       1.563    2.010
+   level    eHYDRA (linear)       56                             0.626                 0.537                 0.804    0.978       0.950      1.030       1.131    1.368
+   level     Local variance       56                             0.000                 0.000                 0.000    1.770       1.770      1.770       1.770    1.770
+   level   Permuted weights       56                             0.024                 0.066                 0.589    1.053       1.160      1.098       1.098    1.120
+   level    Random saliency       56                             0.000                 0.000                 0.000    0.996       0.996      0.996       0.996    0.996
+   level     Random weights       56                            -0.025                -0.029                 0.518    1.040       1.040      1.040       1.040    1.040
+   level     Roughness |dx|       56                             0.000                 0.000                 0.000    1.463       1.463      1.463       1.463    1.463
+   level       Unit weights       56                             0.000                 0.000                 0.000    1.110       1.110      1.110       1.110    1.110
+   spike Amplitude |x-mean|       55                             0.000                 0.000                 0.000    3.155       3.155      3.155       3.155    3.155
+   spike       eHYDRA-exact       55                             0.695                 0.764                 0.909    1.455       1.533      1.706       2.009    2.924
+   spike    eHYDRA (linear)       55                             0.760                 0.733                 0.964    1.138       1.091      1.309       1.575    2.564
+   spike     Local variance       55                             0.000                 0.000                 0.000    4.762       4.762      4.762       4.762    4.762
+   spike   Permuted weights       55                            -0.071                 0.031                 0.564    1.304       1.313      1.289       1.290    1.282
+   spike    Random saliency       55                             0.000                 0.000                 0.000    0.998       0.998      0.998       0.998    0.998
+   spike     Random weights       55                            -0.009                -0.010                 0.455    1.341       1.341      1.341       1.341    1.341
+   spike     Roughness |dx|       55                             0.000                 0.000                 0.000    2.435       2.435      2.435       2.435    2.435
+   spike       Unit weights       55                             0.000                 0.000                 0.000    1.345       1.345      1.345       1.345    1.345

@@ -1,0 +1,22 @@
+\begin{table}[t]
+    \centering
+    \small
+    \caption{Naive and untrained baselines scored with the same masking protocol as eHYDRA at 10\% masking (128 datasets; 95\% bootstrap CIs over datasets). Gaps are top minus random.}
+    \label{tab:naive_baselines}
+    \begin{tabular}{lccc}
+        \toprule
+        Explainer & Flip gap [95% CI] & Score-drop gap [95% CI] & Share of eHYDRA flip gap \\
+        \midrule
+        eHYDRA & 0.086 [0.054, 0.120] & 0.122 [0.073, 0.172] & -- \\
+        Unit weights (structure only) & 0.100 [0.070, 0.131] & 0.113 [0.069, 0.157] & 116\% \\
+        Sign-free weights & 0.093 [0.062, 0.127] & 0.103 [0.056, 0.151] & 108\% \\
+        Random weights & 0.003 [-0.016, 0.022] & 0.019 [-0.010, 0.047] & 3\% \\
+        Permuted weights & 0.038 [0.010, 0.066] & 0.039 [-0.006, 0.082] & 44\% \\
+        Shuffled labels & 0.034 [0.004, 0.064] & 0.008 [-0.045, 0.061] & 40\% \\
+        Random saliency & -0.009 [-0.019, 0.001] & -0.010 [-0.027, 0.006] & -10\% \\
+        Amplitude |x-mean| & 0.131 [0.099, 0.163] & 0.130 [0.083, 0.178] & 152\% \\
+        Roughness |dx| & 0.097 [0.060, 0.136] & 0.104 [0.052, 0.158] & 113\% \\
+        Local variance & 0.118 [0.082, 0.157] & 0.128 [0.075, 0.182] & 137\% \\
+        \bottomrule
+    \end{tabular}
+\end{table}

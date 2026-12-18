@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+DiatomSizeReduction,43,True,0.05,bottom,0.0,0.2375227549835064,20
+DiatomSizeReduction,43,True,0.05,random,0.039999999999999994,0.2824052271389105,20
+DiatomSizeReduction,43,True,0.05,top,0.3,0.41985035273155685,20
+DiatomSizeReduction,43,True,0.1,bottom,0.0,0.47086332550215226,20
+DiatomSizeReduction,43,True,0.1,random,0.07,0.4437067215619491,20
+DiatomSizeReduction,43,True,0.1,top,0.2,0.5401108132441406,20
+DiatomSizeReduction,43,True,0.2,bottom,0.25,0.8440115368813872,20
+DiatomSizeReduction,43,True,0.2,random,0.27,0.551597743322321,20
+DiatomSizeReduction,43,True,0.2,top,0.35,0.6323061402344896,20

@@ -1,0 +1,10 @@
+dataset,seed,tf32,fraction,mode,flip_rate,bounded_drop,n
+CricketX,46,True,0.05,bottom,0.0,-0.03582548564301531,20
+CricketX,46,True,0.05,random,0.04,0.31507117722850253,20
+CricketX,46,True,0.05,top,0.05,0.5344678926286129,20
+CricketX,46,True,0.1,bottom,0.1,0.017192940978784307,20
+CricketX,46,True,0.1,random,0.09,0.37364600596258285,20
+CricketX,46,True,0.1,top,0.25,0.5972203840435332,20
+CricketX,46,True,0.2,bottom,0.25,0.2041006810628188,20
+CricketX,46,True,0.2,random,0.38,0.40304727974268806,20
+CricketX,46,True,0.2,top,0.65,0.7278918044495775,20

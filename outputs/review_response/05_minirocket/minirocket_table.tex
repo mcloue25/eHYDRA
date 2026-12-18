@@ -1,0 +1,17 @@
+\begin{table}[t]
+    \centering
+    \small
+    \caption{The projection applied to a MiniRocket-style model (exact decomposition), same masking protocol; top minus random.}
+    \label{tab:minirocket}
+    \begin{tabular}{lccc}
+        \toprule
+        Explainer & Flip gap & Score-drop gap & p (top>random) \\
+        \midrule
+        eMiniRocket & 0.005 [-0.042, 0.056] & 0.002 [-0.083, 0.078] & 0.585 \\
+        eMiniRocket\_centred & 0.113 [0.050, 0.183] & 0.168 [0.094, 0.239] & 0.0016 \\
+        amplitude & 0.145 [0.084, 0.211] & 0.152 [0.059, 0.251] & 0.0001 \\
+        random & 0.002 [-0.020, 0.025] & -0.012 [-0.045, 0.025] & 0.561 \\
+        eHYDRA & 0.055 [0.012, 0.102] & 0.083 [0.015, 0.153] & 0.012 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

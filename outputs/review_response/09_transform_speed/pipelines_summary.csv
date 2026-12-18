@@ -1,0 +1,5 @@
+pipeline,mean_accuracy,mean_same_as_P1,n,median_ridge_fit_s
+P1 UpdatedHydra + SparseScaler + Ridge  (eHYDRA now),0.9459766763848396,1.0,3,0.01972346299999117
+P2 AALTD24 (squared back) + SparseScaler + Ridge,0.9459766763848396,1.0,3,0.006409339999891017
+P2b AALTD24 straight into SparseScaler (double sqrt),0.9519954648526077,0.9913896987366376,3,0.004308160000164207
+P3 AALTD24 + plain scaler + Ridge(1e-6..1e6),0.9450048590864917,0.9910657596371882,3,0.004669140000032712
